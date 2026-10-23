@@ -28,5 +28,6 @@
   "material_envelope_pass_for_original_cycle1": false,
   "permission_scope": "Only project temporary preferences were prepared; installation/global policy not modified",
   "optional_existing_server_connection_tested": false,
-  "reference_results_are_original_COMSOL_solutions": true
+  "reference_results_are_original_COMSOL_solutions": true,
+  "material_envelope_screen_interpretation": "Legacy false means the original cycle triggered provisional monitors, not demonstrated model error or material failure; see docs/fit_accuracy_and_checks.md. Actual-cycle constitutive error remains unquantified."
 }
