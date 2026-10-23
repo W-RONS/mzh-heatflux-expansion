@@ -1,0 +1,11 @@
+{
+  "heldout_NRMSE_180kPa": 0.03852724760627851,
+  "expected": 0.0385272476062785,
+  "absolute_difference": 6.938893903907228e-18,
+  "global_observation_b0_kPa": -10.428518672249048,
+  "global_observation_slope_kPa_s": 0.017939712837487413,
+  "final_plastic_log_strain": 0.0,
+  "final_free_contour_extension_pct": 5.359739937563979,
+  "reproduction_pass": true,
+  "scope": "Stored-parameter numerical replay, no new fitting, no COMSOL result"
+}

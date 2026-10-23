@@ -1,0 +1,120 @@
+{
+  "phi": [
+    0.5075693870596655,
+    0.08789867155634612,
+    0.06888858613520545,
+    0.03564335524878298,
+    0.3
+  ],
+  "K_Pa": [
+    98074608904.9338,
+    35128205128.205124,
+    1250000000.0,
+    8333333333.333332,
+    0.0
+  ],
+  "G_elastic_Pa": [
+    66639411283.72853,
+    10000000000.0,
+    527758.7497143331,
+    3846153846.153846,
+    0.0
+  ],
+  "binder": {
+    "K_Pa": 1250000000.0,
+    "G_infinity_Pa": 146498.46527202972,
+    "G_branch_Pa": [
+      381260.2844423034
+    ],
+    "tau_s": [
+      1.4795172662664036
+    ],
+    "yield_initial_Pa": 294090.3416680846,
+    "isotropic_linear_hardening_Pa": 90642.19681047156,
+    "isotropic_cubic_hardening_Pa": 85231227.73107307,
+    "alpha_Ogden": 2.6307488957790324,
+    "small_strain_linearization_only": true
+  },
+  "phase_kernels": [
+    {
+      "AK": {
+        "DC": 0.2531314849076923,
+        "branch": 4.666478585619527e-06,
+        "tau_s": 1.4796077757830948,
+        "independent_error_relative_span": 3.5306811629836066e-10
+      },
+      "AG": {
+        "DC": 0.26133528306728865,
+        "branch": 5.788221908684364e-06,
+        "tau_s": 1.4796031088665118,
+        "independent_error_relative_span": 3.3468418259990883e-10
+      }
+    },
+    {
+      "AK": {
+        "DC": 0.5827293657440396,
+        "branch": 8.373864262260395e-06,
+        "tau_s": 1.4796153967277506,
+        "independent_error_relative_span": 3.468388173951684e-10
+      },
+      "AG": {
+        "DC": 0.9955860988623902,
+        "branch": 1.2979997039761271e-05,
+        "tau_s": 1.4796157643645222,
+        "independent_error_relative_span": 3.3015681240417014e-10
+      }
+    },
+    {
+      "AK": {
+        "DC": 1.947557881594902,
+        "branch": -4.7948449070024875e-06,
+        "tau_s": 1.4795904888221763,
+        "independent_error_relative_span": 8.79913828087247e-10
+      },
+      "AG": {
+        "DC": 1.9755466177421297,
+        "branch": -7.240010205571805e-05,
+        "tau_s": 1.4796078014149645,
+        "independent_error_relative_span": 3.3012773211819163e-10
+      }
+    },
+    {
+      "AK": {
+        "DC": 1.3073506682322902,
+        "branch": 7.103424109507221e-06,
+        "tau_s": 1.4796406031111564,
+        "independent_error_relative_span": 4.395262214722146e-10
+      },
+      "AG": {
+        "DC": 1.4330404534483727,
+        "branch": 1.0904551711509063e-05,
+        "tau_s": 1.4796223650052958,
+        "independent_error_relative_span": 3.197745581979253e-10
+      }
+    }
+  ],
+  "whole_linear_card": {
+    "binder": "TBBA",
+    "type": "linear_unyielded_self_consistent_reference_with_nonlinear_interface_separate",
+    "K_infinity_Pa": 14956133515.0573,
+    "G_infinity_Pa": 9911019479.34901,
+    "K_instantaneous_Pa": 14956393364.05565,
+    "G_instantaneous_Pa": 9911280049.074656,
+    "density_kg_m3": 1478.2958398112755,
+    "branches": [
+      {
+        "tau_s": 1.4796031526774633,
+        "K_Pa": 259848.99834998703,
+        "G_Pa": 260569.72564570716
+      }
+    ],
+    "intrinsic_binder_bulk_relaxation": false,
+    "effective_bulk_relaxation": true,
+    "withheld_spectrum_error_over_relaxation_span": [
+      1.8410751149086482e-06,
+      1.8410986885485669e-06
+    ],
+    "physical_validation": false,
+    "full_nonlinear_composite_law": false
+  }
+}

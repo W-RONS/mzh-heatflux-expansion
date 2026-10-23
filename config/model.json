@@ -1,0 +1,58 @@
+{
+  "radius_m": 0.005,
+  "thickness_m": [
+    0.002,
+    0.0003,
+    0.002,
+    0.0003,
+    0.002
+  ],
+  "layer_names_bottom_to_top": [
+    "lower_steel_pole",
+    "reference_counter_electrode",
+    "solid_electrolyte",
+    "TBBA_or_PIB_composite_electrode",
+    "upper_steel_pole"
+  ],
+  "steel_E_Pa": 206000000000.0,
+  "steel_nu": 0.3,
+  "other_layers_E_Pa": 20000000000.0,
+  "other_layers_nu": 0.3,
+  "other_layers_density_kg_m3": 2000,
+  "thermal_active_layer": 4,
+  "thermal_scope": "Only the composite electrode; insulating upper interface, outer side and all other boundaries except the prescribed bottom heat-flux port.",
+  "steel_thermal_role": "Mechanical poles only; no heat-transfer domain or prescribed thermal swelling on the poles.",
+  "alpha_eff_per_K": 0.0001,
+  "T0_K": 293.15,
+  "rho_e_kg_m3": 1478.2958398112755,
+  "Cp_e_J_kg_K": 1000,
+  "k_e_W_m_K": 1,
+  "free_volume_target": 0.3,
+  "eps_free_target": 0.09139288306110593,
+  "period_s": 3600,
+  "p0_Pa": 10000000.0,
+  "k_frame_Pa_m": 1000000000000.0,
+  "k_wall_Pa_m": 200000000000.0,
+  "k_contact_Pa_m": 1000000000000000.0,
+  "steel_electrode_interface": "Same compression-only frictionless axial penalty-contact construction as the reference inverse model; finite-deformation contact response unverified.",
+  "internal_electrode_electrolyte_interfaces": "Perfectly bonded",
+  "top_load_rule": "p0+frame_on*k_frame*(area_mean_upper_pole_w-w_pre)",
+  "mesh_radial": 64,
+  "mesh_layers": [
+    12,
+    8,
+    32,
+    8,
+    12
+  ],
+  "change_scope": "Geometry and both steel poles restored from inverse reference; current TBBA/PIB constitutive models retained. Reference counter-electrode/SSE E and nu remain current values; old electrode moduli and inverse strain law not adopted.",
+  "old_preload_background_reusable": false,
+  "q0_nominal_W_m2": 353.7059447460942,
+  "solver": {
+    "rtol": 1e-06,
+    "max_time_step_s": 10,
+    "initial_time_step_s": 0.0001,
+    "saved_times": "0 .01 .05 .1 .5 1 2 5 10 20 range(30,30,3600)",
+    "fully_coupled_maxiter": 35
+  }
+}

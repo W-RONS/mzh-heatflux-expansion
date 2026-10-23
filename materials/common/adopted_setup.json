@@ -1,0 +1,144 @@
+{
+  "date": "2026-10-22",
+  "status": "adopted_for_preparation_and_small_tests",
+  "method_selected_by_user": "incremental_self_consistent_mean_field_with_plasticity",
+  "source_material_card": "/Volumes/Data/Matlab-Comsol/calculations/20260930_211701_MZH仿真/outputs/macro_recipe_reference_20261022_114014/inputs/material_reference.json",
+  "user_confirmed": {
+    "dry_mass_fractions": true,
+    "porosity": 0.3,
+    "PIB_identity": "polyisobutylene",
+    "density_rule": "retain previous shared 1000 kg/m3 reference for PIB and TBBA; not measured",
+    "TBBA_bulk_modulus_fraction_of_PIB": 0.5,
+    "intrinsic_binder_volumetric_relaxation": false
+  },
+  "components": [
+    {
+      "id": "Si",
+      "name": "硅",
+      "w": 0.8,
+      "rho": 2330,
+      "E": 163000000000,
+      "nu": 0.223,
+      "solid_volume_fraction": 0.7250991243709507,
+      "electrode_volume_fraction": 0.5075693870596655
+    },
+    {
+      "id": "SE",
+      "name": "硫化物电解质",
+      "w": 0.11,
+      "rho": 1850,
+      "E": 27400000000,
+      "nu": 0.37,
+      "solid_volume_fraction": 0.12556953079478017,
+      "electrode_volume_fraction": 0.08789867155634612
+    },
+    {
+      "id": "binder",
+      "name": "PIB或TBBA",
+      "w": 0.0466,
+      "rho": 1000,
+      "solid_volume_fraction": 0.09841226590743636,
+      "electrode_volume_fraction": 0.06888858613520545
+    },
+    {
+      "id": "carbon",
+      "name": "合并导电碳",
+      "w": 0.0434,
+      "rho": 1800,
+      "E": 10000000000,
+      "nu": 0.3,
+      "solid_volume_fraction": 0.05091907892683283,
+      "electrode_volume_fraction": 0.03564335524878298
+    }
+  ],
+  "void": {
+    "volume_fraction": 0.3,
+    "mechanical_law": "zero_stiffness_void_in_reference_state",
+    "shape": null,
+    "porosity_evolution": null
+  },
+  "bulk_reference": {
+    "PIB_K_Pa": 2500000000,
+    "TBBA_K_Pa": 1250000000,
+    "time_relaxation": false,
+    "constant_K_first_edition": true,
+    "pressure_dependence_included": false,
+    "status": "literature_surrogate_PIB_and_user_half_ratio_TBBA_not_specimen_measurements",
+    "source": "Andersson 1998 room-temperature atmospheric-pressure PIB-85000 isothermal bulk modulus; sample molecular weight unverified",
+    "prior_coupon_bulk_modulus_Pa": 20000000,
+    "prior_fits_reverified_with_new_K": false,
+    "effective_electrode_bulk_modulus_forced_constant": false
+  },
+  "carbon_reference": {
+    "E_Pa": 10000000000,
+    "nu": 0.3,
+    "status": "published_model_surrogate_not_CB_measurement",
+    "caveat": "Qu et al. explicitly adopted graphite properties for carbon black due to uncertain CB powder properties; not a generic measured carbon-black modulus",
+    "source_doi": "10.1039/c0sm00645a"
+  },
+  "reference_electrode_density_kg_m3": 1478.2958398112755,
+  "pending": {
+    "TBBA_three_dimensional_material": {
+      "adopted": true,
+      "candidate": "equilibrium elastic branch plus Maxwell branch; J2 rate-independent plasticity with associated isochoric flow and linear isotropic hardening; tension-compression symmetry as extra assumption",
+      "existing_1D_parameters_only_initial_estimates": true,
+      "required_validation": "Reproduce loading and non-wrinkled unloading of original tensile data with new K; do not transfer measurement offset or slack into intrinsic solid-phase law",
+      "excluded_measurement_features": [
+        "measurement_offset_Pa",
+        "specimen_wrinkling_unilateral_slack"
+      ],
+      "pressure_sensitive_alternative": "needs additional compression/pressure sensitivity data; not selected"
+    },
+    "shape": {
+      "adopted": true,
+      "candidate": "statistically isotropic self-consistent effective spherical phase shapes; evaluate void flattening sensitivity if needed",
+      "explicit_binder_bridge_or_coating_network_resolved": false
+    },
+    "interface": {
+      "adopted": true,
+      "candidate": "perfect bonding of solid phases, no interfacial slip/debonding, void traction-free",
+      "alternative": "imperfect interface requires added stiffness/strength/fracture-energy inputs and often a length scale"
+    },
+    "porosity_reference_state_and_evolution": {
+      "adopted": true,
+      "initial_reference_value": 0.3,
+      "candidate": "fixed-reference porosity for initial small-disturbance analysis; do not interpret as a compaction law"
+    }
+  },
+  "scope": {
+    "thermal_drive_and_other_macro_settings_changed": false,
+    "new_COMSOL_solve": false,
+    "homogenization_parameters_identified": false,
+    "other_runs_accessed_or_resumed": false
+  },
+  "sources": [
+    {
+      "id": "K_PIB",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/%28SICI%291099-0488%2819980730%2936%3A10%3C1781%3A%3AAID-POLB19%3E3.0.CO%3B2-5",
+      "title": "Andersson (1998), Pressure and volume dependence of thermal conductivity and isothermal bulk modulus up to 1 GPa for poly(isobutylene)",
+      "evidence": "Abstract: room-temperature atmospheric-pressure bulk modulus 2.0 GPa for PIB-2800, 2.5 GPa for PIB-85000; pressure derivative 10.",
+      "type": "primary experimental paper, reference material not user sample"
+    },
+    {
+      "id": "E_carbon",
+      "url": "https://bpb-us-w2.wpmucdn.com/sites.coecis.cornell.edu/dist/5/649/files/Qu-Deng-et-al.-2011-Paper.pdf",
+      "doi": "10.1039/c0sm00645a",
+      "title": "Qu et al. (2011), Nanoscale visualization and multiscale mechanical implications of bound rubber interphases in rubber-carbon black nanocomposites",
+      "evidence": "Journal pp.1069-1070: used graphite surrogate E_CB=10 GPa and nu_CB=0.3 because CB powder elastic properties were not well defined experimentally.",
+      "type": "primary modeling/experimental paper; carbon constants are surrogate assumptions"
+    },
+    {
+      "id": "effective_K",
+      "url": "https://doc.comsol.com/6.4/doc/com.comsol.help.models.sme.micromechanical_model_of_a_particulate_composite/micromechanical_model_of_a_particulate_composite.html",
+      "evidence": "Deviatoric viscoelasticity of a constituent may yield both volumetric and deviatoric viscoelasticity after homogenization."
+    }
+  ],
+  "adoption_instruction": "先按这个讨论方案来，做一些准备工作；我把那个工作暂停了，你推进一下这边的工作",
+  "accepted_baseline": {
+    "TBBA": "three-dimensional small-strain tensor SLS plus associated J2, linear isotropic hardening, symmetric tension/compression; finite-strain extension not established",
+    "shape": "equivalent spherical phases, statistical isotropy",
+    "interface": "perfectly bonded solid phases",
+    "porosity": "30% fixed reference porosity, no compaction evolution law",
+    "first_stage": "COMSOL constitutive-point verification, native PIB finite-strain coupon at revised K, linear viscoelastic self-consistent baseline; no claim that full nonlinear composite law is complete"
+  }
+}

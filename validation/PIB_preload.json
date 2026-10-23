@@ -1,0 +1,88 @@
+{
+  "stationary_pass": true,
+  "metrics": {
+    "pressure_Pa": 10000000.000000002,
+    "frame_on": 1,
+    "preload_mode": 1,
+    "drive_on": 0,
+    "mean_top_w_m": -1.4725962933840495e-06,
+    "layer_mean_w_m": [
+      [
+        0,
+        -9.700989305952502e-08
+      ],
+      [
+        -1.0700989238291974e-07,
+        -2.5526445900399233e-07
+      ],
+      [
+        -2.5526445900399233e-07,
+        -1.2376966216832781e-06
+      ],
+      [
+        -1.2376966216832781e-06,
+        -1.3655864681119804e-06
+      ],
+      [
+        -1.3755863878347038e-06,
+        -1.4725962933840495e-06
+      ]
+    ],
+    "layer_mean_sigma_z_Pa": [
+      -9999709.700428525,
+      -9997143.755423207,
+      -9997213.423077796,
+      -9997462.923860071,
+      -9999709.521782152
+    ],
+    "layer_min_J": [
+      0.9999801014027894,
+      0.9997854518699335,
+      0.9997483838713951,
+      0.9997523663353449,
+      0.9999776551897187
+    ],
+    "layer_max_mises_Pa": [
+      10089520.58774979,
+      9850362.72118461,
+      9925105.641860835,
+      11742304.291721681,
+      11180071.936239293
+    ],
+    "layer_thickness_change_m": [
+      -9.700989305952502e-08,
+      -1.4825456662107258e-07,
+      -9.824321626792858e-07,
+      -1.2788984642870231e-07,
+      -9.700990554934567e-08
+    ],
+    "full_stack_change_m": -1.4725962933840495e-06,
+    "battery_span_change_m": -1.2585765757290607e-06,
+    "contact_gap_sum_change_m": -1.9999919046118023e-08,
+    "mean_contact_closure_m": [
+      9.999999323394724e-09,
+      9.999919722723379e-09
+    ],
+    "contact_thickness_identity_error_m": 7.940933880509066e-23,
+    "applied_reference_force_N": 785.3981633974485,
+    "bottom_reaction_N": 785.3981633974412,
+    "reaction_balance_relative_error": 9.264036960195243e-15,
+    "contact_pressure_integrals_N": [
+      785.3981633974482,
+      785.3981633974482,
+      785.3981633974497,
+      785.3981633974491
+    ],
+    "contact_pressure_integral_relative_error": 1.5922563525335576e-15,
+    "max_free_linear_strain": 0,
+    "binder_strain_bound": null,
+    "plastic_alpha": 0,
+    "elastic_scope": 0.0004709732757288737,
+    "elastic_outside": 0,
+    "max_temperature_deviation_K": 1.7053025658242404e-13,
+    "temperature_from_inactive_heat_initial_values_verified": true,
+    "numerical_force_screen": true
+  },
+  "state_time_s": 0,
+  "physical_validation": false
+}

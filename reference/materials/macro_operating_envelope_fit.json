@@ -1,0 +1,136 @@
+{
+  "log_mechanical_principal_stretch_limit": 0.05,
+  "basis": [
+    "I2bar-I1bar",
+    "(I1bar-3)^2",
+    "(J-1)^3/3",
+    "(J-1)^4/4",
+    "(J-1)*(I1bar-3)",
+    "(J-1)^2*(I1bar-3)"
+  ],
+  "coefficients_GPa": [
+    -0.3967354388544527,
+    -2.2931434438204716,
+    -9.51819670996068,
+    33.073204249813315,
+    7.476850628447695,
+    -25.63228593727214
+  ],
+  "minimax_training_error": 0.027747125410079735,
+  "metrics": {
+    "train_coupled_J110": {
+      "n_in_envelope": 25,
+      "n_full_path": 56,
+      "max_error_over_in_envelope_path_peak": 0.027709083443740897,
+      "NRMSE_over_in_envelope_path_peak": 0.008105204459875066
+    },
+    "train_isochoric_shear": {
+      "n_in_envelope": 26,
+      "n_full_path": 51,
+      "max_error_over_in_envelope_path_peak": 0.027747125410081737,
+      "NRMSE_over_in_envelope_path_peak": 0.010201694187544363
+    },
+    "refine_triaxial_A": {
+      "n_in_envelope": 52,
+      "n_full_path": 81,
+      "max_error_over_in_envelope_path_peak": 0.02231226113357378,
+      "NRMSE_over_in_envelope_path_peak": 0.0063469142293590824
+    },
+    "refine_hydro_expand": {
+      "n_in_envelope": 65,
+      "n_full_path": 121,
+      "max_error_over_in_envelope_path_peak": 0.02836594722061807,
+      "NRMSE_over_in_envelope_path_peak": 0.00903892853127013
+    },
+    "train_isochoric_uniaxial": {
+      "n_in_envelope": 26,
+      "n_full_path": 51,
+      "max_error_over_in_envelope_path_peak": 0.02279585218167529,
+      "NRMSE_over_in_envelope_path_peak": 0.008289470168714936
+    },
+    "check_reversible_loop": {
+      "n_in_envelope": 52,
+      "n_full_path": 82,
+      "max_error_over_in_envelope_path_peak": 0.022846300812617223,
+      "NRMSE_over_in_envelope_path_peak": 0.008305781136240822
+    },
+    "validate_permuted_A": {
+      "n_in_envelope": 26,
+      "n_full_path": 41,
+      "max_error_over_in_envelope_path_peak": 0.022173386778683375,
+      "NRMSE_over_in_envelope_path_peak": 0.006476293731865745
+    },
+    "check_small_shear": {
+      "n_in_envelope": 2,
+      "n_full_path": 2,
+      "max_error_over_in_envelope_path_peak": 5.649320110757797e-06,
+      "NRMSE_over_in_envelope_path_peak": 2.951768076754691e-06
+    },
+    "train_hydro_compress": {
+      "n_in_envelope": 31,
+      "n_full_path": 31,
+      "max_error_over_in_envelope_path_peak": 0.02774712541008479,
+      "NRMSE_over_in_envelope_path_peak": 0.011959742484167247
+    },
+    "train_uniaxial_free": {
+      "n_in_envelope": 26,
+      "n_full_path": 51,
+      "max_error_over_in_envelope_path_peak": 0.014850728593246387,
+      "NRMSE_over_in_envelope_path_peak": 0.005148033628516031
+    },
+    "check_10MPa_uniaxial_preload": {
+      "n_in_envelope": 11,
+      "n_full_path": 11,
+      "max_error_over_in_envelope_path_peak": 9.595857875648396e-05,
+      "NRMSE_over_in_envelope_path_peak": 4.086825789526608e-05
+    },
+    "train_uniaxial_compress": {
+      "n_in_envelope": 25,
+      "n_full_path": 31,
+      "max_error_over_in_envelope_path_peak": 0.013257634061192979,
+      "NRMSE_over_in_envelope_path_peak": 0.004987494923888351
+    },
+    "validate_triaxial_B": {
+      "n_in_envelope": 38,
+      "n_full_path": 41,
+      "max_error_over_in_envelope_path_peak": 0.01617187346989046,
+      "NRMSE_over_in_envelope_path_peak": 0.005732299379976753
+    },
+    "train_biaxial_free": {
+      "n_in_envelope": 35,
+      "n_full_path": 41,
+      "max_error_over_in_envelope_path_peak": 0.027747125410079766,
+      "NRMSE_over_in_envelope_path_peak": 0.010969203912560743
+    },
+    "validate_triaxial_A": {
+      "n_in_envelope": 26,
+      "n_full_path": 41,
+      "max_error_over_in_envelope_path_peak": 0.022173386778773667,
+      "NRMSE_over_in_envelope_path_peak": 0.006476293731899791
+    },
+    "refine_isochoric_uniaxial": {
+      "n_in_envelope": 51,
+      "n_full_path": 101,
+      "max_error_over_in_envelope_path_peak": 0.022787188628151694,
+      "NRMSE_over_in_envelope_path_peak": 0.008152641526101291
+    },
+    "train_coupled_J125": {
+      "n_in_envelope": 10,
+      "n_full_path": 56,
+      "max_error_over_in_envelope_path_peak": 0.019093646494730172,
+      "NRMSE_over_in_envelope_path_peak": 0.007156633157019116
+    },
+    "train_hydro_expand": {
+      "n_in_envelope": 33,
+      "n_full_path": 61,
+      "max_error_over_in_envelope_path_peak": 0.027747125410079808,
+      "NRMSE_over_in_envelope_path_peak": 0.009059404892615036
+    },
+    "train_coupled_J095": {
+      "n_in_envelope": 32,
+      "n_full_path": 56,
+      "max_error_over_in_envelope_path_peak": 0.027747125410079777,
+      "NRMSE_over_in_envelope_path_peak": 0.012451121643263558
+    }
+  }
+}

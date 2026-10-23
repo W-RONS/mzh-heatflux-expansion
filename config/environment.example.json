@@ -1,0 +1,9 @@
+{
+  "matlab_executable": "/Applications/MATLAB_R2025b.app/bin/matlab",
+  "comsol_root": "/Applications/COMSOL64/Multiphysics",
+  "runtime_root": "work/runtime",
+  "compiler": "/usr/bin/clang",
+  "threads": 4,
+  "comsol_preferences_root": "",
+  "platform_verified": "macOS arm64 only; Windows/Linux not verified"
+}

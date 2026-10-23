@@ -1,0 +1,12 @@
+{
+  "actual_native_COMSOL_solve": true,
+  "coefficient_mu_Pa": 97496.418218739185,
+  "alpha": 3.7192558130199029,
+  "G_Pa": 181307.06010433263,
+  "energy_convention_match_relative_error": 4.7703026396749248E-5,
+  "small_strain_shear_parameter_error": 1.6052232295855434E-16,
+  "reaction_balance_relative_error": 1.5305616788203134E-11,
+  "material_fit_error_to_average_data": 0.029826885230980975,
+  "saved_readback_difference_Pa": 0,
+  "saved_readback_pass": true
+}

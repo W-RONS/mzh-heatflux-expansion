@@ -1,0 +1,60 @@
+{
+  "TBBA": {
+    "native_peak_tensor_csv_max_error_Pa": 5.0067901611328125E-6,
+    "native_peak_mises_csv_max_error_Pa": 5.0067901611328125E-6,
+    "reference_coordinates_error_m": 5.2041704279304213E-18,
+    "explicit_R_weight_vs_Simpson_thickness_error_m": 4.0657581468206416E-20,
+    "difference_from_original_spatial_average_m": 8.4852299889205381E-7,
+    "original_average_frame": [
+      "spatial",
+      "spatial"
+    ],
+    "fixture_pressure_rule_error_Pa": 1.0430812835693359E-7,
+    "contact_at_peak": {
+      "pair1": {
+        "max_opening_m": 4.8150759636025074E-5,
+        "mean_positive_opening_m": 2.1235204281610703E-5,
+        "max_compressive_penalty_Pa": 4.87914028861275E+8,
+        "contact_force_N": 5054.6646738750605
+      },
+      "pair2": {
+        "max_opening_m": 0.00010319762059897715,
+        "mean_positive_opening_m": 1.8012338445090475E-5,
+        "max_compressive_penalty_Pa": 1.685768610346303E+8,
+        "contact_force_N": 5054.6646738750542
+      }
+    },
+    "read_only_no_new_solves": true,
+    "material_envelope_screen_pass": false,
+    "export_consistency_pass": true
+  },
+  "PIB": {
+    "native_peak_tensor_csv_max_error_Pa": 5.0067901611328125E-6,
+    "native_peak_mises_csv_max_error_Pa": 5.0067901611328125E-6,
+    "reference_coordinates_error_m": 5.2041704279304213E-18,
+    "explicit_R_weight_vs_Simpson_thickness_error_m": 4.7433845046240819E-20,
+    "difference_from_original_spatial_average_m": 1.0683237999739592E-6,
+    "original_average_frame": [
+      "spatial",
+      "spatial"
+    ],
+    "fixture_pressure_rule_error_Pa": 1.0430812835693359E-7,
+    "contact_at_peak": {
+      "pair1": {
+        "max_opening_m": 6.93906959526966E-5,
+        "mean_positive_opening_m": 3.05021800067587E-5,
+        "max_compressive_penalty_Pa": 6.1436129701101661E+8,
+        "contact_force_N": 5893.6606929805484
+      },
+      "pair2": {
+        "max_opening_m": 0.00012922124750957357,
+        "mean_positive_opening_m": 2.5309640571432253E-5,
+        "max_compressive_penalty_Pa": 2.2587840452888891E+8,
+        "contact_force_N": 5893.6606929804975
+      }
+    },
+    "read_only_no_new_solves": true,
+    "material_envelope_screen_pass": false,
+    "export_consistency_pass": true
+  }
+}

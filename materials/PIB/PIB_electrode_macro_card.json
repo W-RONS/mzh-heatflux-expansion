@@ -1,0 +1,60 @@
+{
+  "actual_COMSOL_solve": true,
+  "K_Pa": 15324812168.025518,
+  "G_Pa": 9976375386.589857,
+  "E_Pa": 24592578083.471203,
+  "nu": 0.23254073400888145,
+  "density_kg_m3": 1478.2958398112755,
+  "K_residual": 5.551115123125783e-17,
+  "G_residual": 5.551115123125783e-17,
+  "zero_material_relaxation_by_assumption": true,
+  "readback_difference_Pa": 0,
+  "name": "PIB electrode 100-cycle-average elastic self-consistent reference",
+  "version": "20261023_operating_envelope_v1",
+  "constitutive_model": "isotropic compressible hyperelastic invariant polynomial",
+  "energy_definition": "W=G0/2*x+K0/2*d^2+b1*(y-x)+b2*x^2+b3*d^3/3+b4*d^4/4+b5*d*x+b6*d^2*x; x=I1bar-3,y=I2bar-3,d=Jel-1",
+  "coefficients_b_Pa": [
+    -396735438.8544527,
+    -2293143443.820472,
+    -9518196709.96068,
+    33073204249.813316,
+    7476850628.447696,
+    -25632285937.27214
+  ],
+  "COMSOL_Ws": "(9976375386.5898571[Pa]/2)*(solid.I1Cel/solid.Jel^(2/3)-3)+(15324812168.025518[Pa]/2)*(solid.Jel-1)^2+(-396735438.85445273[Pa])*(((solid.I2Cel/solid.Jel^(4/3)-3)-(solid.I1Cel/solid.Jel^(2/3)-3)))+(-2293143443.8204718[Pa])*((solid.I1Cel/solid.Jel^(2/3)-3)^2)+(-9518196709.96068[Pa])*((solid.Jel-1)^3/3)+(33073204249.813316[Pa])*((solid.Jel-1)^4/4)+(7476850628.4476957[Pa])*((solid.Jel-1)*(solid.I1Cel/solid.Jel^(2/3)-3))+(-25632285937.272141[Pa])*((solid.Jel-1)^2*(solid.I1Cel/solid.Jel^(2/3)-3))",
+  "viscoelastic_branches": [],
+  "plasticity": false,
+  "relaxation_by_assumption": 0,
+  "free_volume_expansion_target": 0.3,
+  "free_isotropic_linear_expansion_target": 0.09139288306110593,
+  "thermal_alpha_per_K": 0.0001,
+  "mechanical_envelope": {
+    "max_abs_log_elastic_principal_stretch": 0.05,
+    "Jel_range_sampled": [
+      0.94,
+      1.16
+    ],
+    "interpretation": "screening range, not a proven entire cube; sampled validation only; mechanical F is Ftotal/Fthermal",
+    "outside_action": "mark outside material qualification; never clip displacement, stress, temperature or eigenstrain",
+    "requirements_simultaneous": true,
+    "numerically_checked_only_along_sampled_paths": true
+  },
+  "max_in_envelope_training_stress_error": 0.027747125410079735,
+  "max_in_envelope_withheld_stress_error": 0.022173386778773667,
+  "status": "qualified_elastic_reference_for_macro_pilot_with_local_screen",
+  "physical_validation": false,
+  "large_mechanical_domain_qualification": false,
+  "full_30pct_mechanical_volume_response_export_accepted": false,
+  "limitations": [
+    "The broad finite-SC paths were solved up to J=1.30, but the compact conservative native surrogate failed the 3% broad-domain criterion. Only the stated smaller elastic-mechanical envelope is qualified.",
+    "PIB weak measured hysteresis and cycle drift deliberately omitted; zero loss is a comparison assumption, not experimental zero loss.",
+    "Reference spheres, perfect bonding and finite Neo-Hookean hard phases are assumptions; no damage, interfacial slip, compaction law or particle lithiation constitutive changes.",
+    "30% is free eigen-volume growth; not a certified 30% elastic mechanical deformation.",
+    "No thermophysical parameters identified here; inherited k,Cp,alpha are virtual-drive preparation settings."
+  ],
+  "native_COMSOL_verified": true,
+  "native_receipt": "data/macro_native_receipt.json",
+  "macro_10MPa_preload_verified": true,
+  "macro_driven_thermal_cycle_verified": false,
+  "full_30pct_free_volume_constrained_case_verified": false
+}

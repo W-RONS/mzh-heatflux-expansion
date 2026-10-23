@@ -1,0 +1,23 @@
+{
+  "pass": true,
+  "scope": "Recompiled C callback compared with archived COMSOL GlobalEquations references and a free thermal-decomposition unit check; NOT a new native COMSOL solve",
+  "tests": {
+    "small_axial": {
+      "increments": 120,
+      "max_stress_difference_Pa": 1.9744038581848145e-06,
+      "max_plastic_alpha_difference": 0.0,
+      "pass": true
+    },
+    "axial_2pct": {
+      "increments": 120,
+      "max_stress_difference_Pa": 2.682209014892578e-06,
+      "max_plastic_alpha_difference": 0.0,
+      "pass": true
+    },
+    "free_30vol": {
+      "max_abs_stress_Pa": 1.2019060601131084e-06,
+      "max_abs_mechanical_strain": 2.2350159304639158e-17,
+      "pass": true
+    }
+  }
+}

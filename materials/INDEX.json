@@ -1,0 +1,22 @@
+{
+  "selected": "Ver1.0 single TBBA / average-elastic PIB",
+  "PIB": {
+    "binder": "PIB/PIB_average_Ogden_verified_card.json",
+    "electrode": "PIB/PIB_electrode_macro_card.json",
+    "SC_parameters": "PIB/parameters.json",
+    "macro_call": "../src/matlab/apply_pib_electrode_macro_material.m",
+    "fit_core": "../src/python/fit_pib_average.py",
+    "raw_data": "../data/raw/PIB"
+  },
+  "TBBA": {
+    "binder": "TBBA/TBBA_joint_candidate.json",
+    "electrode_incremental": "TBBA/incremental_sc_parameters.json",
+    "linear_reference_only": "TBBA/TBBA_updated_linear_SC_card.json",
+    "native_core": "../src/native/tbba_sc_thermal.c",
+    "macro_call": "../src/matlab/configure_sc_external_thermal.m",
+    "fit_core": "../src/python/tbba_joint_fit.py",
+    "raw_data": "../data/raw/TBBA",
+    "dual_regime_selected": false
+  },
+  "physical_validation": false
+}

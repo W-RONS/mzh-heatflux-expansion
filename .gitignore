@@ -1,0 +1,17 @@
+work/
+config/local.json
+__pycache__/
+*.pyc
+*.dylib
+*.dll
+*.so
+*.mph
+*.mphbin
+*.mphstatus
+*.pid
+*.port
+*.lock
+.DS_Store
+login.properties
+comsol*.prefs
+.env

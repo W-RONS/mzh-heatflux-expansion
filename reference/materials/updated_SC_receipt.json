@@ -1,0 +1,33 @@
+{
+  "actual_COMSOL_solve": true,
+  "K_equilibrium_Pa": 1.4956133515057322E+10,
+  "G_equilibrium_Pa": 9.9110194793490143E+9,
+  "K_high_Pa": 1.4956393364014894E+10,
+  "G_high_Pa": 9.9112800491155148E+9,
+  "readback_difference_Pa": 0,
+  "intrinsic_binder_bulk_relaxation": false,
+  "effective_bulk_relaxation_retained": true,
+  "reference_porosity": 0.3,
+  "phi": [
+    0.50756938705966548,
+    0.08789867155634612,
+    0.068888586135205446,
+    0.035643355248782982,
+    0.3
+  ],
+  "phase_K_Pa": [
+    9.80746089049338E+10,
+    3.5128205128205124E+10,
+    1.25E+9,
+    8.3333333333333321E+9,
+    0
+  ],
+  "phase_G_instantaneous_Pa": [
+    6.6639411283728531E+10,
+    1.0E+10,
+    527758.7497143331,
+    3.8461538461538458E+9,
+    0
+  ],
+  "scope": "initial unyielded small-mechanical-strain linearization of joint-fit finite viscoelastoplastic binder; does not replace nonlinear plastic interface"
+}

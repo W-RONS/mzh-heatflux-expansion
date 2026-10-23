@@ -1,0 +1,32 @@
+{
+  "checked_date": "2026-10-24",
+  "source_version": "等效热流-自洽模型Ver1.0",
+  "checks": {
+    "portable_syntax_and_paths": "PASS",
+    "raw_csv_conversion": "PASS",
+    "PIB_average_binder_refit": "PASS",
+    "TBBA_saved_parameter_replay": "PASS",
+    "PIB_electrode_energy_reduction_from_archived_SC_paths": "PASS",
+    "TBBA_recompiled_C_vs_archived_COMSOL_points": "PASS",
+    "free_30vol_C_callback_unit_check": "PASS",
+    "PIB_4608_element_model_rebuild_and_10MPa_preload": "PASS",
+    "reference_cutaway_and_thickness_replot": "PASS"
+  },
+  "not_passed": {
+    "fresh_TBBA_native_COMSOL_smoke": "BLOCKED by external-material security preference in newly launched temporary service; C callback replay is NOT a fresh native COMSOL solve"
+  },
+  "not_executed": [
+    "new TBBA macro preload through this portable server",
+    "full thermal cycle using ported launcher",
+    "full SC path regeneration",
+    "full TBBA parameter re-optimization",
+    "100 macro cycles"
+  ],
+  "global_COMSOL_preferences_byte_identical_before_after": true,
+  "new_full_macro_cycles_run": 0,
+  "physical_validation": false,
+  "material_envelope_pass_for_original_cycle1": false,
+  "permission_scope": "Only project temporary preferences were prepared; installation/global policy not modified",
+  "optional_existing_server_connection_tested": false,
+  "reference_results_are_original_COMSOL_solutions": true
+}

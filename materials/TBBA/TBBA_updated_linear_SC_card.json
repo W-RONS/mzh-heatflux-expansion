@@ -1,0 +1,24 @@
+{
+  "binder": "TBBA",
+  "type": "linear_unyielded_self_consistent_reference_with_nonlinear_interface_separate",
+  "K_infinity_Pa": 14956133515.0573,
+  "G_infinity_Pa": 9911019479.34901,
+  "K_instantaneous_Pa": 14956393364.05565,
+  "G_instantaneous_Pa": 9911280049.074656,
+  "density_kg_m3": 1478.2958398112755,
+  "branches": [
+    {
+      "tau_s": 1.4796031526774633,
+      "K_Pa": 259848.99834998703,
+      "G_Pa": 260569.72564570716
+    }
+  ],
+  "intrinsic_binder_bulk_relaxation": false,
+  "effective_bulk_relaxation": true,
+  "withheld_spectrum_error_over_relaxation_span": [
+    1.8410751149086482e-06,
+    1.8410986885485669e-06
+  ],
+  "physical_validation": false,
+  "full_nonlinear_composite_law": false
+}

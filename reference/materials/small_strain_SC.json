@@ -1,0 +1,12 @@
+{
+  "actual_COMSOL_solve": true,
+  "K_Pa": 1.5324812168025518E+10,
+  "G_Pa": 9.9763753865898571E+9,
+  "E_Pa": 2.4592578083471203E+10,
+  "nu": 0.23254073400888145,
+  "density_kg_m3": 1478.2958398112755,
+  "K_residual": 5.5511151231257827E-17,
+  "G_residual": 5.5511151231257827E-17,
+  "zero_material_relaxation_by_assumption": true,
+  "readback_difference_Pa": 0
+}

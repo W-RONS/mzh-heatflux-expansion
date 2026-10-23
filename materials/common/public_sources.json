@@ -1,0 +1,46 @@
+[
+  {
+    "id": "S1",
+    "title": "NIST: Composition of silicon",
+    "url": "https://physics.nist.gov/cgi-bin/Star/compos.pl?matno=014&mode=text",
+    "retrieved": "2026-10-22",
+    "supports": "Silicon density 2.330 g/cm3.",
+    "method": "NIST reference table"
+  },
+  {
+    "id": "S2",
+    "title": "DelRio, Cook and Boyce (2015), Fracture strength of micro- and nano-scale silicon components",
+    "url": "https://robertfcook.org/wp-content/uploads/2023/06/delrio_2015_strength_silicon_review.pdf",
+    "doi": "10.1063/1.4919540",
+    "retrieved": "2026-10-22",
+    "supports": "Section II B and Appendix: isotropic polycrystalline estimate E=163 GPa, nu=0.223.",
+    "method": "Published elastic averaging, not measurement of the user powder"
+  },
+  {
+    "id": "S3",
+    "title": "Thompson et al. (2026), High Pressure Densification Investigation of Li3PS4 and Li6PS5Cl Solid Electrolytes",
+    "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.75195",
+    "doi": "10.1002/adfm.75195",
+    "retrieved": "2026-10-22",
+    "supports": "Ambient theoretical LPSCl density range 1.77-1.88 g/cm3; choose 1.85 within this range for reference.",
+    "method": "Published reference density range; 1.85 is an analyst-selected reference"
+  },
+  {
+    "id": "S4",
+    "title": "Torii et al. (2025), First-Principles Investigation of Mechanical Properties and Anisotropy of Argyrodite Li6PS5Cl Crystal Electrolytes",
+    "url": "https://doi.org/10.1021/acs.jpcc.5c05116",
+    "doi": "10.1021/acs.jpcc.5c05116",
+    "retrieved": "2026-10-22",
+    "supports": "Table 1: calculated polycrystalline E=27.4 GPa and nu=0.37.",
+    "method": "DFT prediction, not measured powder-compact modulus",
+    "access": "Publisher indexed full-text result; direct full-text open returned 403"
+  },
+  {
+    "id": "S5",
+    "title": "Orion Specialty carbon blacks: Technical Data Asia Pacific",
+    "url": "https://orioncarbons.com/wp-content/uploads/2024/02/24_10_22_td_0112_farbrusstabelle_apac_english_web.pdf",
+    "retrieved": "2026-10-22",
+    "supports": "PDF page 3: specific gravity 1.7-1.9 g/cm3; select 1.8 as reference.",
+    "method": "Manufacturer technical table; skeletal density, not loose/tapped powder density"
+  }
+]

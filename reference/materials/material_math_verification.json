@@ -1,0 +1,12 @@
+{
+  "generated_phase_energy_stress_relative_error": 2.5993327035149854e-15,
+  "generated_phase_stress_tangent_relative_error": 4.420277031162796e-16,
+  "Hill_angular_projection_relative_error": 3.1086244689504383e-15,
+  "macro_energy_major_symmetry_error_GPa": 1.0658141036401503e-14,
+  "macro_sampled_acoustic_min_eigenvalue_Pa": 7624347741.690366,
+  "acoustic_states": 343,
+  "directions_per_state": 64,
+  "acoustic_domain_max_abs_log_principal_stretch": 0.05,
+  "stability_is_sampled_not_global_proof": true,
+  "pass": true
+}

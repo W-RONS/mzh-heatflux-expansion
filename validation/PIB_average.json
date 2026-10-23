@@ -1,0 +1,10 @@
+{
+  "G_Pa": 181307.0601042426,
+  "alpha": 3.7192558130261424,
+  "NRMSE": 0.029826885230980975,
+  "relative_G_difference_from_current": 4.9649173661237e-13,
+  "alpha_difference_from_current": 6.23945339839338e-12,
+  "all100_used_for_average_not_holdout": true,
+  "zero_dissipation_is_model_assumption": true,
+  "reproduction_pass": true
+}

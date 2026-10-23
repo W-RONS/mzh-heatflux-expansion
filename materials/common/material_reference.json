@@ -1,0 +1,85 @@
+{
+  "status": "composition_and_constituent_references_prepared_not_homogenized",
+  "confirmation": "User confirmed all percentages are dry-solid mass fractions on 2026-10-22.",
+  "electrode": "silicon_composite_negative_electrode",
+  "original_image_binder": "PU",
+  "binder_replacement_rule": "4.66 wt% dry binder, separately PIB or TBBA; equal mass, not verified equal actual binder volume",
+  "original_carbon_mass_fractions": [
+    0.0015,
+    0.0419
+  ],
+  "carbon_simplification": "Merged into generic carbon powder at 4.34 wt%, per user instruction; CNT/VGCF shape and reinforcement omitted.",
+  "last_image_column": "Excluded: no heading; not treated as dry masses.",
+  "components": [
+    {
+      "id": "Si",
+      "name": "硅",
+      "mass_fraction": 0.8,
+      "density_kg_m3": 2330,
+      "density_status": "public_reference_S1",
+      "E_Pa": 163000000000.0,
+      "nu": 0.223,
+      "elastic_status": "isotropic_crystalline_reference_S2_not_lithiated",
+      "identity_status": "user_pure_silicon_assumed_crystalline",
+      "solid_normalized_volume_fraction": 0.7250991243709506,
+      "volume_fraction_in_porosity_p": "(1-p)*0.725099124371"
+    },
+    {
+      "id": "SE",
+      "name": "硫化物电解质",
+      "mass_fraction": 0.11,
+      "density_kg_m3": 1850,
+      "density_status": "selected_within_public_range_S3",
+      "E_Pa": 27400000000.0,
+      "nu": 0.37,
+      "elastic_status": "DFT_crystal_reference_S4_not_compact_measurement",
+      "identity_status": "Li6PS5Cl_surrogate_actual_LZSP_formula_unverified",
+      "solid_normalized_volume_fraction": 0.12556953079478017,
+      "volume_fraction_in_porosity_p": "(1-p)*0.125569530795"
+    },
+    {
+      "id": "binder",
+      "name": "待替换粘结剂",
+      "mass_fraction": 0.0466,
+      "density_kg_m3": 1000,
+      "density_status": "ASSUMPTION_shared_PIB_TBBA_not_measured",
+      "E_Pa": null,
+      "nu": null,
+      "elastic_status": "use_adopted_pure_binder_models_only_not_composite_constants",
+      "identity_status": "PU_placeholder_replaced_with_PIB_or_TBBA",
+      "solid_normalized_volume_fraction": 0.09841226590743635,
+      "volume_fraction_in_porosity_p": "(1-p)*0.0984122659074"
+    },
+    {
+      "id": "carbon",
+      "name": "合并导电碳",
+      "mass_fraction": 0.0434,
+      "density_kg_m3": 1800,
+      "density_status": "midpoint_reference_from_S5",
+      "E_Pa": null,
+      "nu": null,
+      "elastic_status": "unspecified_do_not_substitute_graphite_or_fiber_modulus",
+      "identity_status": "user_authorized_generic_carbon_powder_surrogate",
+      "solid_normalized_volume_fraction": 0.050919078926832825,
+      "volume_fraction_in_porosity_p": "(1-p)*0.0509190789268"
+    }
+  ],
+  "porosity": null,
+  "porosity_status": "unknown_not_assumed_zero; volume fractions are normalized to solids only",
+  "zero_void_mixture_density_reference_kg_m3": 2111.8511997303935,
+  "bulk_density_expression_kg_m3": "(1-p)*2111.85119973",
+  "composite_mechanical_parameters_identified": false,
+  "macro_baseline": {
+    "E_Pa": 80000000000.0,
+    "nu": 0.3,
+    "status": "inherited_original_demo_only_not_derived_from_recipe; not_applied_to_any_model_here"
+  },
+  "warnings": [
+    "Original Gemini layer was NCM cathode. This recipe is a silicon anode; no silent layer reassignment or battery solve has been performed.",
+    "Do not multiply pure-binder moduli by mass or volume fraction and call the result an identified electrode constitutive law.",
+    "TBBA adopted parameters are a 1D tensile effective model. No 3D compressive/volumetric identification has been completed.",
+    "TBBA specimen slack and measurement_offset_Pa are not intrinsic composite electrode laws. Do not set the entire compressed electrode tension-only.",
+    "The original pure_binder_parameters_original.json contains the superseded TBBA Maxwell fit. Use only its PIB entry; use TBBA_adopted_parameters.json for current TBBA.",
+    "Common assumed binder density holds reference volumes equal. Measured PIB and TBBA densities may yield different volume fractions at equal dry mass."
+  ]
+}

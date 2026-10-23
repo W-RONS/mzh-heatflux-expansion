@@ -1,0 +1,8 @@
+{
+  "library_sha256": "665ac49dc13b5b9aeb0087dd3518731be83274572ff36ddf0c2cd417ededef6a",
+  "header_matches_frozen_parameters": true,
+  "source_sha256": "fd4e19688ea885da8c0fe0f2803559efcbb4a9ced67df9972db977ab40e38e41",
+  "compiler": "/usr/bin/clang",
+  "built_from_run_parameters": true,
+  "native_COMSOL_validation": false
+}

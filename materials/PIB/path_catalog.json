@@ -1,0 +1,97 @@
+[
+  {
+    "name": "train_hydro_expand",
+    "role": "train",
+    "n": 61
+  },
+  {
+    "name": "train_hydro_compress",
+    "role": "train",
+    "n": 31
+  },
+  {
+    "name": "train_uniaxial_free",
+    "role": "train",
+    "n": 51
+  },
+  {
+    "name": "train_uniaxial_compress",
+    "role": "train",
+    "n": 31
+  },
+  {
+    "name": "train_isochoric_uniaxial",
+    "role": "train",
+    "n": 51
+  },
+  {
+    "name": "train_isochoric_shear",
+    "role": "train",
+    "n": 51
+  },
+  {
+    "name": "train_biaxial_free",
+    "role": "train",
+    "n": 41
+  },
+  {
+    "name": "train_coupled_J095",
+    "role": "train",
+    "n": 56
+  },
+  {
+    "name": "train_coupled_J110",
+    "role": "train",
+    "n": 56
+  },
+  {
+    "name": "train_coupled_J125",
+    "role": "train",
+    "n": 56
+  },
+  {
+    "name": "validate_triaxial_A",
+    "role": "validate",
+    "n": 41
+  },
+  {
+    "name": "validate_triaxial_B",
+    "role": "validate",
+    "n": 41
+  },
+  {
+    "name": "validate_permuted_A",
+    "role": "isotropy",
+    "n": 41
+  },
+  {
+    "name": "refine_hydro_expand",
+    "role": "refine",
+    "n": 121
+  },
+  {
+    "name": "refine_isochoric_uniaxial",
+    "role": "refine",
+    "n": 101
+  },
+  {
+    "name": "refine_triaxial_A",
+    "role": "refine",
+    "n": 81
+  },
+  {
+    "name": "check_reversible_loop",
+    "role": "loop",
+    "n": 82
+  },
+  {
+    "name": "check_10MPa_uniaxial_preload",
+    "role": "preload",
+    "n": 11
+  },
+  {
+    "name": "check_small_shear",
+    "role": "small",
+    "n": 2
+  }
+]

@@ -1,0 +1,57 @@
+{
+  "phi": [
+    0.5075693870596655,
+    0.08789867155634612,
+    0.06888858613520545,
+    0.03564335524878298,
+    0.3
+  ],
+  "K_Pa": [
+    98074608904.9338,
+    35128205128.205124,
+    2500000000.0,
+    8333333333.333332,
+    0
+  ],
+  "G_Pa": [
+    66639411283.72853,
+    10000000000.0,
+    181307.06010433263,
+    3846153846.153846,
+    0
+  ],
+  "alpha": [
+    2.0,
+    2.0,
+    3.719255813019903,
+    2.0,
+    2.0
+  ],
+  "names": [
+    "Si",
+    "SE",
+    "binder",
+    "carbon",
+    "void"
+  ],
+  "density_kg_m3": 1478.2958398112755,
+  "energy": "W_r=2G_r/a_r^2*(sum(lambda_bar_i^a_r)-3)+K_r/2*(J_r-1)^2",
+  "stress_measure": "first Piola, work conjugate to F in reference coordinates",
+  "assumptions": [
+    "Initial isotropic equivalent reference spheres and perfect bonding retained.",
+    "PIB: 100-cycle average elastic Ogden, measured weak hysteresis omitted.",
+    "Si/SE/carbon finite-strain Neo-Hookean extensions are new constitutive assumptions using previous small-strain K/G; no fracture or lithium-dependent properties.",
+    "Reference phase fractions weight reference stress/energy averages. Current porosity inferred from macro volume minus solid phase volume, not fixed to 30%.",
+    "Finite increment SC will isotropically project the nominal tangent including skew sector; not a full spatial field solution.",
+    "Macroscale eigen-expansion is separate from mechanical elastic F; avoid applying free volume growth twice."
+  ],
+  "acceptance": {
+    "root_residual_max": 1e-07,
+    "phase_average_relative_tolerance": 1e-06,
+    "small_strain_SC_difference_max": 0.005,
+    "native_vs_energy_relative_tolerance": 0.005,
+    "increment_half_relative_stress_difference_max": 0.01,
+    "macro_surrogate_relative_stress_error_max": 0.03,
+    "mechanical_load_unload_work_error_fraction_max": 0.01
+  }
+}

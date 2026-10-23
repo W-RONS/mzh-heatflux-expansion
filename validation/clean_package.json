@@ -1,0 +1,34 @@
+{
+  "source_ancestral_directory_required": false,
+  "full_macro_cycles_run": 0,
+  "stages": [
+    {
+      "stage": "check",
+      "returncode": 0
+    },
+    {
+      "stage": "data",
+      "returncode": 0
+    },
+    {
+      "stage": "fit-pib",
+      "returncode": 0
+    },
+    {
+      "stage": "check-tbba-fit",
+      "returncode": 0
+    },
+    {
+      "stage": "build-library",
+      "returncode": 0
+    },
+    {
+      "stage": "native-check",
+      "returncode": 0
+    },
+    {
+      "stage": "fit-pib-electrode",
+      "returncode": 0
+    }
+  ]
+}
