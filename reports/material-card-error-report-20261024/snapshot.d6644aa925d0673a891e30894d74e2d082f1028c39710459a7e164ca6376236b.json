@@ -593,63 +593,6 @@
         ]
       }
     },
-    "diameter_thickness_profile": {
-      "rows": [
-        {
-          "material": "TBBA",
-          "peakTimeS": 1800,
-          "radialSamples": 64,
-          "throughThicknessSamples": 8,
-          "centerDeltaHUm": 39.38489797319755,
-          "minimumDeltaHUm": 25.33254540565714,
-          "edgeSampleDeltaHUm": 26.049947503983496,
-          "reconstructedAreaAverageUm": 36.643178606597196,
-          "reviewedBoundaryIntegralAverageUm": 36.791781016573495,
-          "averageConsistencyErrorPct": 0.403901104731402
-        },
-        {
-          "material": "PIB",
-          "peakTimeS": 1800,
-          "radialSamples": 64,
-          "throughThicknessSamples": 8,
-          "centerDeltaHUm": 39.55097894799876,
-          "minimumDeltaHUm": 24.420936766008243,
-          "edgeSampleDeltaHUm": 25.454675684415054,
-          "reconstructedAreaAverageUm": 36.32221129811076,
-          "reviewedBoundaryIntegralAverageUm": 36.4715637724087,
-          "averageConsistencyErrorPct": 0.4095038952262562
-        }
-      ],
-      "source": {
-        "label": "冻结峰值积分点位移：沿直径局部厚度增量重建",
-        "files": [
-          "/Volumes/Data/Matlab-Comsol/calculations/20260930_211701_MZH仿真/等效热流-自洽模型Ver1.0/data/cycle1/TBBA_peak_incremental_stress.csv",
-          "/Volumes/Data/Matlab-Comsol/calculations/20260930_211701_MZH仿真/等效热流-自洽模型Ver1.0/data/cycle1/PIB_peak_incremental_stress.csv",
-          "/Volumes/Data/Matlab-Comsol/calculations/20260930_211701_MZH仿真/等效热流-自洽模型Ver1.0/data/cycle1/TBBA_reviewed_electrode_thickness.csv",
-          "/Volumes/Data/Matlab-Comsol/calculations/20260930_211701_MZH仿真/等效热流-自洽模型Ver1.0/data/cycle1/PIB_reviewed_electrode_thickness.csv"
-        ],
-        "filters": [
-          "t=1800 s；layer=4复合电极；相对各自10 MPa预压的增量位移",
-          "64个径向中点×每个位置8个厚度积分点；镜像为沿直径坐标"
-        ],
-        "metricDefinitions": [
-          {
-            "label": "局部厚度增量重建",
-            "definition": "对每个径向位置，分别用最靠近上下表面的两个积分点线性外推半个单元至材料边界，并以顶部增量位移减去底部增量位移。",
-            "componentIds": [
-              "diameter-thickness-profile"
-            ]
-          },
-          {
-            "label": "面积平均一致性误差",
-            "definition": "重建剖面的参考投影面积加权平均相对于已核验边界积分厚度增量的绝对相对差；TBBA/PIB分别约0.40%/0.41%。",
-            "componentIds": [
-              "diameter-thickness-profile"
-            ]
-          }
-        ]
-      }
-    },
     "reproduction_status": {
       "rows": [
         {
