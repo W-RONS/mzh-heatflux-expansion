@@ -1,0 +1,27 @@
+{
+  "TBBA": {
+    "max_opening_um": 103.197620598977,
+    "delta_w_min_um": -54.28501899195801,
+    "delta_w_max_um": 63.75057245067904,
+    "delta_w_range_um": 118.03559144263704,
+    "contact_area_fraction": 0.44690550199371204,
+    "radial_contact_fraction": 0.671875,
+    "contact_boundary_mm": 3.342549558322629
+  },
+  "PIB": {
+    "max_opening_um": 129.221247509574,
+    "delta_w_min_um": -71.11293327619234,
+    "delta_w_max_um": 77.3672107033206,
+    "delta_w_range_um": 148.48014397951295,
+    "contact_area_fraction": 0.4010083500779201,
+    "radial_contact_fraction": 0.640625,
+    "contact_boundary_mm": 3.16626100502596
+  },
+  "method": {
+    "peak_time_s": 1800.0,
+    "radial_samples_per_material": 64,
+    "field": "electrode upper-interface axial displacement increment relative to each 10 MPa preload state",
+    "contact_definition": "paired material-reference axial closure; not closest-point finite-sliding contact",
+    "axisymmetric_reconstruction": true
+  }
+}

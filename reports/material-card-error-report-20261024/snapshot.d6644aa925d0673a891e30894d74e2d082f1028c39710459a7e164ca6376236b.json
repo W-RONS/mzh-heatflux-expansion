@@ -534,12 +534,71 @@
         ]
       }
     },
+    "interface_peak_topview": {
+      "rows": [
+        {
+          "material": "TBBA",
+          "peakTimeS": 1800,
+          "radialSamples": 64,
+          "displacementMinUm": -54.28501899195801,
+          "displacementMaxUm": 63.75057245067904,
+          "displacementRangeUm": 118.03559144263704,
+          "maxPairedOpeningUm": 103.197620598977,
+          "contactBoundaryRadiusMm": 3.342549558322629,
+          "estimatedAxisymmetricContactAreaPct": 44.690550199371204,
+          "contactDefinition": "固定材料参考坐标的轴向配对闭合量"
+        },
+        {
+          "material": "PIB",
+          "peakTimeS": 1800,
+          "radialSamples": 64,
+          "displacementMinUm": -71.11293327619234,
+          "displacementMaxUm": 77.3672107033206,
+          "displacementRangeUm": 148.48014397951295,
+          "maxPairedOpeningUm": 129.221247509574,
+          "contactBoundaryRadiusMm": 3.16626100502596,
+          "estimatedAxisymmetricContactAreaPct": 40.10083500779201,
+          "contactDefinition": "固定材料参考坐标的轴向配对闭合量"
+        }
+      ],
+      "source": {
+        "label": "冻结首圈峰值界面径向剖面：轴对称俯视重建",
+        "files": [
+          "/Volumes/Data/Matlab-Comsol/calculations/20260930_211701_MZH仿真/等效热流-自洽模型Ver1.0/data/cycle1/TBBA_upper_interface_peak_profile.csv",
+          "/Volumes/Data/Matlab-Comsol/calculations/20260930_211701_MZH仿真/等效热流-自洽模型Ver1.0/data/cycle1/PIB_upper_interface_peak_profile.csv",
+          "/Volumes/Data/Matlab-Comsol/calculations/20260930_211701_MZH仿真/等效热流-自洽模型Ver1.0/data/cycle1/TBBA_upper_interface_preload_profile.csv",
+          "/Volumes/Data/Matlab-Comsol/calculations/20260930_211701_MZH仿真/等效热流-自洽模型Ver1.0/data/cycle1/PIB_upper_interface_preload_profile.csv",
+          "/Volumes/Data/Matlab-Comsol/calculations/20260930_211701_MZH仿真/等效热流-自洽模型Ver1.0/data/cycle1/upper_interface_shape_review.json",
+          "/Volumes/Data/Matlab-Comsol/calculations/20260930_211701_MZH仿真/等效热流-自洽模型Ver1.0/data/cycle1/independent_review.json"
+        ],
+        "filters": [
+          "已有首圈t=1800 s峰值与各自10 MPa预压状态；无新求解",
+          "64个径向样本按轴对称假设绕轴旋转；同一半径各方位取同值"
+        ],
+        "metricDefinitions": [
+          {
+            "label": "上界面轴向位移增量",
+            "definition": "峰值时复合电极上表面轴向位移减去同一材料10 MPa预压状态的轴向位移；红色表示更大的向上位移/鼓起，不是局部厚度应变。",
+            "componentIds": [
+              "interface-peak-topview"
+            ]
+          },
+          {
+            "label": "估算轴对称接触面积",
+            "definition": "在唯一闭合量过零半径r_c处线性插值，并按(r_c/5 mm)^2计算中心接触圆面积比例；它依赖当前轴向配对定义，不是有限滑移最近点接触结果。",
+            "componentIds": [
+              "interface-peak-topview"
+            ]
+          }
+        ]
+      }
+    },
     "reproduction_status": {
       "rows": [
         {
           "item": "仓库",
           "status": "PASS",
-          "detail": "私有GitHub仓库W-RONS/mzh-heatflux-expansion；HEAD与origin/main均为9a1776738604…"
+          "detail": "私有GitHub仓库W-RONS/mzh-heatflux-expansion；精简复现基线提交为9a1776738604…，报告更新另行提交"
         },
         {
           "item": "原始CSV转换",
