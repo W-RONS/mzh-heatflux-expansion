@@ -1,0 +1,611 @@
+{
+  "surface": "report",
+  "title": "MZH自洽模型材料卡误差报告",
+  "generatedAt": "2026-10-24T12:00:00+08:00",
+  "report": {
+    "asOf": "2026-10-24"
+  },
+  "buildStatus": "complete",
+  "status": "reviewed-local-evidence",
+  "queries": {
+    "common_parameters": {
+      "rows": [
+        {
+          "phase": "Si",
+          "massFractionPct": 80,
+          "densityKgM3": 2330,
+          "electrodeVolumeFraction": 0.5075693871,
+          "elasticSetting": "E=163 GPa, nu=0.223",
+          "evidence": "公开未锂化Si替代值"
+        },
+        {
+          "phase": "硫化物电解质（电极内相）",
+          "massFractionPct": 11,
+          "densityKgM3": 1850,
+          "electrodeVolumeFraction": 0.0878986716,
+          "elasticSetting": "E=27.4 GPa, nu=0.37",
+          "evidence": "一般硫化物替代值，非本批LZSP实测"
+        },
+        {
+          "phase": "PIB或TBBA粘结剂",
+          "massFractionPct": 4.66,
+          "densityKgM3": 1000,
+          "electrodeVolumeFraction": 0.0688885861,
+          "elasticSetting": "PIB K=2.5 GPa；TBBA K=1.25 GPa",
+          "evidence": "密度为估值；TBBA K为用户设定半比"
+        },
+        {
+          "phase": "合并导电碳",
+          "massFractionPct": 4.34,
+          "densityKgM3": 1800,
+          "electrodeVolumeFraction": 0.0356433552,
+          "elasticSetting": "E=10 GPa, nu=0.30",
+          "evidence": "石墨替代碳黑建模值"
+        },
+        {
+          "phase": "孔隙",
+          "massFractionPct": null,
+          "densityKgM3": null,
+          "electrodeVolumeFraction": 0.3,
+          "elasticSetting": "参考态 K=G=0",
+          "evidence": "固定参考孔隙；无压密/损伤/演化"
+        }
+      ],
+      "source": {
+        "label": "冻结材料卡归档：共同配方与相参数",
+        "files": [
+          "/Volumes/Data/Matlab-Comsol/calculations/20260930_211701_MZH仿真/自洽模型材料卡/README.md",
+          "/Volumes/Data/Matlab-Comsol/calculations/20260930_211701_MZH仿真/自洽模型材料卡/common/adopted_setup.json",
+          "/Volumes/Data/Matlab-Comsol/calculations/20260930_211701_MZH仿真/自洽模型材料卡/common/material_reference.json"
+        ],
+        "filters": [
+          "Ver1.0当前基线；M5敏感性变体另列"
+        ],
+        "metricDefinitions": [
+          {
+            "label": "含孔电极体积分数",
+            "definition": "干基质量分数除以密度后在固相内归一，再乘以0.70；孔隙单列0.30。",
+            "componentIds": [
+              "common-parameters"
+            ]
+          }
+        ]
+      }
+    },
+    "model_setup": {
+      "rows": [
+        {
+          "group": "几何",
+          "parameter": "五层轴对称堆叠",
+          "value": "半径5 mm；厚度2/0.3/2/0.3/2 mm，总高6.6 mm",
+          "role": "下钢柱/对电极/SSE/复合电极/上钢柱"
+        },
+        {
+          "group": "机械边界",
+          "parameter": "预压与支承",
+          "value": "p0=10 MPa；k_frame=1e12 Pa/m；k_wall=2e11 Pa/m；k_contact=1e15 Pa/m",
+          "role": "钢—电极为无摩擦、仅受压轴向罚接触；内部电极—SSE完全粘结"
+        },
+        {
+          "group": "热驱动",
+          "parameter": "等效热流周期",
+          "value": "q0=353.7059447 W/m²；P=3600 s；T0=293.15 K",
+          "role": "仅复合电极为传热域；其余层为机械层"
+        },
+        {
+          "group": "热物性",
+          "parameter": "复合电极等效参数",
+          "value": "α=1e-4 K⁻¹；ρ=1478.29584 kg/m³；Cp=1000 J/(kg·K)；k=1 W/(m·K)",
+          "role": "共同热学基线，不是材料卡实验拟合量"
+        },
+        {
+          "group": "驱动目标",
+          "parameter": "自由体积膨胀",
+          "value": "30%体积目标，对应自由线应变9.1393%",
+          "role": "热学驱动目标，不等于允许30%机械体积应变"
+        },
+        {
+          "group": "离散",
+          "parameter": "网格与时间",
+          "value": "径向64；各层12/8/32/8/12；最大步10 s；rtol=1e-6",
+          "role": "输入配置；驱动工况尚无网格/时间步收敛误差"
+        }
+      ],
+      "source": {
+        "label": "GitHub精简复现包：五层模型共同配置",
+        "files": [
+          "/Volumes/Data/Matlab-Comsol/calculations/20260930_211701_MZH仿真/repositories/mzh-heatflux-expansion/config/model.json",
+          "/Volumes/Data/Matlab-Comsol/calculations/20260930_211701_MZH仿真/等效热流-自洽模型Ver1.0/inputs/model_config.json"
+        ],
+        "filters": [
+          "Ver1.0五层模型；10 MPa预压；单周期等效热流入口"
+        ],
+        "metricDefinitions": [
+          {
+            "label": "自由线应变",
+            "definition": "由(1+ε)^3-1=0.30得到ε=0.091392883；这是无约束热膨胀驱动量。",
+            "componentIds": [
+              "model-setup"
+            ]
+          }
+        ]
+      }
+    },
+    "current_error_summary": {
+      "rows": [
+        {
+          "material": "PIB",
+          "layer": "纯粘结剂实验拟合",
+          "metric": "NRMSE",
+          "split": "100圈平均中线",
+          "errorPct": 2.9827,
+          "reference": "实验循环平均中线",
+          "coverage": "0–30%夹具工程应变",
+          "qualification": "当前采用M7"
+        },
+        {
+          "material": "PIB",
+          "layer": "纯粘结剂对照",
+          "metric": "NRMSE",
+          "split": "Neo-Hookean对照",
+          "errorPct": 3.8922,
+          "reference": "同一100圈平均实验中线",
+          "coverage": "0–30%夹具工程应变",
+          "qualification": "对照模型；未采用"
+        },
+        {
+          "material": "PIB",
+          "layer": "电极宏观简化",
+          "metric": "最大归一应力分量误差",
+          "split": "训练路径",
+          "errorPct": 2.7747,
+          "reference": "有限F自洽(SC)合成路径",
+          "coverage": "max|ln(lambda_e)|≤0.05 且 0.94≤Jel≤1.16；仅已采样路径",
+          "qualification": "当前采用M8"
+        },
+        {
+          "material": "PIB",
+          "layer": "电极宏观简化",
+          "metric": "最大归一应力分量误差",
+          "split": "留出路径",
+          "errorPct": 2.2173,
+          "reference": "有限F自洽(SC)合成路径",
+          "coverage": "同上",
+          "qualification": "当前采用M8"
+        },
+        {
+          "material": "PIB",
+          "layer": "电极宏观简化",
+          "metric": "最大归一应力分量误差",
+          "split": "加密路径",
+          "errorPct": 2.8366,
+          "reference": "有限F自洽(SC)合成路径",
+          "coverage": "同上",
+          "qualification": "当前采用M8；略高于训练minimax值"
+        },
+        {
+          "material": "PIB",
+          "layer": "电极宏观简化候选",
+          "metric": "最大归一应力分量误差",
+          "split": "宽域六项候选",
+          "errorPct": 6.579,
+          "reference": "有限F自洽(SC)宽域合成路径",
+          "coverage": "扩大后的候选路径域",
+          "qualification": "超过3%目标；未采用"
+        },
+        {
+          "material": "TBBA",
+          "layer": "纯粘结剂实验拟合",
+          "metric": "NRMSE（180 kPa归一）",
+          "split": "循环训练：非5倍数圈",
+          "errorPct": 4.3111,
+          "reference": "实验循环试条",
+          "coverage": "0–30%夹具工程应变；完整历史连续推进",
+          "qualification": "当前采用M9"
+        },
+        {
+          "material": "TBBA",
+          "layer": "纯粘结剂实验拟合",
+          "metric": "NRMSE（180 kPa归一）",
+          "split": "全部100圈",
+          "errorPct": 4.2118,
+          "reference": "实验循环试条",
+          "coverage": "0–30%夹具工程应变；完整历史连续推进",
+          "qualification": "训练与留出圈合并统计"
+        },
+        {
+          "material": "TBBA",
+          "layer": "纯粘结剂实验拟合",
+          "metric": "NRMSE（180 kPa归一）",
+          "split": "早期圈",
+          "errorPct": 7.5483,
+          "reference": "实验循环试条",
+          "coverage": "0–30%夹具工程应变",
+          "qualification": "早期历史区间"
+        },
+        {
+          "material": "TBBA",
+          "layer": "纯粘结剂实验拟合",
+          "metric": "NRMSE（180 kPa归一）",
+          "split": "后期圈",
+          "errorPct": 3.0076,
+          "reference": "实验循环试条",
+          "coverage": "0–30%夹具工程应变",
+          "qualification": "后期历史区间"
+        },
+        {
+          "material": "TBBA",
+          "layer": "纯粘结剂实验拟合",
+          "metric": "NRMSE（180 kPa归一）",
+          "split": "首圈",
+          "errorPct": 14.4947,
+          "reference": "实验循环首圈",
+          "coverage": "0–30%夹具工程应变",
+          "qualification": "当前单模型最明显短板"
+        },
+        {
+          "material": "TBBA",
+          "layer": "纯粘结剂实验拟合",
+          "metric": "峰值归一RMSE",
+          "split": "单次拉伸A训练",
+          "errorPct": 7.4193,
+          "reference": "试样A峰前曲线",
+          "coverage": "约0–965.7%夹具工程应变（峰前）",
+          "qualification": "当前采用M9；不是断裂误差"
+        },
+        {
+          "material": "TBBA",
+          "layer": "纯粘结剂实验拟合",
+          "metric": "峰值归一RMSE",
+          "split": "单次拉伸B训练",
+          "errorPct": 5.12,
+          "reference": "试样B峰前曲线",
+          "coverage": "约0–698.9%夹具工程应变（峰前）",
+          "qualification": "当前采用M9；不是断裂误差"
+        },
+        {
+          "material": "TBBA",
+          "layer": "纯粘结剂实验拟合",
+          "metric": "NRMSE（180 kPa归一）",
+          "split": "循环留出：5倍数圈",
+          "errorPct": 3.8527,
+          "reference": "同一试样留出圈",
+          "coverage": "0–30%夹具工程应变",
+          "qualification": "当前采用M9"
+        },
+        {
+          "material": "TBBA",
+          "layer": "纯粘结剂实验拟合",
+          "metric": "峰值归一RMSE",
+          "split": "单次拉伸C留出",
+          "errorPct": 5.2966,
+          "reference": "试样C峰前曲线",
+          "coverage": "约0–861.5%夹具工程应变（峰前）",
+          "qualification": "当前采用M9；不是断裂误差"
+        },
+        {
+          "material": "TBBA",
+          "layer": "原生C回调实现",
+          "metric": "最大误差/总应力峰值",
+          "split": "归档COMSOL材料点回放",
+          "errorPct": 0.0004,
+          "reference": "冻结COMSOL材料点响应",
+          "coverage": "小机械应变历史核验；含2%轴向路径",
+          "qualification": "当前部署M11；实现一致性而非物理误差"
+        }
+      ],
+      "source": {
+        "label": "当前PIB/TBBA材料卡与误差说明",
+        "files": [
+          "/Volumes/Data/Matlab-Comsol/calculations/20260930_211701_MZH仿真/自洽模型材料卡/拟合误差与检查阈值说明.md",
+          "/Volumes/Data/Matlab-Comsol/calculations/20260930_211701_MZH仿真/自洽模型材料卡/current_cards/PIB/PIB_average_Ogden_verified_card.json",
+          "/Volumes/Data/Matlab-Comsol/calculations/20260930_211701_MZH仿真/自洽模型材料卡/current_cards/PIB/PIB_electrode_macro_card.json",
+          "/Volumes/Data/Matlab-Comsol/calculations/20260930_211701_MZH仿真/自洽模型材料卡/current_cards/TBBA/TBBA_joint_candidate.json",
+          "/Volumes/Data/Matlab-Comsol/calculations/20260930_211701_MZH仿真/自洽模型材料卡/historical_cards/M11/external_native_receipt.json"
+        ],
+        "metricDefinitions": [
+          {
+            "label": "NRMSE",
+            "definition": "RMSE除以该记录指定的归一化尺度；PIB平均曲线和TBBA 180 kPa固定尺度不是同一分母，不能直接横比。",
+            "componentIds": [
+              "current-errors",
+              "pib-card",
+              "tbba-card"
+            ]
+          },
+          {
+            "label": "最大归一应力分量误差",
+            "definition": "每条SC路径上各应力分量误差除以该路径峰值；衡量宏观能量函数对SC路径的缩减误差，不是对电极实验误差。",
+            "componentIds": [
+              "current-errors",
+              "pib-card"
+            ]
+          }
+        ]
+      }
+    },
+    "stage_matrix": {
+      "rows": [
+        {
+          "stage": "M0-PIB",
+          "role": "历史纯膜识别",
+          "training": "循环1–3圈；4–10圈验证；21–100外推",
+          "simplification": "Neo-Hookean + 单Maxwell；早期有效参数",
+          "errorReference": "纯PIB循环实验",
+          "error": "训练1.757%；验证2.524%；21–100圈8.085% NRMSE",
+          "strainCoverage": "0–30%夹具工程应变",
+          "status": "已被M7替代"
+        },
+        {
+          "stage": "M0-TBBA",
+          "role": "历史纯膜识别",
+          "training": "循环1–3圈；4–10圈验证；11–20检查；21–100外推",
+          "simplification": "率无关塑性 + 失载/皱起观测修正",
+          "errorReference": "纯TBBA循环实验",
+          "error": "训练3.964%；验证4.528%；11–20圈6.269%；21–100圈12.408% NRMSE",
+          "strainCoverage": "0–30%夹具工程应变",
+          "status": "已被M9替代"
+        },
+        {
+          "stage": "M1",
+          "role": "三维相本构与初始SC频谱",
+          "training": "继承M0；SC频谱为模型计算",
+          "simplification": "球形相、完全结合、固定30%孔隙；TBBA小应变SLS+J2",
+          "errorReference": "无新增实验拟合误差",
+          "error": "仅阶段数值检查；未形成物理验证误差",
+          "strainCoverage": "处女态小应变切线；有限应变未验证",
+          "status": "历史基线"
+        },
+        {
+          "stage": "M2-PIB",
+          "role": "单支路线性电极卡",
+          "training": "SC复谱交错频点拟合；独立频点验证",
+          "simplification": "K/G各一条同tau Maxwell支路；无塑性",
+          "errorReference": "对SC复谱松弛幅度",
+          "error": "独立K/G最大相对误差2.15e-7/2.17e-7（约0.0000215%/0.0000217%）",
+          "strainCoverage": "无穷小应变、处女态小扰动",
+          "status": "历史小扰动参考"
+        },
+        {
+          "stage": "M2-TBBA",
+          "role": "单支路线性电极卡",
+          "training": "SC复谱交错频点拟合；独立频点验证",
+          "simplification": "未屈服线性Prony卡；不含塑性历史",
+          "errorReference": "对SC复谱松弛幅度",
+          "error": "独立K/G最大相对误差9.47e-6/9.48e-6（约0.000947%/0.000948%）",
+          "strainCoverage": "无穷小应变、处女态小扰动",
+          "status": "历史小扰动参考"
+        },
+        {
+          "stage": "M3",
+          "role": "固定参照SC-TFA原型",
+          "training": "继承M1；虚拟快/慢加载、保持、卸载与反向路径",
+          "simplification": "固定线性SC参照；塑性本征应变；数值正则化250 Pa·s",
+          "errorReference": "对精确Prony卷积和步长加密",
+          "error": "线性剪切/体积归一误差2.97e-7/1.11e-6；塑性状态步长差3.18e-8",
+          "strainCoverage": "宏观1–2%；粘结剂最大主应变<5%筛查",
+          "status": "近似原型，非最终卡"
+        },
+        {
+          "stage": "M4",
+          "role": "增量自洽材料接口",
+          "training": "继承M1；10个COMSOL增量路径",
+          "simplification": "每步更新相状态、算法切线和SC比较刚度；一阶平均场/初始定位记忆闭合",
+          "errorReference": "Prony卷积、步长与闭合残差",
+          "error": "线性剪切/体积约7.6e-6；步长应力差为塑性效应的1.75%；alpha变化0.001362%",
+          "strainCoverage": "0.01%线性、1%和2%轴向；粘结剂主应变<5%",
+          "status": "数值实现完成，未做电极实验验证"
+        },
+        {
+          "stage": "M5",
+          "role": "结构/参数敏感性条件卡",
+          "training": "41情景×2材料；沿用M1/M4参数，无新实验训练",
+          "simplification": "椭球形状、取向、界面柔度及相/粘结剂参数单因子或组合扫描",
+          "errorReference": "数值端点、频谱、角积分和时间步复核",
+          "error": "各向同性Prony最大误差0.0126%；角加密最大2.54e-8%；时间步应力误差<塑性效应2%",
+          "strainCoverage": "线性端点；非线性抽查为2%宏观应变、粘结剂主应变≤5%",
+          "status": "80张可接受条件卡；不是统计置信区间"
+        },
+        {
+          "stage": "M6-PIB",
+          "role": "代表圈有限应变候选",
+          "training": "18圈等权训练；22圈验证；81–100圈预留",
+          "simplification": "Neo-Hookean平衡 + 单Maxwell；完整历史不清零",
+          "errorReference": "纯PIB循环实验",
+          "error": "训练4.160%；验证4.493%；81–100圈7.849%；全100圈5.445% NRMSE",
+          "strainCoverage": "0–30%夹具工程应变",
+          "status": "未采用"
+        },
+        {
+          "stage": "M7-PIB",
+          "role": "当前纯粘结剂卡",
+          "training": "100圈加载/卸载等应变插值、等权平均后取中线",
+          "simplification": "一项Ogden近弹性；忽略弱滞回和圈间漂移",
+          "errorReference": "纯PIB实验平均中线",
+          "error": "NRMSE 2.9827%；Neo-Hookean对照3.8922%",
+          "strainCoverage": "0–30%夹具工程应变；PIB单次至约2000%仅核查、不入拟合",
+          "status": "当前采用"
+        },
+        {
+          "stage": "M8-PIB",
+          "role": "当前电极宏观能量卡",
+          "training": "M7相本构生成有限F多轴SC train/validate/refine路径",
+          "simplification": "6系数整体不变量能量；零Maxwell、零塑性",
+          "errorReference": "对SC合成路径应力分量",
+          "error": "训练最大2.7747%；留出2.2173%；加密2.8366%；宽域候选最大6.579%未采用",
+          "strainCoverage": "max|ln(lambda_e)|≤0.05且0.94≤Jel≤1.16，仅已采样路径",
+          "status": "当前采用；首圈0.0694已越界，实际误差未量化"
+        },
+        {
+          "stage": "M9-TBBA",
+          "role": "当前纯膜识别+增量SC参数",
+          "training": "非5倍数圈训练、5倍数圈留出；单次A/B峰前训练、C全部留出",
+          "simplification": "Ogden + 单Maxwell + J2线性/立方硬化；失载观测项不迁移入电极",
+          "errorReference": "纯TBBA试条实验",
+          "error": "循环训练4.311%；留出3.853%；全100圈4.212%；C留出5.297%；首圈14.495%",
+          "strainCoverage": "循环0–30%；单次A/B峰前约0–966%/0–699%；C留出至约862%（均为夹具工程应变）",
+          "status": "当前采用单模型；三维SC仍为小机械应变核"
+        },
+        {
+          "stage": "M10-TBBA",
+          "role": "低/高循环双区间候选",
+          "training": "低1–10圈（5、10留出）；高21–100圈（每5圈留出）；11–20平滑过渡；A/B训练、C留出",
+          "simplification": "两参数组连续过渡；状态不清零；高循环Y/H/指数继承",
+          "errorReference": "纯TBBA试条实验",
+          "error": "全100圈3.066%；低训练/留出6.097%/3.829%；高训练/留出2.522%/2.494%；首圈12.668%",
+          "strainCoverage": "循环0–30%；单次峰前同M9",
+          "status": "未采用；未重新SC均匀化"
+        },
+        {
+          "stage": "M11-TBBA",
+          "role": "当前原生外部材料部署",
+          "training": "继承M9，无新拟合；归档COMSOL材料点响应回放",
+          "simplification": "98状态；热伸长剥离；小应变核+客观StVK式扩展",
+          "errorReference": "C回调对冻结COMSOL材料点",
+          "error": "最大应力误差/峰值4.00e-6（0.000400%）；状态时间误差9.10e-15 s",
+          "strainCoverage": "已核验2%轴向材料点；hist98=0.05仅暂定监测值",
+          "status": "当前Ver1.0部署；不是物理误差"
+        }
+      ],
+      "source": {
+        "label": "自洽模型材料卡M0–M11阶段索引及原始参数容器",
+        "files": [
+          "/Volumes/Data/Matlab-Comsol/calculations/20260930_211701_MZH仿真/自洽模型材料卡/材料卡索引.md",
+          "/Volumes/Data/Matlab-Comsol/calculations/20260930_211701_MZH仿真/自洽模型材料卡/catalog/候选与参数差异表.md",
+          "/Volumes/Data/Matlab-Comsol/calculations/20260930_211701_MZH仿真/自洽模型材料卡/training_data/README.md"
+        ],
+        "filters": [
+          "阶段粒度；同一阶段内候选以采用/未采用状态合并说明"
+        ],
+        "metricDefinitions": [
+          {
+            "label": "应变覆盖",
+            "definition": "实验卡用夹具行程/25 mm得到的工程应变；SC/数值卡用其各自的宏观应变、机械对数主伸长或局部粘结剂筛查量。不同定义不得直接视为同一材料极限。",
+            "componentIds": [
+              "stage-matrix"
+            ]
+          }
+        ]
+      }
+    },
+    "macro_boundaries": {
+      "rows": [
+        {
+          "check": "材料范围监测",
+          "TBBA": "hist98≈0.140，超过暂定0.05",
+          "PIB": "max|ln(lambda_e)|≈0.0694，超过拟合0.05",
+          "meaning": "两者指标不同；触发不等于材料失效或计算错误；首圈实际状态误差均未量化"
+        },
+        {
+          "check": "钢柱—电极接触",
+          "TBBA": "最大配对轴向张开约103.20 μm",
+          "PIB": "最大配对轴向张开约129.22 μm",
+          "meaning": "固定参考轴向罚函数近似下的计算量；未验证有限滑移最近点接触"
+        },
+        {
+          "check": "热驱动离散误差",
+          "TBBA": "未做驱动工况网格/时间步收敛",
+          "PIB": "未做驱动工况网格/时间步收敛",
+          "meaning": "现无可报告的宏观总离散误差"
+        },
+        {
+          "check": "自由膨胀与机械适用域",
+          "TBBA": "30%自由体积目标；实际约30.895%",
+          "PIB": "30%自由体积目标；实际约31.026%",
+          "meaning": "对应自由线膨胀9.1393%，不等于允许30%机械体积变形"
+        }
+      ],
+      "source": {
+        "label": "等效热流-自洽模型Ver1.0冻结说明与阈值解释",
+        "files": [
+          "/Volumes/Data/Matlab-Comsol/calculations/20260930_211701_MZH仿真/等效热流-自洽模型Ver1.0/README.md",
+          "/Volumes/Data/Matlab-Comsol/calculations/20260930_211701_MZH仿真/等效热流-自洽模型Ver1.0/拟合误差与检查阈值说明.md"
+        ],
+        "metricDefinitions": [
+          {
+            "label": "暂定0.05检查值",
+            "definition": "PIB中是当前宏观能量函数路径筛选边界；TBBA中是hist98粘结剂机械应变上界的监测提示。两者定义不同，均非实验失效阈值。",
+            "componentIds": [
+              "macro-boundaries",
+              "pib-card",
+              "tbba-card"
+            ]
+          }
+        ]
+      }
+    },
+    "reproduction_status": {
+      "rows": [
+        {
+          "item": "仓库",
+          "status": "PASS",
+          "detail": "私有GitHub仓库W-RONS/mzh-heatflux-expansion；HEAD与origin/main均为9a1776738604…"
+        },
+        {
+          "item": "原始CSV转换",
+          "status": "PASS",
+          "detail": "10份原始CSV；100圈连续性与尺寸换算核查"
+        },
+        {
+          "item": "PIB纯膜重拟合",
+          "status": "PASS",
+          "detail": "100圈平均Ogden拟合重现"
+        },
+        {
+          "item": "TBBA保存参数回放",
+          "status": "PASS",
+          "detail": "不重新优化；核对保存参数的连续100圈误差"
+        },
+        {
+          "item": "PIB电极能量缩减",
+          "status": "PASS",
+          "detail": "用归档SC路径重现限定域拟合"
+        },
+        {
+          "item": "TBBA C回调与归档材料点",
+          "status": "PASS",
+          "detail": "重编译C回调对归档COMSOL点；非新的原生COMSOL求解"
+        },
+        {
+          "item": "PIB五层重建与10 MPa预压",
+          "status": "PASS",
+          "detail": "4608单元模型从零重建并预压"
+        },
+        {
+          "item": "新TBBA原生COMSOL smoke",
+          "status": "BLOCKED",
+          "detail": "新临时服务的外部材料安全偏好未放行"
+        },
+        {
+          "item": "完整热循环精简入口重跑",
+          "status": "NOT EXECUTED",
+          "detail": "未重新运行完整3600 s周期"
+        },
+        {
+          "item": "物理验证",
+          "status": "FALSE",
+          "detail": "没有复合电极实验验证；精简复现成功不提升物理可信等级"
+        }
+      ],
+      "source": {
+        "label": "GitHub精简复现仓库状态（2026-10-24）",
+        "url": "https://github.com/W-RONS/mzh-heatflux-expansion",
+        "files": [
+          "/Volumes/Data/Matlab-Comsol/calculations/20260930_211701_MZH仿真/repositories/mzh-heatflux-expansion/validation/reproduction_status.json",
+          "/Volumes/Data/Matlab-Comsol/calculations/20260930_211701_MZH仿真/repositories/mzh-heatflux-expansion/work/documentation_upload_verification.json"
+        ],
+        "evidenceFlow": [
+          {
+            "title": "本地Git状态",
+            "detail": "git rev-parse HEAD origin/main均返回9a1776738604ded5b9d48e4607cf72518ff0f348；工作树干净。"
+          },
+          {
+            "title": "远端文档核对",
+            "detail": "documentation_upload_verification.json记录远端文档逐字节一致；参数与求解文件未改。"
+          }
+        ]
+      }
+    }
+  },
+  "id": "report:0f47439e-fda1-4321-b5a2-5d0ec9606dc5"
+}
