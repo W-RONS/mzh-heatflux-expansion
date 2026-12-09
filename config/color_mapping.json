@@ -1,6 +1,6 @@
 {
   "operation": "visualization only",
-  "source_run": "/Users/wrs/Matlab-Comsol/calculations/20260930_211701_MZH仿真/outputs/five_layer_SSE2mm_20261006_110627",
+  "source_run": "research-archive/outputs/five_layer_SSE2mm_20261006_110627",
   "variable": "VM(sigma_loaded-sigma_preload)",
   "stress_unit": "kPa",
   "curve_unit": "kPa",

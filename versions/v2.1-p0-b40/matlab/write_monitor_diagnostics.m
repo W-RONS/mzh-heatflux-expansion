@@ -31,9 +31,9 @@ rec=struct('case',id,'material',name,'stage',stage,'synthetic_preflight_test',sy
  'SC_comparison_moduli_not_available_in_macro_surrogate',true,'physical_failure_declared',false);
 write_snapshot_json(fullfile(out,[id '_' stage '_report.json']),rec);
 if ~synthetic
- f=fopen(fullfile(r,'reports','自动预警报告.md'),'a','n','UTF-8');assert(f>0);cl=onCleanup(@() fclose(f)); %#ok<NASGU>
- fprintf(f,'\n## %s | %s\n\n最后可用时刻 %.9g s；已保存结果局部最大机械体积减少 %.6f%%；整层最大机械体积减少 %.6f%%。\n\n',id,stage,t(end),100*localMax,100*max(1-wholejm));
- if ~isempty(msg),fprintf(f,'求解器记录：%s\n\n',msg);end
- fprintf(f,'11%%是用户指定预警线，不作为材料失效判据。内部步触发时，最后可用输出可能位于触发前。\n');
+ f=fopen(fullfile(r,'reports','automatic_warning_report.md'),'a','n','UTF-8');assert(f>0);cl=onCleanup(@() fclose(f)); %#ok<NASGU>
+ fprintf(f,'\n## %s | %s\n\nLast available time %.9g s. Maximum local mechanical volume reduction %.6f%%. Maximum layer-average mechanical volume reduction %.6f%%.\n\n',id,stage,t(end),100*localMax,100*max(1-wholejm));
+ if ~isempty(msg),fprintf(f,'Solver message: %s\n\n',msg);end
+ fprintf(f,'The 11%% warning threshold is a diagnostic monitor. The last saved output can precede a warning triggered at an internal solver step.\n');
 end
 end

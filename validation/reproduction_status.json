@@ -1,6 +1,6 @@
 {
   "checked_date": "2026-10-24",
-  "source_version": "等效热流-自洽模型Ver1.0",
+  "source_version": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
   "checks": {
     "portable_syntax_and_paths": "PASS",
     "raw_csv_conversion": "PASS",

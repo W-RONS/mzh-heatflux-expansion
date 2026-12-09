@@ -2,7 +2,7 @@
   "identifier": "TBBA-CPE-PC2-C001",
   "material": "TBBA",
   "experimental_cycle": 1,
-  "display_label": "1循环",
+  "display_label": "Cycle 1",
   "branch_tag": "MZH-PC-v2.1.0-P0-B40-WIDE",
   "status": "P0_B40_WIDE_MATERIAL_CARD_NUMERICALLY_CHECKED",
   "K_equilibrium_Pa": 14325297306.5409,

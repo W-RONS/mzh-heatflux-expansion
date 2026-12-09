@@ -2,7 +2,7 @@
   "identifier": "PIB_C100",
   "material": "PIB",
   "experimental_cycle": 100,
-  "display_label": "100循环",
+  "display_label": "Cycle 100",
   "branch_tag": "MZH-PC-v2.1.0-P0-B40-WIDE",
   "status": "P0_B40_WIDE_MATERIAL_CARD_NUMERICALLY_CHECKED",
   "K_equilibrium_Pa": 16722494822.6179,

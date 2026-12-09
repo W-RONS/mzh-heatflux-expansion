@@ -29,6 +29,6 @@
   "binder_density_estimated": true,
   "effective_bulk_density_kg_m3": 1749.0,
   "user_requested_composition": true,
-  "conductive_additive_interpretation": "Interpret user typo 到电极 as 导电剂 (carbon), 2 vol%",
+  "conductive_additive_interpretation": "Conductive carbon is 2 vol%.",
   "note": "Fill all 10 vol% reference porosity with binder. Si, SE and carbon retain their total volume fractions."
 }

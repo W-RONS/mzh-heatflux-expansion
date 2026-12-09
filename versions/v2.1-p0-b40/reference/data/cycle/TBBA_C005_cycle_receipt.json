@@ -34,7 +34,7 @@
   "id": "TBBA_C005",
   "material": "TBBA",
   "experimental_cycle": 5,
-  "display_label": "5循环",
+  "display_label": "Cycle 5",
   "macro_cycles": 1,
   "independent_case": true,
   "max_projected_electrode_increment_m": 3.711197205526929e-05,

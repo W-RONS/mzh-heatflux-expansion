@@ -17,7 +17,7 @@ status=struct('status','RUNNING_EIGHT_INDEPENDENT_CYCLES','experimental_cycles',
 try
  for n=cfg.cycles(:)'
   for mat=reshape(cfg.materials,1,[])
-   name=mat{1};id=sprintf('%s_C%03d',name,n);status.current_case=id;status.current_label=sprintf('%d循环',n);write_snapshot_json(statusfile,status);
+   name=mat{1};id=sprintf('%s_C%03d',name,n);status.current_case=id;status.current_label=sprintf('Cycle %d',n);write_snapshot_json(statusfile,status);
    card=jsondecode(fileread(fullfile(r,'inputs',[id '_electrode_card.json'])));assert(card.macro_replacement_ready&&card.COMSOL_native_verified&&card.COMSOL_GE_path_verified);
    receipt=fullfile(r,'data','cycle',[id '_cycle_receipt.json']);
    if isfile(receipt),rr=jsondecode(fileread(receipt));assert(rr.actual_COMSOL_cycle_complete&&rr.saved_readback_pass);status.completed_cases{end+1}=id;continue;end
@@ -78,8 +78,8 @@ if ~isfile(pre)
  assert(x.pressure_Pa>0&&x.fixed_fixture_pressure_error_Pa<1&&x.reaction_balance_relative_error<1e-5&&x.contact_pressure_integral_relative_error<1e-3&&min(x.layer_min_J)>0&&abs(x.state_time_s)<1e-12);
  if n==1,assert(abs(x.pressure_Pa-cfg.preload_Pa)<5);end
  B=make_background(m,G,id,name,n,x);save(bg,'B','-v7.3');
- m.label(sprintf('%s | %d循环 | fixed first fixture binder-phase residual equilibrium t=0',name,n));mphsave(m,pre);ModelUtil.remove(['Pre' id]);
- write_snapshot_json(fullfile(r,'data','preload',[id '_preload_receipt.json']),struct('actual_COMSOL_solve',true,'id',id,'material',name,'experimental_cycle',n,'display_label',sprintf('%d循环',n),'source_geometry_model',source,'new_preload_background',true,'metrics',x,'model',pre,'w_pre_m',wp,'physical_validation',false));
+ m.label(sprintf('%s | Cycle %d | fixed first fixture binder-phase residual equilibrium t=0',name,n));mphsave(m,pre);ModelUtil.remove(['Pre' id]);
+ write_snapshot_json(fullfile(r,'data','preload',[id '_preload_receipt.json']),struct('actual_COMSOL_solve',true,'id',id,'material',name,'experimental_cycle',n,'display_label',sprintf('Cycle %d',n),'source_geometry_model',source,'new_preload_background',true,'metrics',x,'model',pre,'w_pre_m',wp,'physical_validation',false));
  fprintf('SNAPSHOT_PRELOAD_COMPLETE %s\n',id);
 else
  assert(isfile(bg));load(bg,'B');G=B.geometry;
@@ -95,8 +95,8 @@ end
 if ~isfile(ready)
  m=mphload(pre,['Ready' id]);m.hist.disable;apply_v2_thermal_inputs(m,r);m.param.set('q0',sprintf('%.17g[W/m^2]',cfg.common_q0_W_m2));m.param.set('preload_mode','0');m.param.set('sc_static','0');m.param.set('drive_on','1');m.param.set('qscale','1');m.param.set('Pcycle','3600[s]');m.component('c').physics('ht').feature('flux').set('q0','if(isdefined(t),drive_on*qscale*q0*sin(2*pi*t/Pcycle),0[W/m^2])');
  sol=create_time(m,'oneCycle','0 .01 .05 .1 .5 1 2 5 10 20 range(30,30,3600)','dsCycle',10);
- m.label(sprintf('%s | %d循环 | independent 3600 s cycle READY',name,n));m.modelPath(fullfile(r,'models','cycle'));mphsave(m,ready);ModelUtil.remove(['Ready' id]);
- write_snapshot_json(fullfile(r,'data','cycle',[id '_ready_receipt.json']),struct('model',ready,'solver',sol,'id',id,'experimental_cycle',n,'display_label',sprintf('%d循环',n),'macro_cycles',1,'preload_recomputed',true,'hold_pass',true,'physical_validation',false));
+ m.label(sprintf('%s | Cycle %d | independent 3600 s cycle READY',name,n));m.modelPath(fullfile(r,'models','cycle'));mphsave(m,ready);ModelUtil.remove(['Ready' id]);
+ write_snapshot_json(fullfile(r,'data','cycle',[id '_ready_receipt.json']),struct('model',ready,'solver',sol,'id',id,'experimental_cycle',n,'display_label',sprintf('Cycle %d',n),'macro_cycles',1,'preload_recomputed',true,'hold_pass',true,'physical_validation',false));
 end
 end
 
@@ -107,15 +107,15 @@ if isfile(solved),m=mphload(solved,tag);else,m=mphload(ready,tag);end
 m.hist.disable;ModelUtil.showProgress(fullfile(r,'logs',[id '_cycle_progress.log']));tick=tic;
 try
  if ~isfile(solved)
-  sol=char(m.result.dataset('dsCycle').getString('solution'));run_cycle_with_reports(m,sol,r,id,name);m.label(sprintf('%s | %d循环 | independent 3600 s cycle SOLVED',name,n));m.modelPath(fullfile(r,'models','cycle'));mphsave(m,solved);
+  sol=char(m.result.dataset('dsCycle').getString('solution'));run_cycle_with_reports(m,sol,r,id,name);m.label(sprintf('%s | Cycle %d | independent 3600 s cycle SOLVED',name,n));m.modelPath(fullfile(r,'models','cycle'));mphsave(m,solved);
  end
  rec=extract_five_cycle(m,id,r);curves=readtable(fullfile(r,'data',[id '_cycle_curves.csv']));load(fullfile(r,'data',[id '_preload_background.mat']),'B');G=B.geometry;
  dh=projected_thickness(m,G,'dsCycle')-projected_thickness(m,G,'dset1');dh=dh(:);assert(numel(dh)==height(curves)&&abs(dh(1))<1e-10);
  dhcheck=simpson_thickness(m,G,'dsCycle')-simpson_thickness(m,G,'dset1');thickerr=max(abs(dh-dhcheck(:)));assert(thickerr<1e-10);
- curves.experimental_cycle=repmat(n,height(curves),1);curves.cycle_label=repmat({sprintf('%d循环',n)},height(curves),1);curves.material_projected_area_delta_h_m=dh;
+ curves.experimental_cycle=repmat(n,height(curves),1);curves.cycle_label=repmat({sprintf('Cycle %d',n)},height(curves),1);curves.material_projected_area_delta_h_m=dh;
  curves.state_time_s=gv(m,'c.maxEl(scmat.state.hist97)','dsCycle');curves.visc_or_binder_seq_Pa=gv(m,'c.maxEl(scmat.state.hist100)','dsCycle');curves.PIB_branch_dissipation_J_m3=gv(m,'c.maxEl(scmat.state.hist99)','dsCycle');
  writetable(curves,fullfile(r,'data','cycle',[id '_cycle_curves.csv']));
- rec.id=id;rec.material=name;rec.experimental_cycle=n;rec.display_label=sprintf('%d循环',n);rec.macro_cycles=1;rec.independent_case=true;rec.model=solved;rec.electrode_card=fullfile(r,'inputs',[id '_electrode_card.json']);rec.max_projected_electrode_increment_m=max(dh);rec.end_projected_electrode_increment_m=dh(end);rec.state_time_error_s=max(abs(curves.state_time_s-curves.time_s));rec.maximum_visc_or_binder_seq_Pa=max(curves.visc_or_binder_seq_Pa);rec.initial_residual_energy_J_m3=0;rec.PIB_max_branch_dissipation_J_m3=max(curves.PIB_branch_dissipation_J_m3);
+ rec.id=id;rec.material=name;rec.experimental_cycle=n;rec.display_label=sprintf('Cycle %d',n);rec.macro_cycles=1;rec.independent_case=true;rec.model=solved;rec.electrode_card=fullfile(r,'inputs',[id '_electrode_card.json']);rec.max_projected_electrode_increment_m=max(dh);rec.end_projected_electrode_increment_m=dh(end);rec.state_time_error_s=max(abs(curves.state_time_s-curves.time_s));rec.maximum_visc_or_binder_seq_Pa=max(curves.visc_or_binder_seq_Pa);rec.initial_residual_energy_J_m3=0;rec.PIB_max_branch_dissipation_J_m3=max(curves.PIB_branch_dissipation_J_m3);
  geo=jsondecode(fileread(fullfile(r,'inputs',[id '_geometry.json'])));rec.reference_electrode_thickness_m=geo.electrode_reference_thickness_m;rec.cumulative_reference_thickness_increment_m=geo.electrode_reference_thickness_m-.0003;rec.residual_proxy_stretch=geo.lambda_res;rec.preloaded_projected_electrode_thickness_m=geo.electrode_reference_thickness_m+projected_thickness(m,G,'dset1');rec.peak_actual_electrode_thickness_m=rec.preloaded_projected_electrode_thickness_m+max(dh);rec.total_peak_thickness_relative_original_reference_m=rec.peak_actual_electrode_thickness_m-.0003;
  rec.common_q0_W_m2=double(m.param.evaluate('q0'));rec.rho_e_kg_m3=double(m.param.evaluate('rho_e'));rec.branch_tag=cfg_tag(r);rec.actual_start_pressure_Pa=B.metrics.pressure_Pa;rec.fixed_first_fixture_anchor_m=B.metrics.fixed_first_fixture_anchor_m;
  rec.fixture_pressure_rule_error_Pa=max(abs(curves.pressure_increment_Pa-1e12*curves.full_delta_thickness_m));rec.projected_thickness_integration_error_m=thickerr;rec.internal_stress_metric='PIB viscoelastic branch equivalent stress, TBBA binder equivalent stress';rec.elapsed_s=toc(tick);
@@ -124,7 +124,7 @@ try
  rec.numerical_screen_pass=rec.numerical_screen_pass&&rec.saved_readback_pass&&rec.state_time_error_s<1e-7&&rec.fixture_pressure_rule_error_Pa<1&&min(curves.PIB_branch_dissipation_J_m3)>-1e-6;
  write_snapshot_json(fullfile(r,'data','cycle',[id '_cycle_receipt.json']),rec);assert(rec.numerical_screen_pass,'Snapshot numerical consistency check failed; inspect receipt.');
  if n==1,assert(abs(rec.actual_start_pressure_Pa-500000)<5);write_snapshot_json(fullfile(r,'data',[id '_first_cycle_500kPa_baseline.json']),struct('target_preload_Pa',500000,'actual_start_pressure_Pa',rec.actual_start_pressure_Pa,'independent_new_preload',true,'old_10MPa_solution_reused',false,'pass',true));end
- fprintf('SNAPSHOT_CYCLE_COMPLETE %s %d循环 dh=%.8gum pressure=%.8gMPa stress=%.8gMPa minJ=%.8g elapsed=%.1fs\n',id,n,max(dh)*1e6,rec.max_pressure_Pa/1e6,rec.peak_battery_incremental_mises_Pa/1e6,rec.min_J,toc(tick));
+ fprintf('SNAPSHOT_CYCLE_COMPLETE %s Cycle %d dh=%.8gum pressure=%.8gMPa stress=%.8gMPa minJ=%.8g elapsed=%.1fs\n',id,n,max(dh)*1e6,rec.max_pressure_Pa/1e6,rec.peak_battery_incremental_mises_Pa/1e6,rec.min_J,toc(tick));
 catch ME
  try,mphsave(m,fullfile(r,'models','cycle',[id '_FAILURE_CHECKPOINT.mph']));catch,end
  try,write_monitor_diagnostics(m,r,id,name,'solver_failure',ME.message,false);catch DE,write_snapshot_json(fullfile(r,'data','alerts',[id '_diagnostic_extraction_failure.json']),struct('solver_error',ME.message,'diagnostic_error',DE.message));end
@@ -162,7 +162,7 @@ force=x.pressure_Pa*pi*G.R^2;rf=double(mphint2(m,'reacf(w)','line','selection',G
 bs=[G.high(1),G.low(2),G.high(4),G.low(5)];ep={'pc1','pc1','pc2','pc2'};ff=zeros(1,4);for j=1:4,ff(j)=double(mphint2(m,ep{j},'line','selection',bs(j),'dataset','dset1','intsurface','on'));end;x.contact_pressure_integral_relative_error=max(abs(ff-force))/max(force,1);x.state_time_s=gv(m,'c.maxEl(scmat.state.hist97)','dset1');x.residual_energy_J_m3=gv(m,'c.maxEl(scmat.state.hist99)','dset1');x.micro_seq_Pa=gv(m,'c.maxEl(scmat.state.hist100)','dset1');
 end
 function B=make_background(m,G,id,name,n,metrics)
-B=struct('name',id,'material',name,'experimental_cycle',n,'display_label',sprintf('%d循环',n),'geometry',G,'metrics',metrics,'expressions',{{'R','Z','solid.sr','solid.sphi','solid.sz','solid.srz','u','w','solid.J'}},'reference','Actual start under fixed first-cycle fixture; binder-only in-plane residual eigenstrain; same material coordinates and cylindrical basis');B.layers=cell(1,5);
+B=struct('name',id,'material',name,'experimental_cycle',n,'display_label',sprintf('Cycle %d',n),'geometry',G,'metrics',metrics,'expressions',{{'R','Z','solid.sr','solid.sphi','solid.sz','solid.srz','u','w','solid.J'}},'reference','Actual start under fixed first-cycle fixture; binder-only in-plane residual eigenstrain; same material coordinates and cylindrical basis');B.layers=cell(1,5);
 for j=1:5,B.layers{j}=mpheval(m,B.expressions,'dataset','dset1','solnum','end','selection',G.domains(j),'edim',2,'pattern','gauss','refine',1,'smooth','none');end
 end
 function d=projected_thickness(m,G,ds)

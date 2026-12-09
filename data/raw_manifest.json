@@ -1,18 +1,18 @@
 [
   {
-    "path": "data/raw/PIB/PIB-循环拉伸 (1).csv",
+    "path": "data/raw/PIB/PIB_cyclic_tension_part1.csv",
     "bytes": 3277779,
     "sha256": "9507efc94a1f05c2e7daff2c4850cf898d62cda6fcc9c2a9ff5a29eeef8db6b1",
     "encoding": "gb18030"
   },
   {
-    "path": "data/raw/PIB/PIB-循环拉伸 (2).csv",
+    "path": "data/raw/PIB/PIB_cyclic_tension_part2.csv",
     "bytes": 3370758,
     "sha256": "bc245a3295e339bfbbea1622ccf1329325abfd2fbe274ec3a5cfa6a093fb7008",
     "encoding": "gb18030"
   },
   {
-    "path": "data/raw/PIB/PIB-循环拉伸 (3).csv",
+    "path": "data/raw/PIB/PIB_cyclic_tension_part3.csv",
     "bytes": 433603,
     "sha256": "1dc47638c765c0fca87a6cf814fb64f4190616a57e59ad919932184832ced3a3",
     "encoding": "gb18030"
@@ -24,37 +24,37 @@
     "encoding": "gb18030"
   },
   {
-    "path": "data/raw/TBBA/TBBA循环拉伸2-1.csv",
+    "path": "data/raw/TBBA/TBBA_cyclic_tension_part1.csv",
     "bytes": 3303893,
     "sha256": "847860bb611df0fd3848350036d7324143a86c06f6d0c6a9cf7540adfccd08f2",
     "encoding": "gb18030"
   },
   {
-    "path": "data/raw/TBBA/TBBA循环拉伸2-2.csv",
+    "path": "data/raw/TBBA/TBBA_cyclic_tension_part2.csv",
     "bytes": 3376462,
     "sha256": "3f3fff4d0f69fcd5b4dcef8a208f7c958bf9fa72ff5ab7bb0d0f3ad076e97aec",
     "encoding": "gb18030"
   },
   {
-    "path": "data/raw/TBBA/TBBA循环拉伸2-3.csv",
+    "path": "data/raw/TBBA/TBBA_cyclic_tension_part3.csv",
     "bytes": 434107,
     "sha256": "73b0a2bc3de3eb9a0c8adb6920dd223b744e2af464febb276d3a7ca95e15898f",
     "encoding": "gb18030"
   },
   {
-    "path": "data/raw/TBBA/monotonic/TBBA-拉伸-2.csv",
+    "path": "data/raw/TBBA/monotonic/TBBA_monotonic_B.csv",
     "bytes": 663921,
     "sha256": "7eccbeca6e4b93552e28ac8b98c4b80f43d23b799ccb57d64e0f0d51cd14b0ed",
     "encoding": "gb18030"
   },
   {
-    "path": "data/raw/TBBA/monotonic/TBBA-拉伸-3.csv",
+    "path": "data/raw/TBBA/monotonic/TBBA_monotonic_C.csv",
     "bytes": 815687,
     "sha256": "53633add54021d1d8942e8104057e2a3461a780c9b716669b72a7613d54ecfca",
     "encoding": "gb18030"
   },
   {
-    "path": "data/raw/TBBA/monotonic/TBBA-拉伸.csv",
+    "path": "data/raw/TBBA/monotonic/TBBA_monotonic_A.csv",
     "bytes": 918374,
     "sha256": "6950c38906665c6e7f84b5a5e61002550acd0ea2a02811e5c3577d4dd5bafc7c",
     "encoding": "gb18030"

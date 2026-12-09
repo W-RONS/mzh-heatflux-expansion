@@ -1,11 +1,11 @@
-# 原始试验与训练/留出
+# Experimental data and fitting splits
 
-raw下10份GB18030 CSV：两材料各3个循环分段，共6份；PIB单次1份、TBBA单次3份，共4份。各3个循环段属于同一条连续100圈试验，不是独立重复样品。散列见raw_manifest.json。
+The raw directory contains ten GB18030 instrument exports: three cyclic segments and one monotonic test for PIB, and three cyclic segments and three monotonic tests for TBBA. The three segments for each material belong to one continuous 100-cycle test. File hashes are in [raw_manifest.json](raw_manifest.json).
 
-循环宽4 mm、标距25 mm，PIB厚0.686 mm、TBBA厚0.714 mm；标注50 mm/min。工程应变为夹具行程/标距，工程应力按初始面积。保持负载荷、低应变平台和原始时间，不逐圈归零。
+Cyclic specimens were 4 mm wide with a 25 mm gauge length, thicknesses of 0.686 mm for PIB and 0.714 mm for TBBA, and a reported rate of 50 mm/min. Engineering strain is crosshead travel divided by gauge length. Engineering stress uses the initial area. Raw time, negative load, and low-strain plateaus are retained.
 
-TBBA单次：A=TBBA-拉伸.csv，厚0.594 mm；B=TBBA-拉伸-2.csv，厚0.768 mm；C=TBBA-拉伸-3.csv，厚0.714 mm。各自尺寸由元数据读取。A/B峰前训练、C留出；循环非5倍数圈训练、5倍数圈验证，全历史连续推进。观测背景为一个全局线性项，不是材料内禀应力。原单次跌落没有标定断裂或损伤准则。
+For TBBA monotonic tension, the specimen thicknesses are 0.594 mm (A), 0.768 mm (B), and 0.714 mm (C). Each specimen's dimensions are read from its instrument export. The pre-peak portions of A/B are used for training and C is held out. Cycles divisible by five are held out while the material state advances continuously through all cycles. The observation baseline is modeled with a single global linear term. The monotonic load drop was not used to identify fracture or damage.
 
-PIB用100圈各加载/卸载按相同应变插值、等权平均、取中线拟合Ogden。全部100圈参与平均，不是100圈独立预测验证。PIB单次1.csv为另一路径核查数据，未用于当前平均拟合。
+For PIB, loading and unloading from all 100 cycles are interpolated to common strains and averaged with equal weights. An Ogden curve is fitted to the midpoint. The separate monotonic PIB file is used for a path check.
 
-reference/sc_paths/PIB是SC合成计算路径，用于宏观能量缩减，非实测电极数据。reference/cycle1是冻结版本的真实COMSOL首圈导出，非本次精简包新解。回线净路径功包含储能、塑性及观测影响，不全等于粘性耗散。同试样留出圈不替代独立重复试样验证。
+[PIB self-consistent paths](../reference/sc_paths/PIB) are synthetic homogenization data. [First-cycle outputs](../reference/cycle1) are archived COMSOL results. Net loop work includes changes in stored energy, plasticity, and observation effects. Within-specimen holdout cycles provide a separate check from testing independent replicate specimens.

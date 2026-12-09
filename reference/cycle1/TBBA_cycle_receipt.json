@@ -29,5 +29,5 @@
   "numerical_screen_pass": true,
   "material_envelope_screen_pass": false,
   "free_volume_target_check_pass": false,
-  "model": "/Volumes/Data/Matlab-Comsol/calculations/20260930_211701_MZH仿真/outputs/self_consistent_meanfield_20261022_155550/runs/finite_strain_30vol_20261022_225616/runs/five_layer_restored_20261023_190924/runs/one_cycle_heat_20261023_113653/models/TBBA_five_layer_one_cycle_SOLVED.mph"
+  "model": "research-archive/outputs/self_consistent_meanfield_20261022_155550/runs/finite_strain_30vol_20261022_225616/runs/five_layer_restored_20261023_190924/runs/one_cycle_heat_20261023_113653/models/TBBA_five_layer_one_cycle_SOLVED.mph"
 }

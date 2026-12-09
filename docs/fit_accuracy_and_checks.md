@@ -1,30 +1,26 @@
-# 拟合误差与暂定检查阈值说明
+# Fit accuracy and provisional monitoring thresholds
 
-本说明区分实验拟合误差、宏观简化函数对自洽计算的近似误差，以及代码暂定的监测阈值。**超过0.05检查值本身，不表示材料失效、模型计算错误，也不提供超出部分的误差数值。** 这些数值没有被用于裁剪应力、位移或膨胀。
+The recorded errors measure experimental fit, macroscopic reduction against synthetic self-consistent (SC) paths, or implementation agreement. The provisional 0.05 monitors do not clip stress, displacement, or expansion. Error above either threshold remains unquantified.
 
-## 已有拟合效果
-
-|对象及参照|已记录的误差|口径与范围|
+| Model and reference | Recorded error | Scope |
 |---|---|---|
-|纯PIB：100圈平均近弹性Ogden拟合|NRMSE约2.983%|对实验循环平均中线；采用约0–30%工程应变的数据；不代表保留了每圈滞回或单次断裂行为|
-|PIB均匀电极：当前宏观能量函数对SC合成路径|训练最大误差2.775%，留出2.217%，加密路径2.837%|应力分量误差按各路径峰值归一；仅统计当前选定的变形范围，不是电极实验误差|
-|PIB较宽机械变形域：同类六项能量候选|最大误差约6.579%，NRMSE约2.779%|宽域SC合成路径；未达到当时人为选定的最大误差3%目标，故采用缩小范围重新拟合的当前版本|
-|纯TBBA：单次拉伸与100圈联合拟合|循环训练NRMSE约4.31%，留出约3.85%，全100圈约4.21%|统一以180 kPa归一，包含失载/起皱与观测背景处理；非每圈均有相同精度|
-|纯TBBA：早期/后期循环子集|NRMSE约7.55%/3.01%|按当前参数文件中early/late子集统计，仍以180 kPa归一|
-|纯TBBA：单次拉伸留出试样C|峰值归一RMSE约5.30%|对应采用的单次拉伸曲线区段；不是断裂预测精度|
+| PIB neat film, one-term Ogden fit | NRMSE 2.983% | Midline of the 100-cycle average at about 0–30% engineering strain |
+| PIB electrode energy surrogate | Maximum 2.775% training, 2.217% holdout, 2.837% refined | Stress-component error normalized by the peak of each sampled SC path |
+| PIB wide-domain six-term candidate | Maximum 6.579%, NRMSE 2.779% | Synthetic paths in the wider domain; exceeded the chosen 3% target |
+| TBBA joint fit to cyclic and monotonic tension | NRMSE 4.31% training, 3.85% holdout, 4.21% pooled | Cyclic errors normalized by 180 kPa, with load-loss, wrinkling, and observation bias modeled |
+| TBBA early and late cycle subsets | NRMSE 7.55% and 3.01% | Saved early and late subsets, both normalized by 180 kPa |
+| TBBA monotonic tension specimen C | Peak-normalized RMSE 5.30% | Pre-peak portion of the held-out specimen |
 
-上述误差来自当前材料卡及已保存的拟合记录。PIB简化函数的误差是相对于SC计算，TBBA实验拟合的误差是相对于纯粘结剂试条，两者不能当成同一种误差横向比较。
+## The 0.05 monitors
 
-## 代码里的0.05是什么
+**PIB.** The energy surrogate was fitted and checked on selected SC states with max|ln(λₑ)| ≤ 0.05. The mechanical volume-ratio condition is 0.94 ≤ Jel ≤ 1.16. The archived first cycle reaches about 0.0694, outside the range used for the reported 2%–3% errors.
 
-**PIB：**代码先人为选取max|ln(lambda_e)|≤0.05的SC路径点，再拟合和核对宏观能量函数；同时记录0.94≤Jel≤1.16的机械体积比检查条件。0.05是当前函数的拟合/检查范围选择，不是从实验测得的5%材料极限，也没有证明它就是最大可用边界。已有实验和SC路径覆盖更大变形；原首圈最大指标约0.0694，超出当前误差统计范围，**该实际状态下的近似误差尚未单独量化**，不能直接套用上述2%–3%的统计。
+**TBBA.** The export code compares hist98, a conservative upper bound on the binder-phase mechanical strain tensor, with 0.05. The archived first cycle reaches approximately 0.140. A quantitative error study has yet to establish this threshold or the error at the archived state. Hist98 differs from test engineering strain and from maximum principal strain. The implementation uses a small-mechanical-strain kernel with an objective extension.
 
-**TBBA：**导出代码把hist98（粘结剂相机械应变张量的保守上界指标）与暂定0.05比较。当前未找到以误差随变形变化来确定这个具体阈值的定量依据；它是小机械应变平均场实现的监测提示，不是实验识别的材料极限。原首圈最大指标约0.140；该指标不等于试条工程应变，也不等于直接计算的最大主应变。它越过暂定值不能单独判定结果错误。底层仍采用小机械应变核与客观扩展，原首圈对应三维电极状态的模型误差尚未量化；纯膜拟合误差不能替代这项验证。
+The binder-phase metric for TBBA and the elastic principal stretch metric for PIB describe different quantities. The specified 30% free volume growth is a separate thermal driving target.
 
-两种材料的指标定义不同，不能拿0.140和0.0694直接比较材料变形能力。30%自由体积增长也不是上述机械变形指标。
+## Reading the first-cycle results
 
-## 首圈结果如何阅读
+The archived first cycle passed solve and output-consistency checks. Maximum local steel-interface opening was approximately 103.20 µm for TBBA and 129.22 µm for PIB under the existing contact approximation. Mesh and time-step convergence for thermal driving remain untested. The local stress peaks alone cannot identify the relaxation mechanism.
 
-现有首圈已经完成求解及输出一致性核对。钢柱配对界面局部最大开口约TBBA 103.20 μm、PIB 129.22 μm，是当前接触假设下的计算量，不代表实验确认的间隙或整个界面均匀张开。热驱动网格/步长收敛对照尚未完成，因此目前未给出这部分数值离散误差。需要分别核对接触与离散精度，不能由较小局部峰值应力单独确定松弛机制。
-
-历史JSON字段outside_material_envelope、material_envelope_screen_pass及旧图中的“qualification”沿用旧命名，实际只记录是否触发当时的检查条件，不是模型正确/错误、材料合格/不合格或实验验证结论。保留这些原始字段、图及历史记录便于追溯；当前解释以本说明为准。本次仅修订文字，没有改动材料参数、阈值、求解代码或原始结果，也没有启动新计算。
+The archived fields `outside_material_envelope` and `material_envelope_screen_pass`, and historical figures using “qualification,” report monitoring results. Material qualification requires independent evidence.

@@ -34,7 +34,7 @@
   "id": "PIB_C001",
   "material": "PIB",
   "experimental_cycle": 1,
-  "display_label": "1循环",
+  "display_label": "Cycle 1",
   "macro_cycles": 1,
   "independent_case": true,
   "max_projected_electrode_increment_m": 3.69638238039683e-05,

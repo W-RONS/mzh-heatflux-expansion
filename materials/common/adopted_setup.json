@@ -2,7 +2,7 @@
   "date": "2026-10-22",
   "status": "adopted_for_preparation_and_small_tests",
   "method_selected_by_user": "incremental_self_consistent_mean_field_with_plasticity",
-  "source_material_card": "/Volumes/Data/Matlab-Comsol/calculations/20260930_211701_MZH仿真/outputs/macro_recipe_reference_20261022_114014/inputs/material_reference.json",
+  "source_material_card": "research-archive/outputs/macro_recipe_reference_20261022_114014/inputs/material_reference.json",
   "user_confirmed": {
     "dry_mass_fractions": true,
     "porosity": 0.3,
@@ -14,7 +14,7 @@
   "components": [
     {
       "id": "Si",
-      "name": "硅",
+      "name": "Silicon",
       "w": 0.8,
       "rho": 2330,
       "E": 163000000000,
@@ -24,7 +24,7 @@
     },
     {
       "id": "SE",
-      "name": "硫化物电解质",
+      "name": "Sulfide electrolyte",
       "w": 0.11,
       "rho": 1850,
       "E": 27400000000,
@@ -34,7 +34,7 @@
     },
     {
       "id": "binder",
-      "name": "PIB或TBBA",
+      "name": "PIB or TBBA",
       "w": 0.0466,
       "rho": 1000,
       "solid_volume_fraction": 0.09841226590743636,
@@ -42,7 +42,7 @@
     },
     {
       "id": "carbon",
-      "name": "合并导电碳",
+      "name": "Combined conductive carbon",
       "w": 0.0434,
       "rho": 1800,
       "E": 10000000000,
@@ -133,7 +133,7 @@
       "evidence": "Deviatoric viscoelasticity of a constituent may yield both volumetric and deviatoric viscoelasticity after homogenization."
     }
   ],
-  "adoption_instruction": "先按这个讨论方案来，做一些准备工作；我把那个工作暂停了，你推进一下这边的工作",
+  "adoption_instruction": "Adopted as the baseline for this study.",
   "accepted_baseline": {
     "TBBA": "three-dimensional small-strain tensor SLS plus associated J2, linear isotropic hardening, symmetric tension/compression; finite-strain extension not established",
     "shape": "equivalent spherical phases, statistical isotropy",

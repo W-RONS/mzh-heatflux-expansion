@@ -1,485 +1,485 @@
 {
-  "source_version": "等效热流-自洽模型Ver1.0",
+  "source_version": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
   "source_archive_modified": false,
   "selected_sources": [
     {
       "path": "materials/PIB/PIB_electrode_macro_card.json",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "materials/PIB/PIB_electrode_macro_card.json",
       "sha256": "16124aa0267cdfd1cebdff2c4614a885493a83ca9cdaae3b3d6025f281fbe17e"
     },
     {
       "path": "materials/PIB/PIB_average_Ogden_verified_card.json",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "materials/PIB/PIB_average_Ogden_verified_card.json",
       "sha256": "b20da92b003a93845f943c2a88ae0da3f44db1270a6e771473e9396588ab237a"
     },
     {
       "path": "materials/TBBA/incremental_sc_parameters.json",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "materials/TBBA/incremental_sc_parameters.json",
       "sha256": "612fb27ba13fef0565c875d93e9136234afd0ad6c191af625d396c09e92f0ab0"
     },
     {
       "path": "materials/TBBA/TBBA_joint_candidate.json",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "materials/TBBA/TBBA_joint_candidate.json",
       "sha256": "c6e8fd2a7a5f4f9de3f3c1bde2ef015d432e852fcb66d4b7e111efc9604947d9"
     },
     {
       "path": "materials/TBBA/TBBA_updated_linear_SC_card.json",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "materials/TBBA/TBBA_updated_linear_SC_card.json",
       "sha256": "86e251cc3bb599dfbcbf0960c17bdb9faf37b59c8a7a2ab0aff1d872b7400388"
     },
     {
       "path": "materials/common/adopted_setup.json",
-      "source_archive": "自洽模型材料卡",
+      "source_archive": "Self-Consistent Material Card Archive",
       "source_member": "common/adopted_setup.json",
       "sha256": "ee560a9a0e45079c502d12445891ba03cd42bd4ae0280dc5de687f070f16caac"
     },
     {
       "path": "materials/common/public_sources.json",
-      "source_archive": "自洽模型材料卡",
+      "source_archive": "Self-Consistent Material Card Archive",
       "source_member": "common/public_sources.json",
       "sha256": "08d76314020dfeb451d868cd870544a8d528acc47eea9d7ad984790c12cee2e6"
     },
     {
       "path": "materials/common/material_reference.json",
-      "source_archive": "自洽模型材料卡",
+      "source_archive": "Self-Consistent Material Card Archive",
       "source_member": "common/material_reference.json",
       "sha256": "cf825b1ff07942c3b3bba82710b2eaf7b84b3e43f96b2ac9aacd5ae431964504"
     },
     {
-      "path": "data/raw/TBBA/TBBA循环拉伸2-1.csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
-      "source_member": "raw_data/TBBA/TBBA循环拉伸2-1.csv",
+      "path": "data/raw/TBBA/TBBA_cyclic_tension_part1.csv",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
+      "source_member": "raw_data/TBBA/TBBA_cyclic_tension_part1.csv",
       "sha256": "847860bb611df0fd3848350036d7324143a86c06f6d0c6a9cf7540adfccd08f2"
     },
     {
-      "path": "data/raw/TBBA/TBBA循环拉伸2-2.csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
-      "source_member": "raw_data/TBBA/TBBA循环拉伸2-2.csv",
+      "path": "data/raw/TBBA/TBBA_cyclic_tension_part2.csv",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
+      "source_member": "raw_data/TBBA/TBBA_cyclic_tension_part2.csv",
       "sha256": "3f3fff4d0f69fcd5b4dcef8a208f7c958bf9fa72ff5ab7bb0d0f3ad076e97aec"
     },
     {
-      "path": "data/raw/TBBA/TBBA循环拉伸2-3.csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
-      "source_member": "raw_data/TBBA/TBBA循环拉伸2-3.csv",
+      "path": "data/raw/TBBA/TBBA_cyclic_tension_part3.csv",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
+      "source_member": "raw_data/TBBA/TBBA_cyclic_tension_part3.csv",
       "sha256": "73b0a2bc3de3eb9a0c8adb6920dd223b744e2af464febb276d3a7ca95e15898f"
     },
     {
-      "path": "data/raw/PIB/PIB-循环拉伸 (3).csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
-      "source_member": "raw_data/PIB/PIB-循环拉伸 (3).csv",
+      "path": "data/raw/PIB/PIB_cyclic_tension_part3.csv",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
+      "source_member": "raw_data/PIB/PIB_cyclic_tension_part3.csv",
       "sha256": "1dc47638c765c0fca87a6cf814fb64f4190616a57e59ad919932184832ced3a3"
     },
     {
-      "path": "data/raw/PIB/PIB-循环拉伸 (2).csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
-      "source_member": "raw_data/PIB/PIB-循环拉伸 (2).csv",
+      "path": "data/raw/PIB/PIB_cyclic_tension_part2.csv",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
+      "source_member": "raw_data/PIB/PIB_cyclic_tension_part2.csv",
       "sha256": "bc245a3295e339bfbbea1622ccf1329325abfd2fbe274ec3a5cfa6a093fb7008"
     },
     {
-      "path": "data/raw/PIB/PIB-循环拉伸 (1).csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
-      "source_member": "raw_data/PIB/PIB-循环拉伸 (1).csv",
+      "path": "data/raw/PIB/PIB_cyclic_tension_part1.csv",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
+      "source_member": "raw_data/PIB/PIB_cyclic_tension_part1.csv",
       "sha256": "9507efc94a1f05c2e7daff2c4850cf898d62cda6fcc9c2a9ff5a29eeef8db6b1"
     },
     {
-      "path": "data/raw/TBBA/monotonic/TBBA-拉伸-3.csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
-      "source_member": "raw_data/TBBA/monotonic/TBBA-拉伸-3.csv",
+      "path": "data/raw/TBBA/monotonic/TBBA_monotonic_C.csv",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
+      "source_member": "raw_data/TBBA/monotonic/TBBA_monotonic_C.csv",
       "sha256": "53633add54021d1d8942e8104057e2a3461a780c9b716669b72a7613d54ecfca"
     },
     {
-      "path": "data/raw/TBBA/monotonic/TBBA-拉伸-2.csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
-      "source_member": "raw_data/TBBA/monotonic/TBBA-拉伸-2.csv",
+      "path": "data/raw/TBBA/monotonic/TBBA_monotonic_B.csv",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
+      "source_member": "raw_data/TBBA/monotonic/TBBA_monotonic_B.csv",
       "sha256": "7eccbeca6e4b93552e28ac8b98c4b80f43d23b799ccb57d64e0f0d51cd14b0ed"
     },
     {
-      "path": "data/raw/TBBA/monotonic/TBBA-拉伸.csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
-      "source_member": "raw_data/TBBA/monotonic/TBBA-拉伸.csv",
+      "path": "data/raw/TBBA/monotonic/TBBA_monotonic_A.csv",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
+      "source_member": "raw_data/TBBA/monotonic/TBBA_monotonic_A.csv",
       "sha256": "6950c38906665c6e7f84b5a5e61002550acd0ea2a02811e5c3577d4dd5bafc7c"
     },
     {
       "path": "data/raw/PIB/monotonic/1.csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "raw_data/PIB/monotonic/1.csv",
       "sha256": "2112040865735ab7f5ad704d5d7241cade681996627def620f56de2c647abc49"
     },
     {
       "path": "src/native/tbba_sc_thermal.c",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "materials/TBBA/tbba_sc_thermal.c",
       "sha256": "fd4e19688ea885da8c0fe0f2803559efcbb4a9ced67df9972db977ab40e38e41"
     },
     {
       "path": "src/native/sc_parameters.h",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "materials/TBBA/sc_parameters.h",
       "sha256": "e1ca0464b3d2bc33e61d4a19af7fc8106772e1fa66260e7a37ba8477ec1dba8c"
     },
     {
       "path": "src/matlab/apply_pib_electrode_macro_material.m",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/geometry/scripts/apply_pib_electrode_macro_material.m",
       "sha256": "3272b1beb95888f69b42fe972ee9683351fcc2fd7f6dbc64248a10decfe21e3c"
     },
     {
       "path": "src/matlab/add_macro_material_screen.m",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/geometry/scripts/add_macro_material_screen.m",
       "sha256": "e746758196fe462d7b67bdecb49554820ce50e749eb582aacb0efdf48920e5f7"
     },
     {
       "path": "src/matlab/five_preload_metrics.m",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/preload/scripts/five_preload_metrics.m",
       "sha256": "446eea4c965d69534790a313564b58483b7143fab3dae60c9ef0cbaaf7a297f9"
     },
     {
       "path": "src/matlab/five_background_export.m",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/preload/scripts/five_background_export.m",
       "sha256": "520e5e3de2836a142a000eaa60ce584cfb75543399b918e36c46685f6b7ceeb0"
     },
     {
       "path": "src/matlab/apply_reference_contact_forces.m",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/preload/scripts/apply_reference_contact_forces.m",
       "sha256": "447384cfb0955b77c60f1a15215a853cfc87ebb41709f63bec940b8a16047bac"
     },
     {
       "path": "src/matlab/extract_five_cycle.m",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/cycle1/scripts/extract_five_cycle.m",
       "sha256": "e7fd09b19246c2777b0e3c0a296c450faafe3ce5ea02e30d8bd8f87556a8c2a8"
     },
     {
       "path": "src/matlab/create_five_layer_model.m",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/geometry/scripts/prepare_restored_five_layer.m",
       "source_sha256": "e982658e09ae99ea563047c337150d3f19c15befa29d243c27939be92dfb82f9",
       "adaptation": "Extract nested builder; apply final reference-area/material-frame contact correction, no study solve."
     },
     {
-      "path": "reference/cycle1/复合电极厚度增量_相对预压.csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
-      "source_member": "data/cycle1/复合电极厚度增量_相对预压.csv",
+      "path": "reference/cycle1/composite_electrode_thickness_increase_from_preload.csv",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
+      "source_member": "data/cycle1/composite_electrode_thickness_increase_from_preload.csv",
       "sha256": "17c8679feeaf3e26d9af8af337df61f41443eac83f57d9e5403537ba527b9f6d"
     },
     {
       "path": "reference/cycle1/TBBA_cycle_curves.csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "data/cycle1/TBBA_cycle_curves.csv",
       "sha256": "8c2f070e9ef881b89b92f726eef024c4d5325fcaac2a3c3f09d5e03bfdca30c0"
     },
     {
       "path": "reference/cycle1/PIB_cycle_curves.csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "data/cycle1/PIB_cycle_curves.csv",
       "sha256": "9b54b6b02fd47b26adf23bcdc08814ce33b7e9f32d2dfcc1e97cad0ecd480f2a"
     },
     {
       "path": "reference/cycle1/TBBA_reviewed_electrode_thickness.csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "data/cycle1/TBBA_reviewed_electrode_thickness.csv",
       "sha256": "9906c95bd3a999f0dd2eef806d2a183cd9ec71818478a6c57edb765e64f61f3d"
     },
     {
       "path": "reference/cycle1/PIB_reviewed_electrode_thickness.csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "data/cycle1/PIB_reviewed_electrode_thickness.csv",
       "sha256": "a47d3a5be0abe29cc7d62b6ffd4178bdfbf76aed55c96b5b8fb3bcb81617ce11"
     },
     {
       "path": "reference/cycle1/TBBA_cycle_receipt.json",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "data/cycle1/TBBA_cycle_receipt.json",
       "sha256": "b737e4f91a5d9ef017f9902dc8c7fcdf2561317794fda001ed2bbd850f5fd543"
     },
     {
       "path": "reference/cycle1/PIB_cycle_receipt.json",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "data/cycle1/PIB_cycle_receipt.json",
       "sha256": "5dd7ff353ea574bfd4833ad406d6f3e5d890d4d3a5f1d8bb71102dbd1bd9acd7"
     },
     {
       "path": "reference/cycle1/independent_review.json",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "data/cycle1/independent_review.json",
       "sha256": "f34e7918d89fa6161291442d6dd81935655ceba584a91231a4f9a4212b09270c"
     },
     {
       "path": "reference/cycle1/TBBA_peak_incremental_stress.csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "data/cycle1/TBBA_peak_incremental_stress.csv",
       "sha256": "65be2f1119106ee4c42c07f8b53de1cedd2ad9bd4e0cad9fe42bbbaab768f985"
     },
     {
       "path": "reference/cycle1/PIB_peak_incremental_stress.csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "data/cycle1/PIB_peak_incremental_stress.csv",
       "sha256": "8634171abfa5684b1cff67644c6de4b06fbe82240cb00eb88364d6abad95c041"
     },
     {
       "path": "reference/TBBA_PIB_cycle1_peak_cutaway_reference_palette.png",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "figures/TBBA_PIB_cycle1_peak_cutaway_reference_palette.png",
       "sha256": "41ec32bcd18b2d03627395b76e1448af32e4431459818f0d01eed520a62aac25"
     },
     {
       "path": "reference/TBBA_PIB_cycle1_peak_cutaway_reference_palette.pdf",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "figures/TBBA_PIB_cycle1_peak_cutaway_reference_palette.pdf",
       "sha256": "1a16b1eb349a9f710475c803f0e24027311411d026dbe9541e4f69ef86855f6e"
     },
     {
       "path": "config/color_mapping.json",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/current_cutaway/inputs/reference_color_mapping.json",
       "sha256": "66d01c99a4e11e550f06a511173286df28873954b01dc90d7158d60ea941cd9b"
     },
     {
       "path": "reference/materials/PIB_native_average_Ogden_receipt.json",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/PIB_electrode/data/PIB_native_average_Ogden_receipt.json",
       "sha256": "cb0378b3b5a8539eda4978317837414332101d83c89271d06499b893928af0f7"
     },
     {
       "path": "reference/materials/small_strain_SC.json",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/PIB_electrode/data/small_strain_SC.json",
       "sha256": "6cf1cbf2f75533a50b58b58c426f94125a955459a3bd8417629aab657fa62af4"
     },
     {
       "path": "reference/materials/macro_operating_envelope_fit.json",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/PIB_electrode/data/macro_operating_envelope_fit.json",
       "sha256": "b648314d45dedcb66fe5b8c874ec111b4cfedb0894aff29ebbc1beb2e4630c81"
     },
     {
       "path": "reference/materials/material_math_verification.json",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/PIB_electrode/data/material_math_verification.json",
       "sha256": "6c1235339cb457167c59694afa323f98daf5ff9346c961e331611cab6160b916"
     },
     {
       "path": "reference/materials/TBBA_updated_SC_spectrum.csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/TBBA_joint/data/TBBA_updated_SC_spectrum.csv",
       "sha256": "3a12701043b90fa6e312589e5a9d1a3aad96c05a66ee800be5dcbf02c9f0360c"
     },
     {
       "path": "reference/materials/updated_SC_receipt.json",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/TBBA_joint/data/updated_SC_receipt.json",
       "sha256": "8931bb91c212d62fee244ba01a2e285f98096666260947ba1fe88ef3ad9ddb96"
     },
     {
       "path": "reference/materials/external_port_small_axial.csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/TBBA_joint/data/external_port_small_axial.csv",
       "sha256": "f6e9d96778c6dbf327fb124703266442e2a8526413d9435eeae4bef6aa420d44"
     },
     {
       "path": "reference/sc_paths/PIB/train_coupled_J110.csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/PIB_electrode/data/train_coupled_J110.csv",
       "sha256": "0cc6fecf28292f0bd7e5abb503c9c9b22ad2bd82372bc48eca69b8f31c5ea01e"
     },
     {
       "path": "reference/sc_paths/PIB/train_isochoric_shear.csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/PIB_electrode/data/train_isochoric_shear.csv",
       "sha256": "d788807faab05d0aa15e7f7771e60e5089f87a2d0b601b2e1e331269d9baffb6"
     },
     {
       "path": "reference/sc_paths/PIB/validate_extra_4.csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/PIB_electrode/data/validate_extra_4.csv",
       "sha256": "3dd37a566c261a088fbb1b4c8fad1298290d06fc43968bdc30eb0455b30be79a"
     },
     {
       "path": "reference/sc_paths/PIB/refine_triaxial_A.csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/PIB_electrode/data/refine_triaxial_A.csv",
       "sha256": "a5b8340e7c1bd3a40f2da6b3447dfc52c5da21a249e2a3f9b7cdebfe45c03241"
     },
     {
       "path": "reference/sc_paths/PIB/validate_extra_1.csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/PIB_electrode/data/validate_extra_1.csv",
       "sha256": "56c2b32d315b0955e7ad1cff40255c286fc271336560c8f45fdfff5bbe85265b"
     },
     {
       "path": "reference/sc_paths/PIB/validate_extra_3.csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/PIB_electrode/data/validate_extra_3.csv",
       "sha256": "cf811d9207d4f69b3a6a71832d874c6fbe7b5d15010bd2d3e0993e8f35fe45fc"
     },
     {
       "path": "reference/sc_paths/PIB/refine_hydro_expand.csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/PIB_electrode/data/refine_hydro_expand.csv",
       "sha256": "fcf4eb7d6ebec1363979cf98100f99dc31d230cda2cb37f1847cd421ab9ca9cb"
     },
     {
       "path": "reference/sc_paths/PIB/train_isochoric_uniaxial.csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/PIB_electrode/data/train_isochoric_uniaxial.csv",
       "sha256": "b7ff72c89e35b1404df70b18e30c1387f78a2f6a987db9c35e351dbe726efc21"
     },
     {
       "path": "reference/sc_paths/PIB/validate_extra_2.csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/PIB_electrode/data/validate_extra_2.csv",
       "sha256": "b39ffcd0f5a610e519d524d1f75d6a4d405f5afbc4a7721994f2ff4bbb0e70ab"
     },
     {
       "path": "reference/sc_paths/PIB/check_reversible_loop.csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/PIB_electrode/data/check_reversible_loop.csv",
       "sha256": "987f1c9a6e4acd825e6cbbc50c0476f54c769d59a4109d418723c4f6bb486090"
     },
     {
       "path": "reference/sc_paths/PIB/validate_permuted_A.csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/PIB_electrode/data/validate_permuted_A.csv",
       "sha256": "b851467e26e683b7f00afa9814f584013d7c83e78b15e907a90ddfbfc3163ca8"
     },
     {
       "path": "reference/sc_paths/PIB/check_small_shear.csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/PIB_electrode/data/check_small_shear.csv",
       "sha256": "9a1162fd4efd82abd9474374da13233a0432b0d9e54fc7e60b91c91253082586"
     },
     {
       "path": "reference/sc_paths/PIB/train_hydro_compress.csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/PIB_electrode/data/train_hydro_compress.csv",
       "sha256": "b61e6e901686b452f193122999a9e1f348084687b4ba2007db0a1b6525811a48"
     },
     {
       "path": "reference/sc_paths/PIB/check_homogeneous_limit.csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/PIB_electrode/data/check_homogeneous_limit.csv",
       "sha256": "0b944b91246e49fbf28f3102ede66a183e89f7430f08d1258a2d2a801eecee91"
     },
     {
       "path": "reference/sc_paths/PIB/train_uniaxial_free.csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/PIB_electrode/data/train_uniaxial_free.csv",
       "sha256": "2b072b0539ae7d7d821b29c51cff1295e6c114e4ab37a1fabd0a1d23754b80aa"
     },
     {
       "path": "reference/sc_paths/PIB/check_10MPa_uniaxial_preload.csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/PIB_electrode/data/check_10MPa_uniaxial_preload.csv",
       "sha256": "9f8f85193ed4e3b16e2a4ea3dad97a2aa92b0c31ec3bdcb70b8567d7d2a14db0"
     },
     {
       "path": "reference/sc_paths/PIB/train_uniaxial_compress.csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/PIB_electrode/data/train_uniaxial_compress.csv",
       "sha256": "31de7f70575d987c4826e01afde83105e66486a499d7d259119882f1254d80d2"
     },
     {
       "path": "reference/sc_paths/PIB/validate_triaxial_B.csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/PIB_electrode/data/validate_triaxial_B.csv",
       "sha256": "6e2805b02a41b3e63fa4d3e27057d82c94ea1c526b4f8102d680a38c728e59f2"
     },
     {
       "path": "reference/sc_paths/PIB/train_biaxial_free.csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/PIB_electrode/data/train_biaxial_free.csv",
       "sha256": "c399b384283568a29545bb6f5d94f67af84a6ef7c2eee4c968f653ae3e177851"
     },
     {
       "path": "reference/sc_paths/PIB/validate_triaxial_A.csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/PIB_electrode/data/validate_triaxial_A.csv",
       "sha256": "41f5cb4b03762af1b1820c342d032c001055f9bd868f282547498b752a4f2a74"
     },
     {
       "path": "reference/sc_paths/PIB/refine_isochoric_uniaxial.csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/PIB_electrode/data/refine_isochoric_uniaxial.csv",
       "sha256": "e2dce0a97895b023f12143a1973d023055591b6e7364a6e0960f603904ec8df7"
     },
     {
       "path": "reference/sc_paths/PIB/train_coupled_J125.csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/PIB_electrode/data/train_coupled_J125.csv",
       "sha256": "cb094312ea2799630e2a2041fed1799c232de7f62e45a8058401d74445e5f724"
     },
     {
       "path": "reference/sc_paths/PIB/train_hydro_expand.csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/PIB_electrode/data/train_hydro_expand.csv",
       "sha256": "7ee8686b56ac3157c78342eb30ba6848b06e09416a7f80ea4f1ad659e5c1ef64"
     },
     {
       "path": "reference/sc_paths/PIB/train_coupled_J095.csv",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/PIB_electrode/data/train_coupled_J095.csv",
       "sha256": "66d734a9b18339ff1d80c307d811cd5789b70a332449df665537e1e905b10cc2"
     },
     {
       "path": "materials/PIB/parameters.json",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/PIB_electrode/inputs/parameters.json",
       "sha256": "9ab512d984b706761ca975892d4cb415dd84dea7b0bceb40d6442c96fff16894"
     },
     {
       "path": "materials/PIB/finite_sc_expressions.json",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/PIB_electrode/inputs/finite_sc_expressions.json",
       "sha256": "ca0d104ed3c65d0c364f632fc50f0ed6facdd177e933ed52448c0646b7d69da1"
     },
     {
       "path": "materials/PIB/path_catalog.json",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/PIB_electrode/inputs/path_catalog.json",
       "sha256": "d7359cc901b6ace209d8a0bb82effa29784287a9a184533030dd18bb1d751f7a"
     },
     {
       "path": "src/matlab/create_finite_sc_model.m",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/PIB_electrode/scripts/create_finite_sc_model.m",
       "sha256": "7e19c9b280fee9f1a51f6bcbc871f61dc3c0e41515ba276480274310a4b727d7"
     },
     {
       "path": "src/matlab/integrate_finite_sc.m",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/PIB_electrode/scripts/integrate_finite_sc.m",
       "sha256": "2f347149a372ba7ccb5cbd6b73e24d3e4103e2a957aa5c2e6161865fdb0b5c03"
     },
     {
       "path": "src/python/tbba_joint_fit.py",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/TBBA_joint/scripts/joint_fit.py",
       "sha256": "20951255c23555d5d5c2c65a6be3572e8a603ce225197abf89fe33d98ac7141e"
     },
     {
       "path": "src/python/pib_energy_features.py",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/PIB_electrode/scripts/identify_macro.py",
       "sha256": "2f3301b6c4fbe6c4de43ccdfa33b926f1073eb05849f303cdf1ea9935e9fa501"
     },
     {
       "path": "src/python/pib_energy_fit.py",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/PIB_electrode/scripts/fit_operating_envelope.py",
       "sha256": "df397197ad30c87c2003d32f8f0e7ca3381715737ffbb6b56eb1100765702dca"
     },
     {
       "path": "src/python/tbba_reduce_sc.py",
-      "source_archive": "等效热流-自洽模型Ver1.0",
+      "source_archive": "Equivalent Heat-Flux Self-Consistent Model Ver1.0",
       "source_member": "source_snapshots/TBBA_thermal_preload_origin/scripts/reduce_updated_sc.py",
       "sha256": "3b43e79349a9dc71186b438ac989f7be01239a3be1344f0fdf6a674296c983d2"
     }

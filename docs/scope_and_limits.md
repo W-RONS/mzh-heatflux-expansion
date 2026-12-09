@@ -1,11 +1,11 @@
-# 验证边界
+# Scope and limits
 
-当前包含PIB平均近弹性、TBBA单模型粘弹塑性、共同配方、原始数据和宏观核心代码。历史敏感性卡、慢支路/低屈服/双模型候选、失败尝试和完整求解MPH不上传，保留在独立本地研究备份。
+The Ver1.0 baseline includes the PIB near-elastic average and the single TBBA viscoelastoplastic material, a common composition, the original experiments, and the macroscopic model source. The historical sensitivity cards, alternative fits, and full solved MPH files are held in the separate research archive.
 
-材料实验拟合与SC近似误差、暂定0.05检查值的依据和原首圈指标见[拟合误差与暂定检查阈值](fit_accuracy_and_checks.md)。TBBA约0.140和PIB约0.0694是不同指标，对应实际宏观状态的误差尚未单独量化；越过检查值本身不能判定模型错误。钢柱配对界面局部最大张开约103.20/129.22 um，仍需核验接触近似。原首圈TBBA塑性累计为0，不能据此宣称大塑性耗散。
+See [fit errors and monitoring thresholds](fit_accuracy_and_checks.md) for the experimental fits, approximation to self-consistent calculations, and provisional 0.05 monitoring value. The archived TBBA and PIB metrics reach approximately 0.140 and 0.0694 under different definitions. The approximation errors at those states have not been quantified. Maximum local opening at the paired steel interfaces was about 103.20 µm (TBBA) and 129.22 µm (PIB), pending independent validation of the contact approximation. Accumulated TBBA plasticity was zero in the archived first cycle.
 
-全圈电极内部最大温差约0.106/0.104 K，峰值约0.00038 K，近均温；不能把该算例主要解释成显著热梯度效果。虚拟温度约1232/1236 K，不是实际高温实验。本构没有真实高温依赖。
+The maximum temperature difference across the electrode over the cycle was approximately 0.106/0.104 K for TBBA/PIB. Near the peak it was about 0.00038 K. The virtual temperatures near 1232/1236 K drive expansion. The constitutive model contains no calibrated high-temperature dependence.
 
-热驱动网格与步长收敛尚未完成。已运行的实现检查、未运行的重建步骤和环境阻碍在validation/reproduction_status.json中分别列出。文件一致性、材料点检查和预压通过均不等于真实电极物理验证。
+Thermal-cycle mesh and time-step convergence remain unchecked. [Reproduction status](../validation/reproduction_status.json) records implementation checks, unrun stages, and environmental blockers. Physical validation requires independent composite-electrode measurements.
 
-改变材料、接触、驱动、几何后须新建run并重新建立该材料预压背景。未来连续100圈需保留全部内部状态、时间、温度/位移与固定w_pre，逐圈清空状态或复制首圈不构成连续循环。
+Changing material, contact, driving history, or geometry requires a new run and a new preload background. A continuous 100-cycle simulation must carry over all material state variables, time, temperature, displacement, and the initial fixed fixture reference.

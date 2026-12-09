@@ -13,14 +13,24 @@
       "sha256": "70c8ff13f1876f235d5b4d8f757f8ee2c76ed61c30cb2464f0c0db49a34428b7"
     },
     {
+      "path": "DATA_RIGHTS.md",
+      "bytes": 428,
+      "sha256": "75396df338d91a314ceea21eac31c7537441dbffd548566ca809e06f9a72fe8e"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1063,
+      "sha256": "3e83f3b9fff1150efbb92b809cb2ead8404bde37d0706ec12af635e08e4c1560"
+    },
+    {
       "path": "README.md",
-      "bytes": 5652,
-      "sha256": "745df647ba2e2f68376a17f4fa9d534180805a688dcc80673d3eed60375cfa21"
+      "bytes": 5346,
+      "sha256": "e4b7d8853819a91208db6e3845ca4ffb49b5fae8e14f38a9414368d273c14d78"
     },
     {
       "path": "config/color_mapping.json",
-      "bytes": 1500,
-      "sha256": "66d01c99a4e11e550f06a511173286df28873954b01dc90d7158d60ea941cd9b"
+      "bytes": 1453,
+      "sha256": "8ce8795fe0247e755e2c24cb9e12de889bbc66d75457ceff8f4d81f11020f62a"
     },
     {
       "path": "config/environment.example.json",
@@ -39,21 +49,21 @@
     },
     {
       "path": "data/README.md",
-      "bytes": 1394,
-      "sha256": "3859a4c9ec65bb5798eb467f413970e1fdbb45236405f96e04927713db49c3ca"
+      "bytes": 1723,
+      "sha256": "db439e469b7631967b93d285bf41a62ae78d98dec00d50d605644caad7622445"
     },
     {
-      "path": "data/raw/PIB/PIB-循环拉伸 (1).csv",
+      "path": "data/raw/PIB/PIB_cyclic_tension_part1.csv",
       "bytes": 3277779,
       "sha256": "9507efc94a1f05c2e7daff2c4850cf898d62cda6fcc9c2a9ff5a29eeef8db6b1"
     },
     {
-      "path": "data/raw/PIB/PIB-循环拉伸 (2).csv",
+      "path": "data/raw/PIB/PIB_cyclic_tension_part2.csv",
       "bytes": 3370758,
       "sha256": "bc245a3295e339bfbbea1622ccf1329325abfd2fbe274ec3a5cfa6a093fb7008"
     },
     {
-      "path": "data/raw/PIB/PIB-循环拉伸 (3).csv",
+      "path": "data/raw/PIB/PIB_cyclic_tension_part3.csv",
       "bytes": 433603,
       "sha256": "1dc47638c765c0fca87a6cf814fb64f4190616a57e59ad919932184832ced3a3"
     },
@@ -63,59 +73,59 @@
       "sha256": "2112040865735ab7f5ad704d5d7241cade681996627def620f56de2c647abc49"
     },
     {
-      "path": "data/raw/TBBA/TBBA循环拉伸2-1.csv",
+      "path": "data/raw/TBBA/TBBA_cyclic_tension_part1.csv",
       "bytes": 3303893,
       "sha256": "847860bb611df0fd3848350036d7324143a86c06f6d0c6a9cf7540adfccd08f2"
     },
     {
-      "path": "data/raw/TBBA/TBBA循环拉伸2-2.csv",
+      "path": "data/raw/TBBA/TBBA_cyclic_tension_part2.csv",
       "bytes": 3376462,
       "sha256": "3f3fff4d0f69fcd5b4dcef8a208f7c958bf9fa72ff5ab7bb0d0f3ad076e97aec"
     },
     {
-      "path": "data/raw/TBBA/TBBA循环拉伸2-3.csv",
+      "path": "data/raw/TBBA/TBBA_cyclic_tension_part3.csv",
       "bytes": 434107,
       "sha256": "73b0a2bc3de3eb9a0c8adb6920dd223b744e2af464febb276d3a7ca95e15898f"
     },
     {
-      "path": "data/raw/TBBA/monotonic/TBBA-拉伸-2.csv",
-      "bytes": 663921,
-      "sha256": "7eccbeca6e4b93552e28ac8b98c4b80f43d23b799ccb57d64e0f0d51cd14b0ed"
-    },
-    {
-      "path": "data/raw/TBBA/monotonic/TBBA-拉伸-3.csv",
-      "bytes": 815687,
-      "sha256": "53633add54021d1d8942e8104057e2a3461a780c9b716669b72a7613d54ecfca"
-    },
-    {
-      "path": "data/raw/TBBA/monotonic/TBBA-拉伸.csv",
+      "path": "data/raw/TBBA/monotonic/TBBA_monotonic_A.csv",
       "bytes": 918374,
       "sha256": "6950c38906665c6e7f84b5a5e61002550acd0ea2a02811e5c3577d4dd5bafc7c"
     },
     {
+      "path": "data/raw/TBBA/monotonic/TBBA_monotonic_B.csv",
+      "bytes": 663921,
+      "sha256": "7eccbeca6e4b93552e28ac8b98c4b80f43d23b799ccb57d64e0f0d51cd14b0ed"
+    },
+    {
+      "path": "data/raw/TBBA/monotonic/TBBA_monotonic_C.csv",
+      "bytes": 815687,
+      "sha256": "53633add54021d1d8942e8104057e2a3461a780c9b716669b72a7613d54ecfca"
+    },
+    {
       "path": "data/raw_manifest.json",
-      "bytes": 1919,
-      "sha256": "fdea42180c86780b2e52885f242576c52e3f874566b0eb8eb729294dd94e4394"
+      "bytes": 1960,
+      "sha256": "156c6f1d84fa80088065b4fd0df89a16cc7e4e077d703123a67dc63f118e9bb8"
     },
     {
       "path": "docs/fit_accuracy_and_checks.md",
-      "bytes": 3990,
-      "sha256": "a49b1bd8ceaea7f8de04f9728863e067de76dbdebbbc7991e0eab38751a59681"
+      "bytes": 2781,
+      "sha256": "d5136c8c2d5c3699e79a3502608d3f29582ed1820eeea237d52a70b0d0b2666b"
     },
     {
       "path": "docs/reproduction.md",
-      "bytes": 7136,
-      "sha256": "6b56804fa646eaf1ffdadd351b794cbf88b1aada8c96155e54e23b209857bfcd"
+      "bytes": 5971,
+      "sha256": "59ba5edde9e014bb89c21c9f5207cfb8a1db085c196080c7e7b16d825663231c"
     },
     {
       "path": "docs/scope_and_limits.md",
-      "bytes": 1446,
-      "sha256": "7014d8f18c24dda2398d14ef11faf828645b0fe8bc64852f58a16a39909891d2"
+      "bytes": 1737,
+      "sha256": "0910f2665c0eb927380398aeaef19ba3d504fe9d199bc0deaab1ee3a379f29e2"
     },
     {
       "path": "docs/source_provenance.json",
-      "bytes": 24085,
-      "sha256": "3b6246569f9fc698818c38b2121426fe01d496cba10f6548249cfa56e42906d2"
+      "bytes": 25647,
+      "sha256": "9990d956d6441c0dad42e0cd0cac1f7ce7aa48bbdbaef7e9c731510a2051c212"
     },
     {
       "path": "materials/INDEX.json",
@@ -149,8 +159,8 @@
     },
     {
       "path": "materials/README.md",
-      "bytes": 4995,
-      "sha256": "a010a6952c4f6c245041ebc3c3abe61d853d8d4e6fc5f211e91cd8b3802f434e"
+      "bytes": 5106,
+      "sha256": "eab75747c436acc5c1e63538bda1f3259ae6e48156d4c7aa47f5792d8180cadb"
     },
     {
       "path": "materials/TBBA/TBBA_joint_candidate.json",
@@ -169,13 +179,13 @@
     },
     {
       "path": "materials/common/adopted_setup.json",
-      "bytes": 6846,
-      "sha256": "ee560a9a0e45079c502d12445891ba03cd42bd4ae0280dc5de687f070f16caac"
+      "bytes": 6738,
+      "sha256": "93a229879d83fc3981962f97812969688afc6d342ac2961386c885bd0e1c2d4e"
     },
     {
       "path": "materials/common/material_reference.json",
-      "bytes": 4078,
-      "sha256": "cf825b1ff07942c3b3bba82710b2eaf7b84b3e43f96b2ac9aacd5ae431964504"
+      "bytes": 4094,
+      "sha256": "193b76b9a0112a96ac468080db45a8621fbe4eac1ad3fdbf08ac2dbe97c83cc2"
     },
     {
       "path": "materials/common/public_sources.json",
@@ -199,8 +209,8 @@
     },
     {
       "path": "reference/cycle1/PIB_cycle_receipt.json",
-      "bytes": 1686,
-      "sha256": "5dd7ff353ea574bfd4833ad406d6f3e5d890d4d3a5f1d8bb71102dbd1bd9acd7"
+      "bytes": 1636,
+      "sha256": "5bf4b08a850810b710fb47ebed07ada08fa6bbd1718cf524198952c34426da36"
     },
     {
       "path": "reference/cycle1/PIB_peak_incremental_stress.csv",
@@ -219,8 +229,8 @@
     },
     {
       "path": "reference/cycle1/TBBA_cycle_receipt.json",
-      "bytes": 1674,
-      "sha256": "b737e4f91a5d9ef017f9902dc8c7fcdf2561317794fda001ed2bbd850f5fd543"
+      "bytes": 1624,
+      "sha256": "f30555817b41f05c2834a8af336a108dc71b02647b9c3dde81610d372ca84e58"
     },
     {
       "path": "reference/cycle1/TBBA_peak_incremental_stress.csv",
@@ -233,14 +243,14 @@
       "sha256": "9906c95bd3a999f0dd2eef806d2a183cd9ec71818478a6c57edb765e64f61f3d"
     },
     {
+      "path": "reference/cycle1/composite_electrode_thickness_increase_from_preload.csv",
+      "bytes": 6326,
+      "sha256": "17c8679feeaf3e26d9af8af337df61f41443eac83f57d9e5403537ba527b9f6d"
+    },
+    {
       "path": "reference/cycle1/independent_review.json",
       "bytes": 2234,
       "sha256": "f34e7918d89fa6161291442d6dd81935655ceba584a91231a4f9a4212b09270c"
-    },
-    {
-      "path": "reference/cycle1/复合电极厚度增量_相对预压.csv",
-      "bytes": 6326,
-      "sha256": "17c8679feeaf3e26d9af8af337df61f41443eac83f57d9e5403537ba527b9f6d"
     },
     {
       "path": "reference/materials/PIB_native_average_Ogden_receipt.json",
@@ -408,9 +418,39 @@
       "sha256": "6e2805b02a41b3e63fa4d3e27057d82c94ea1c526b4f8102d680a38c728e59f2"
     },
     {
+      "path": "reports/material-card-error-report-20261024/assets/interface_peak_topview.pdf",
+      "bytes": 2981969,
+      "sha256": "8e6935a067e84898f3a07631a2a59cdfabecfafe58dd7431f0e3273b93c220c0"
+    },
+    {
+      "path": "reports/material-card-error-report-20261024/assets/interface_peak_topview.png",
+      "bytes": 592902,
+      "sha256": "b547d77008a0c8d1abb7b37eceffa8c73844f205388de6eee57f40bd527fff90"
+    },
+    {
+      "path": "reports/material-card-error-report-20261024/assets/interface_peak_topview_summary.json",
+      "bytes": 984,
+      "sha256": "9d34346a2d104237d781b7bba9ed2b989bf9ec6d9e27116bb779b834e163e27d"
+    },
+    {
+      "path": "reports/material-card-error-report-20261024/data-app-build.json",
+      "bytes": 592,
+      "sha256": "d8f3e15cebf88c56a9641b2c4406e689f33a77908c7bb617e70737bc90f613cd"
+    },
+    {
+      "path": "reports/material-card-error-report-20261024/index.html",
+      "bytes": 2869824,
+      "sha256": "8aa7ad9465252eb65c84b32959c3d7fd0335c0a83cc52bf9b42887cdc842bcf0"
+    },
+    {
+      "path": "reports/material-card-error-report-20261024/snapshot.7e6bc1983ac663e63886d2946828585bf2061ae911de390192b51327b37fbf01.json",
+      "bytes": 23404,
+      "sha256": "7e6bc1983ac663e63886d2946828585bf2061ae911de390192b51327b37fbf01"
+    },
+    {
       "path": "requirements.txt",
-      "bytes": 74,
-      "sha256": "d2d7587661c875c32944b4270a1d6da699d2f59f68e23bf732dc607ab61cd756"
+      "bytes": 86,
+      "sha256": "4643152a673c25561d62c8ea828477c90f02c1ca9fa51d648db0b9b0e4ca7b22"
     },
     {
       "path": "src/matlab/add_macro_material_screen.m",
@@ -569,8 +609,8 @@
     },
     {
       "path": "src/python/prepare_data.py",
-      "bytes": 2130,
-      "sha256": "250cd069623979a8579fc7847dfd2d1b1af144e49f7b5a367b6978ed85ad2538"
+      "bytes": 2192,
+      "sha256": "41294dd9a8cd7ed8e79b9c23f81d31d0cf2ae295fc45a03d5ac3122447ff4843"
     },
     {
       "path": "src/python/tbba_joint_fit.py",
@@ -634,8 +674,473 @@
     },
     {
       "path": "validation/reproduction_status.json",
-      "bytes": 1667,
-      "sha256": "b473fa7c3820cc4d829279e231f594d153c6ab09227fff4b48260aaaa91e6e1e"
+      "bytes": 1685,
+      "sha256": "0a98b9daa1c537e6abb03092624a122e3681270194563b3b47505e1ddac19d96"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/README.md",
+      "bytes": 2214,
+      "sha256": "93502f7b3820c405ca8540b3300c26f35eac6b5e236f7fd0600f110d76ffa2e6"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/docs/reproduction.md",
+      "bytes": 2312,
+      "sha256": "def265fbee765ffa7ac759aea8824e5564d0b15111dbdb063537f700e93a9638"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/figure/export.py",
+      "bytes": 17490,
+      "sha256": "64d0d231926fd7f8d6f206c8fc2838145266d9e82ad6fb3917d95378a3d7c2c5"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/figure/palette.json",
+      "bytes": 8178,
+      "sha256": "c69118841339d86f4bf34500117249c3ff599580cea13d360434e0cbad2687d2"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/figure/stress_overview.pdf",
+      "bytes": 8695121,
+      "sha256": "6aee91be12cc9e9c4bc7de86f39978510ff52e00f4fc8665f9fc2e0763ba045d"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/figure/stress_overview.png",
+      "bytes": 712484,
+      "sha256": "75e46b35ad82c04f5053210ed892b4fa01a4edc214f1a75b0abfaffcbabaf369"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/inputs/PIB_C001_electrode_card.json",
+      "bytes": 13288,
+      "sha256": "cfa54554b8a1717259e623459bacbcffc3cc69f4f59e7ad7800bdf5c177ae476"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/inputs/PIB_C001_geometry.json",
+      "bytes": 439,
+      "sha256": "c1bc134f235bebe09f1613026848c3d8bb750fc4f17df9ab4d499aa92cba521b"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/inputs/PIB_C002_electrode_card.json",
+      "bytes": 14904,
+      "sha256": "59e4bfbd426ee6c5561116839def96cc51193616d6a2f2a1a6ddc9bf1fa86825"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/inputs/PIB_C002_geometry.json",
+      "bytes": 455,
+      "sha256": "89a70527ccc0f7a03a7e19804282bc89421ea8b85cdc7064c285942eadc6d9a1"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/inputs/PIB_C005_electrode_card.json",
+      "bytes": 14920,
+      "sha256": "ff36ceda44f15689d39938c78dc5cabd420083bcc5bbbeae92a20b8b395e508c"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/inputs/PIB_C005_geometry.json",
+      "bytes": 456,
+      "sha256": "8b26b51e9194212fce4c3bdd4028e7dff4b67d43e376f6a78cb7b50019f11a7e"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/inputs/PIB_C100_electrode_card.json",
+      "bytes": 14906,
+      "sha256": "06fc4b9bb1be04532ade2a5afded56536ddb72fc56c7c1be2eb7524dd5f4eb43"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/inputs/PIB_C100_geometry.json",
+      "bytes": 458,
+      "sha256": "5585af304caaaf12caf7c517a42f2ffc4b24531e6411d3ab592825dd0463d788"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/inputs/TBBA_C001_electrode_card.json",
+      "bytes": 4903,
+      "sha256": "42646a648de6c87c8f73f8e1bebd9c6763dea78304385e1e7a978d2cc1062a46"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/inputs/TBBA_C001_geometry.json",
+      "bytes": 440,
+      "sha256": "01f7e2fc45f4867bcd651fe08acff7f2335b253f1a546c1a255ba014818170a2"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/inputs/TBBA_C002_electrode_card.json",
+      "bytes": 6298,
+      "sha256": "3b6f966433b9d4f28eacee6505fba1cb2a1bd56588db12a07c5b02568901fceb"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/inputs/TBBA_C002_geometry.json",
+      "bytes": 457,
+      "sha256": "4c334622a255675516d039b3ea488b5dfc0c3b00e5bf7a688132b97f902a9b36"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/inputs/TBBA_C005_electrode_card.json",
+      "bytes": 6275,
+      "sha256": "dbe0883293a78d9a9fd6f2b06dccdfe9801882344e1ad528f52fdab8c4bc73d2"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/inputs/TBBA_C005_geometry.json",
+      "bytes": 456,
+      "sha256": "856a8b1e5761d7eedfaa697c8b1bc1269f4768b36dc8fac2fdb7974826fb1543"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/inputs/TBBA_C100_electrode_card.json",
+      "bytes": 6295,
+      "sha256": "cb3d037f501f3d129371ab3e280566f555e3db2237244423942ae9531564f9c8"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/inputs/TBBA_C100_geometry.json",
+      "bytes": 458,
+      "sha256": "804959bbca470a3e95ebaafcb33cae56d85001f58955d03954072331ac35e8dd"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/inputs/batch.json",
+      "bytes": 210,
+      "sha256": "476cce833f3a69fc5d04b137f8e5f869dd3cac54316492cde4086691efeaeaf5"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/inputs/model_config.json",
+      "bytes": 2096,
+      "sha256": "09f017500949d26e17825fc64f39fa5f1192a0e7f25bd4b28d4fc1769943c223"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/inputs/recipe.json",
+      "bytes": 900,
+      "sha256": "54a2016656738880d8d5ddd30dc068c49d18589f1b89c4218ec3d77b71e8f898"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/matlab/apply_reference_contact_forces.m",
+      "bytes": 764,
+      "sha256": "447384cfb0955b77c60f1a15215a853cfc87ebb41709f63bec940b8a16047bac"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/matlab/configure_cycle_monitor.m",
+      "bytes": 610,
+      "sha256": "987e7a7d49881a10fa4bdcf153167412c76d7ec36f40b23aa85b7c06a6d275cc"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/matlab/create_p0_geometry.m",
+      "bytes": 7535,
+      "sha256": "156f9e3ca52e31e65ea25eb729ab227a5ea8227de3a0315f5d8b687c89bfa672"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/matlab/extract_five_cycle.m",
+      "bytes": 5265,
+      "sha256": "5189899052363641af7697129d9d1ab9ed84730e7babdc2501aef550a477d60c"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/matlab/first_reference_thickness.m",
+      "bytes": 618,
+      "sha256": "0f64c7a501d0187b0c1343eaa67dfb337f09f47504f45cd2166c4228b2fa2a13"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/matlab/rebase_first_preload.m",
+      "bytes": 7713,
+      "sha256": "ca8019bcf4a4873b3923689a42b90592828e23e25ac3c0789cb285de2dde3c9f"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/matlab/rebase_length_fields.m",
+      "bytes": 3685,
+      "sha256": "c20afacfcd8f9837baf310688c5107fbb7307dc6d3f118b9cff1afbbff0c1941"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/matlab/run_cycle_with_reports.m",
+      "bytes": 1964,
+      "sha256": "ac4fd15c5fc05e1efa2fb7c1c5e406129eaf775a51c9416775d62a436a0bd63c"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/matlab/run_radial_batch.m",
+      "bytes": 24116,
+      "sha256": "050d2cf3e9c47d270d121ec08f936d7c82d7689574a9549bb28de0b5950b2acd"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/matlab/snapshot_server.m",
+      "bytes": 370,
+      "sha256": "8d384d65ec6cb2dea4eed6cbbe3235d464dc1da8735bacccfb09d4452b90a19d"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/matlab/solver_diagnostic_message.m",
+      "bytes": 691,
+      "sha256": "93af7d2ec6f748621cf51e5f7c727ada385bc7df4115ae1a545c1d3e7dfe0a05"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/matlab/verify_monitor_preflight.m",
+      "bytes": 2164,
+      "sha256": "4327144f26d266107fbe4455aba620c3f6d7e7bdf5c6f634e86e15dd10df8f3a"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/matlab/write_monitor_diagnostics.m",
+      "bytes": 3682,
+      "sha256": "ad16577de00f247e9a3f66b37ca599c0f4ef26313dccb19de373bd2b30a556ad"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/matlab/write_snapshot_json.m",
+      "bytes": 173,
+      "sha256": "10d246844a628448d2af662ea8ec5b48ffdd1707311377594203e68a58266891"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/native/PIB_C001/phase_material.c",
+      "bytes": 5522,
+      "sha256": "e1bae29d4d7e644d9e140f64893fded9547146dbbf2813f64b400825eb563467"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/native/PIB_C001/phase_parameters.h",
+      "bytes": 568,
+      "sha256": "be18deaf01cab311759fe4b99243fdf757d8dbc908520bd5ec330a89cb9fd368"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/native/PIB_C002/phase_material.c",
+      "bytes": 5522,
+      "sha256": "e1bae29d4d7e644d9e140f64893fded9547146dbbf2813f64b400825eb563467"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/native/PIB_C002/phase_parameters.h",
+      "bytes": 615,
+      "sha256": "9324deb33abb60a0f2c37bc1361f8a1313670173848c8399a0ebb7865ed3b7ff"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/native/PIB_C005/phase_material.c",
+      "bytes": 5522,
+      "sha256": "e1bae29d4d7e644d9e140f64893fded9547146dbbf2813f64b400825eb563467"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/native/PIB_C005/phase_parameters.h",
+      "bytes": 621,
+      "sha256": "60b67ad4709dbc8d50ac7ab2582049a06465c321e00930730b28126c28b3a009"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/native/PIB_C100/phase_material.c",
+      "bytes": 5522,
+      "sha256": "e1bae29d4d7e644d9e140f64893fded9547146dbbf2813f64b400825eb563467"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/native/PIB_C100/phase_parameters.h",
+      "bytes": 623,
+      "sha256": "8feff7acd8b2b1e7c737d1bb1432a6fca17bf8011ae6f9b3e4cc359c0225aebd"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/native/TBBA_C001/phase_material.c",
+      "bytes": 10071,
+      "sha256": "f22a3409baaa80d07def9f505d6310be9d67c4ba2c2958208318713dbd91a62e"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/native/TBBA_C001/phase_parameters.h",
+      "bytes": 1400,
+      "sha256": "dbb0fdccb7ce021c037253e3c2ce04792691be1faaab0fee4c4fbd35b5abcb57"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/native/TBBA_C002/phase_material.c",
+      "bytes": 10071,
+      "sha256": "f22a3409baaa80d07def9f505d6310be9d67c4ba2c2958208318713dbd91a62e"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/native/TBBA_C002/phase_parameters.h",
+      "bytes": 1914,
+      "sha256": "85bcd3b14883ae48265dbddf16295b234b397708e56f22a6bf490a27d8b1907f"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/native/TBBA_C005/phase_material.c",
+      "bytes": 10071,
+      "sha256": "f22a3409baaa80d07def9f505d6310be9d67c4ba2c2958208318713dbd91a62e"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/native/TBBA_C005/phase_parameters.h",
+      "bytes": 1917,
+      "sha256": "7125a7e285354a9daf3667e49237e5422847670c176ea5cc3b8d729089ab621f"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/native/TBBA_C100/phase_material.c",
+      "bytes": 10071,
+      "sha256": "f22a3409baaa80d07def9f505d6310be9d67c4ba2c2958208318713dbd91a62e"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/native/TBBA_C100/phase_parameters.h",
+      "bytes": 1916,
+      "sha256": "396ada903a6ef1ff070d942801ff9a768ed1360a6aa1624505e63e942365e79b"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/prepare_run.py",
+      "bytes": 1592,
+      "sha256": "a67bdd192ceabc411e3a1f0f1db846a7545fc8171a10624be15083c1b497fe86"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/reference/cycle_summary.csv",
+      "bytes": 1328,
+      "sha256": "aa644f2c71b18c56daeca77bee62e7403c15912ae0a4ba03466d398f1114b173"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/reference/data/PIB_C001_peak_incremental_stress.csv",
+      "bytes": 798213,
+      "sha256": "46277892aaa3178dd8f8fa478c28e5f29caf95ea7fce3cb82cdce3ede19c27c1"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/reference/data/PIB_C002_peak_incremental_stress.csv",
+      "bytes": 798168,
+      "sha256": "dcd487998d8ed09c03ae2162702669a83363666f6531214d1706c9086e89d164"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/reference/data/PIB_C005_peak_incremental_stress.csv",
+      "bytes": 798075,
+      "sha256": "3d34920a326ee2258b51d916de0a1e9fc13ec367c03a47f21afffbe300a4fbf3"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/reference/data/PIB_C100_peak_incremental_stress.csv",
+      "bytes": 798194,
+      "sha256": "3662615f7c28c820327744767740b9ae67aeb1b6cfbb8440c88a8a9bdaa70f48"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/reference/data/TBBA_C001_peak_incremental_stress.csv",
+      "bytes": 798134,
+      "sha256": "caa1cb3f496e8902978cead212fffc3c916a4dafb54306ff9da3e64424151804"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/reference/data/TBBA_C002_peak_incremental_stress.csv",
+      "bytes": 798143,
+      "sha256": "fbe1e0c8f8ff2600d3ee44686806b563569997392f35da60958eaa93e0c48244"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/reference/data/TBBA_C005_peak_incremental_stress.csv",
+      "bytes": 798104,
+      "sha256": "a21d0c9357a5225047ba9922d76377d56bbcfe4dc02442db15c56b83835f48e0"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/reference/data/TBBA_C100_peak_incremental_stress.csv",
+      "bytes": 798166,
+      "sha256": "651485ec663499f91458198c64b670cc7c116b7fcd7e053f920d5e8424d7266d"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/reference/data/cycle/PIB_C001_cycle_curves.csv",
+      "bytes": 75660,
+      "sha256": "43a9028a9e00ba4dd9440d3c35e99795b3d98c38444d21d84768c31e03daee91"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/reference/data/cycle/PIB_C001_cycle_receipt.json",
+      "bytes": 3886,
+      "sha256": "0093d361b5996efb3bc8dbe33099e3358190268aa37ae302844e5a42a9de411b"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/reference/data/cycle/PIB_C002_cycle_curves.csv",
+      "bytes": 78140,
+      "sha256": "7997dbc10e4d10de9b42113fe26b2f45d2197a4673bffd6c99586fe9e74cd48c"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/reference/data/cycle/PIB_C002_cycle_receipt.json",
+      "bytes": 3949,
+      "sha256": "edf3579dba490ca8641d4087da5dfb41e39bef82094be8c4cbf8d127878bb0f8"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/reference/data/cycle/PIB_C005_cycle_curves.csv",
+      "bytes": 78125,
+      "sha256": "ef4f71cad545855b199a1f9724d0a3b1fac104dfd39f471d6b3a5de6bdc861d8"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/reference/data/cycle/PIB_C005_cycle_receipt.json",
+      "bytes": 3951,
+      "sha256": "4eaf468b69d050b64f5a1e6311048bf2243a27fc839d2591315636d109dbf659"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/reference/data/cycle/PIB_C100_cycle_curves.csv",
+      "bytes": 78670,
+      "sha256": "057ba9a2842f4d0bcee34b4c98c38f22345215191b1e8d3f5ff9e35e50cad20e"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/reference/data/cycle/PIB_C100_cycle_receipt.json",
+      "bytes": 3954,
+      "sha256": "21c0f8789f7811d66ca7fabbc89772cff94d3cb4bff4d4152b8e128bed35d79c"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/reference/data/cycle/TBBA_C001_cycle_curves.csv",
+      "bytes": 73720,
+      "sha256": "7eba3aaa6ecd92aae3c242824245fb288068eafeb835b8116de35f82a571fc98"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/reference/data/cycle/TBBA_C001_cycle_receipt.json",
+      "bytes": 3862,
+      "sha256": "eb8f8e7c55afd72c3b72215b2f5f4c7403acd5652900875c6545f96bf1d2e1b5"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/reference/data/cycle/TBBA_C002_cycle_curves.csv",
+      "bytes": 76161,
+      "sha256": "3df5a2ea35bd34dec9468f2c842a26296928936654ae7186eb47219188af4ca6"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/reference/data/cycle/TBBA_C002_cycle_receipt.json",
+      "bytes": 3932,
+      "sha256": "ab6ae783ef08388c0f1b06a059ac8fb54a182a2575d71bcca71e63f0735872b3"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/reference/data/cycle/TBBA_C005_cycle_curves.csv",
+      "bytes": 76155,
+      "sha256": "a061d2fd706e861049aae7388c54f41a13bcb8c8c6dfa9a67f73ef92ca9b05a7"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/reference/data/cycle/TBBA_C005_cycle_receipt.json",
+      "bytes": 3931,
+      "sha256": "876b21ea2745db3b7760a37d1f16181871b51297482dbc8a43fea79fa7990d09"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/reference/data/cycle/TBBA_C100_cycle_curves.csv",
+      "bytes": 76665,
+      "sha256": "a060de924a94ff7f3ff3d5b55175134e6d92a945a3e288da306a67b94398e83f"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/reference/data/cycle/TBBA_C100_cycle_receipt.json",
+      "bytes": 3945,
+      "sha256": "654130b4743d78e6d7fa5a1dfa024a7f474fb78b9dc852761c72dc8ec84b5865"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/reference/inputs/PIB_C001_geometry.json",
+      "bytes": 439,
+      "sha256": "c1bc134f235bebe09f1613026848c3d8bb750fc4f17df9ab4d499aa92cba521b"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/reference/inputs/PIB_C002_geometry.json",
+      "bytes": 455,
+      "sha256": "89a70527ccc0f7a03a7e19804282bc89421ea8b85cdc7064c285942eadc6d9a1"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/reference/inputs/PIB_C005_geometry.json",
+      "bytes": 456,
+      "sha256": "8b26b51e9194212fce4c3bdd4028e7dff4b67d43e376f6a78cb7b50019f11a7e"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/reference/inputs/PIB_C100_geometry.json",
+      "bytes": 458,
+      "sha256": "5585af304caaaf12caf7c517a42f2ffc4b24531e6411d3ab592825dd0463d788"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/reference/inputs/TBBA_C001_geometry.json",
+      "bytes": 440,
+      "sha256": "01f7e2fc45f4867bcd651fe08acff7f2335b253f1a546c1a255ba014818170a2"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/reference/inputs/TBBA_C002_geometry.json",
+      "bytes": 457,
+      "sha256": "4c334622a255675516d039b3ea488b5dfc0c3b00e5bf7a688132b97f902a9b36"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/reference/inputs/TBBA_C005_geometry.json",
+      "bytes": 456,
+      "sha256": "856a8b1e5761d7eedfaa697c8b1bc1269f4768b36dc8fac2fdb7974826fb1543"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/reference/inputs/TBBA_C100_geometry.json",
+      "bytes": 458,
+      "sha256": "804959bbca470a3e95ebaafcb33cae56d85001f58955d03954072331ac35e8dd"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/reference/inputs/model_config.json",
+      "bytes": 2096,
+      "sha256": "09f017500949d26e17825fc64f39fa5f1192a0e7f25bd4b28d4fc1769943c223"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/reference/material_card_summary.csv",
+      "bytes": 2205,
+      "sha256": "b0717eebd03b3c3b169316a36221da86f4b54d59c468b05c312391401583783b"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/reference/status.json",
+      "bytes": 63,
+      "sha256": "b7d383b2da076774c4e8955319d28548dae78aabb674dc4a7e5099afab3784f5"
+    },
+    {
+      "path": "versions/v2.1-p0-b40/reference/thermal_calibration.json",
+      "bytes": 440,
+      "sha256": "fcd9adf791e32b0a8a0c3085a1a9920d1350e4cc1184ed44a93ec9a62245394a"
     }
   ]
 }
