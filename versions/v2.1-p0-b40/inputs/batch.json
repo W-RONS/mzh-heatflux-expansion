@@ -1,0 +1,15 @@
+{
+  "branch_tag": "MZH-PC-v2.1.0-P0-B40-WIDE-MACRO",
+  "cycles": [
+    1,
+    2,
+    5,
+    100
+  ],
+  "materials": [
+    "TBBA",
+    "PIB"
+  ],
+  "preload_Pa": 500000,
+  "common_q0_W_m2": 407.12385013403804
+}

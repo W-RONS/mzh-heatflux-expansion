@@ -1,0 +1,17 @@
+{
+  "status": "CALIBRATED_COMMON_INPUT_LOCKED",
+  "attempts": [
+    {
+      "iteration": 1,
+      "common_q0_W_m2": 407.12385013403804,
+      "actual_peak_free_volume_growth": 0.30017827508187844,
+      "error": 0.00017827508187845398
+    }
+  ],
+  "common_q0_W_m2": 407.12385013403804,
+  "target": 0.3,
+  "tolerance": 0.0003,
+  "calibration_case": "TBBA_C001",
+  "official_TBBA_C001_reused": true,
+  "all_other_cases_use_same_flux": true
+}

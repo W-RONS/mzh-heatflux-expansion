@@ -1,0 +1,218 @@
+{
+  "identifier": "TBBA-CPE-PC2-C100",
+  "material": "TBBA",
+  "experimental_cycle": 100,
+  "display_label": "100循环",
+  "branch_tag": "MZH-PC-v2.1.0-P0-B40-WIDE",
+  "status": "P0_B40_WIDE_MATERIAL_CARD_NUMERICALLY_CHECKED",
+  "K_equilibrium_Pa": 14325584333.1986,
+  "G_equilibrium_Pa": 8582978274.05353,
+  "whole_K_reference": {
+    "DC": 14325584333.1986,
+    "branch": 4581405.897096327,
+    "tau_s": 0.43484741357739815,
+    "independent_error_relative_span": 5.332454992672863e-08
+  },
+  "whole_G_reference": {
+    "DC": 8582978274.05353,
+    "branch": 4678112.0421511885,
+    "tau_s": 0.43478982644303654,
+    "independent_error_relative_span": 5.283049648422077e-08
+  },
+  "state_count": 101,
+  "residual_proxy_stretch": 1.092332167098223,
+  "residual_binder_log_strain": [
+    0.044157506696514776,
+    0.044157506696514776,
+    0,
+    0,
+    0,
+    0
+  ],
+  "residual_binder_principal_stretches": [
+    1.0451469595699079,
+    1.0451469595699079,
+    1
+  ],
+  "residual_model": "Binder-only initial eigenstrain condensed by actual COMSOL static SC; fixed hydrostatic and deviatoric residual source stresses retained in macro law; binder Hzz=0, no imposed composite geometry growth",
+  "COMSOL_native_verified": true,
+  "COMSOL_GE_path_verified": true,
+  "COMSOL_phase_residual_verified": true,
+  "macro_replacement_ready": true,
+  "physical_validation": false,
+  "recipe_file": "inputs/recipe.json",
+  "residual_energy_J_m3": 0,
+  "phase_order": [
+    "Si",
+    "SE",
+    "binder",
+    "carbon",
+    "void"
+  ],
+  "phi": [
+    0.5,
+    0.08,
+    0.4,
+    0.02,
+    0
+  ],
+  "thermal_energy_convention": "Both materials use COMSOL-native intermediate thermal volume: Psi_ref=Jtheta*Psi_mechanical; stress and algorithmic tangent transformed within constitutive callbacks.",
+  "limitations": [
+    "Small-mechanical-strain residual transfer and isotropic spherical-phase SC approximation",
+    "Specified residual eigenstrain proxy does not uniquely identify permanent plasticity",
+    "No damage, explicit binder bridges or pore compaction evolution; finite-strain microscale validation incomplete"
+  ],
+  "phase_residual_SC": {
+    "actual_COMSOL_GE_solve": true,
+    "id": "TBBA_C100",
+    "K_Pa": 14325584333.198645,
+    "G_Pa": 8582978274.053527,
+    "free_macro_strain": [
+      0.0020861431453967644,
+      0.0020861431453967644,
+      0.0020852246857554924
+    ],
+    "free_phase_strain": [
+      [
+        0.0002179925830631969,
+        0.0002179925830631969,
+        0.00021788355998095694
+      ],
+      [
+        0.0005126881403573848,
+        0.0005126881403573848,
+        0.0005122537003720001
+      ],
+      [
+        0.004779971188085922,
+        0.004779971188085922,
+        0.004777930353326854
+      ],
+      [
+        0.0012071663701103213,
+        0.0012071663701103213,
+        0.0012065234202255828
+      ],
+      [
+        0.002086143145396765,
+        0.002086143145396765,
+        0.002085224685755493
+      ]
+    ],
+    "free_phase_stress_Pa": [
+      [
+        64132763.07749024,
+        64132763.07749024,
+        64118232.60945662
+      ],
+      [
+        54017077.65346344,
+        54017077.65346344,
+        54008388.85375574
+      ],
+      [
+        -92478141.87388049,
+        -92478141.87388049,
+        -92457993.74047971
+      ],
+      [
+        30175449.926499918,
+        30175449.926499918,
+        30170504.158155777
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "macro_source_stress_Pa": [
+      -89647756.62323365,
+      -89647756.62323365,
+      -89631990.38494037
+    ],
+    "macro_source_hydrostatic_Pa": -89642501.21046922,
+    "macro_source_deviatoric_Pa": [
+      -5255.4127644243,
+      -5255.4127644243,
+      10510.825528841155
+    ],
+    "source_state_phase_strain": [
+      [
+        -0.00027287278235314745,
+        -0.00027287278235314745,
+        -0.0002727685290852004
+      ],
+      [
+        -0.0006417411726810737,
+        -0.0006417411726810737,
+        -0.000641325739662004
+      ],
+      [
+        0.0005449927013373154,
+        0.0005449927013373154,
+        0.0005447485571232569
+      ],
+      [
+        -0.0015110697771933326,
+        -0.0015110697771933326,
+        -0.001510454956687133
+      ],
+      [
+        -0.00261134740528102,
+        -0.00261134740528102,
+        -0.0026104691287077222
+      ]
+    ],
+    "source_state_phase_stress_Pa": [
+      [
+        -80280081.21604414,
+        -80280081.21604414,
+        -80266186.46324335
+      ],
+      [
+        -67617822.79661654,
+        -67617822.79661654,
+        -67609514.13623515
+      ],
+      [
+        -108357065.60928306,
+        -108357065.60928306,
+        -108336916.65605262
+      ],
+      [
+        -37773197.38845138,
+        -37773197.38845138,
+        -37768467.99994215
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "phase_average_strain_error": 4.336808689942018e-19,
+    "phase_average_stress_error_Pa": 3.14321368932724e-09,
+    "independent_formula_error": 4.336808689942018e-19,
+    "source_state_phase_average_strain_error": 4.2012834183813297e-19,
+    "source_state_phase_average_stress_error_Pa": 1.4901161193847656e-08,
+    "binder_volume_fraction": 0.4,
+    "binder_residual_volume_ratio": 1.092332167098223,
+    "binder_axial_eigenstrain": 0,
+    "volumetric_and_deviatoric_initialization": true,
+    "zero_axial_input_does_not_constrain_mechanical_thickness": true,
+    "small_mechanical_strain_SC_initialization_approximation": true,
+    "physical_validation": false,
+    "saved_readback_pass": true
+  },
+  "approximation": "Small-mechanical-strain SC residual initialization; finite macro objective stress extension; static residual eigenstress, no inferred residual hardening memory",
+  "native_wide_path_description": "Sequential reference work-path peak excursion and wide phase-coverage excursion; 41 samples over 80 seconds, same C-law tested in native 3D.",
+  "COMSOL_incremental_GE_verified": true,
+  "active_phase_kernel_rule": "Project four active phase hereditary kernels onto exact weighted averaging.",
+  "COMSOL_thermal_convention_verified": true,
+  "macro_solve_completed": false,
+  "fit_error_acceptance_threshold": null,
+  "strain_rejection_threshold": null,
+  "reference_density_kg_m3": 1749.0,
+  "library": "models/material/libtbba_c100_phase_radial_hzz0.dylib"
+}

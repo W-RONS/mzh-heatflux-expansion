@@ -1,0 +1,34 @@
+{
+  "basis": "Initial total composite-electrode reference volume",
+  "electrode_volume_fractions": {
+    "Si": 0.5,
+    "SE": 0.08,
+    "binder": 0.4,
+    "carbon": 0.02,
+    "void": 0.0
+  },
+  "initial_porosity": 0.0,
+  "solid_normalized_volume_fractions": {
+    "Si": 0.5,
+    "SE": 0.08,
+    "binder": 0.4,
+    "carbon": 0.02
+  },
+  "dry_mass_fractions": {
+    "Si": 0.6660949113779302,
+    "SE": 0.08461978273299028,
+    "binder": 0.22870211549456831,
+    "carbon": 0.02058319039451115
+  },
+  "densities_kg_m3": {
+    "Si": 2330,
+    "SE": 1850,
+    "binder": 1000,
+    "carbon": 1800
+  },
+  "binder_density_estimated": true,
+  "effective_bulk_density_kg_m3": 1749.0,
+  "user_requested_composition": true,
+  "conductive_additive_interpretation": "Interpret user typo 到电极 as 导电剂 (carbon), 2 vol%",
+  "note": "Fill all 10 vol% reference porosity with binder. Si, SE and carbon retain their total volume fractions."
+}

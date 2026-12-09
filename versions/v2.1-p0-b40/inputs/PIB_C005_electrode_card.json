@@ -1,0 +1,446 @@
+{
+  "identifier": "PIB_C005",
+  "material": "PIB",
+  "experimental_cycle": 5,
+  "display_label": "5循环",
+  "branch_tag": "MZH-PC-v2.1.0-P0-B40-WIDE",
+  "status": "P0_B40_WIDE_MATERIAL_CARD_NUMERICALLY_CHECKED",
+  "K_equilibrium_Pa": 16722443527.294998,
+  "G_equilibrium_Pa": 8994219265.00516,
+  "whole_K_reference": {
+    "DC": 16722443527.295,
+    "branch": 64752.21246888597,
+    "tau_s": 5.776414692903595,
+    "independent_error_relative_span": 1.2082858877399555e-09
+  },
+  "whole_G_reference": {
+    "DC": 8994219265.00516,
+    "branch": 72053.61391761183,
+    "tau_s": 5.7764034421335575,
+    "independent_error_relative_span": 1.598211438112289e-10
+  },
+  "state_count": 101,
+  "residual_proxy_stretch": 1.0385017533586698,
+  "residual_binder_log_strain": [
+    0.018889526344766365,
+    0.018889526344766365,
+    0,
+    0,
+    0,
+    0
+  ],
+  "residual_binder_principal_stretches": [
+    1.0190690621143739,
+    1.0190690621143739,
+    1
+  ],
+  "residual_model": "Binder-only initial eigenstrain condensed by actual COMSOL static SC; fixed hydrostatic and deviatoric residual source stresses retained in macro law; binder Hzz=0, no imposed composite geometry growth",
+  "COMSOL_native_verified": true,
+  "COMSOL_GE_path_verified": true,
+  "COMSOL_phase_residual_verified": true,
+  "macro_replacement_ready": true,
+  "physical_validation": false,
+  "recipe_file": "inputs/recipe.json",
+  "residual_energy_J_m3": 0,
+  "phase_order": [
+    "Si",
+    "SE",
+    "binder",
+    "carbon",
+    "void"
+  ],
+  "phi": [
+    0.5,
+    0.08,
+    0.4,
+    0.02,
+    0
+  ],
+  "thermal_energy_convention": "Both materials use COMSOL-native intermediate thermal volume: Psi_ref=Jtheta*Psi_mechanical; stress and algorithmic tangent transformed within constitutive callbacks.",
+  "limitations": [
+    "Uniaxial binder loops cover raw engineering strain 0 to 0.30; fitted coupon reference shift retained.",
+    "Compression, shear, hydrostatic and multiaxial behavior are model closures, not identified by tensile-loop data.",
+    "Finite macro Maxwell branches use small-strain SC spectra with a phenomenological Green-strain extension.",
+    "Fixed binder-only radial residual source, no imposed axial eigenstrain; no explicit pore collapse or damage evolution."
+  ],
+  "coefficients_b_Pa": [
+    831755690.2862872,
+    -2173250153.352692,
+    -6199479361.209476,
+    -9353899712.89064,
+    5737296623.794838,
+    4945352518.417543,
+    37823801169.1454,
+    34296780287.16964,
+    6410448448.051319,
+    -21584642271.085632,
+    -17202087386.734936,
+    9776365374.512934
+  ],
+  "equilibrium_surrogate_coefficients": 12,
+  "bulk_branch_Pa": 64752.21246888597,
+  "shear_branch_Pa": 72053.61391761183,
+  "tauK_s": 5.776414692903595,
+  "tauG_s": 5.7764034421335575,
+  "direct_validation": {
+    "sampled_states": 1530,
+    "minimum_sampled_energy_tangent_eigenvalue_Pa": 8808655147.55249,
+    "negative_tangent_sample_count": 0,
+    "minimum_primary_branch_energy_tangent_eigenvalue_Pa": 8808655147.55249,
+    "negative_primary_branch_tangent_sample_count": 0,
+    "equilibrium_formula_relative_error": 1.2234474771935739e-12,
+    "full_tensor_energy_gradient_relative_error": 2.0558192004836925e-15,
+    "relaxation_branch_relative_error": 0,
+    "integrated_branch_dissipation_J_m3": 527.3656996271998,
+    "fit_error_gate_applied": false,
+    "strain_gate_applied": false
+  },
+  "wide_fit_report": {
+    "K_Pa": 16722443527.294998,
+    "G_Pa": 8994219265.00516,
+    "coefficients_b_Pa": [
+      831755690.2862872,
+      -2173250153.352692,
+      -6199479361.209476,
+      -9353899712.89064,
+      5737296623.794838,
+      4945352518.417543,
+      37823801169.1454,
+      34296780287.16964,
+      6410448448.051319,
+      -21584642271.085632,
+      -17202087386.734936,
+      9776365374.512934
+    ],
+    "max_path_peak_normalized_error": {
+      "actual_holdout_03": 0.029365382053555704,
+      "actual_train_01": 0.056892688251780794,
+      "actual_train_02": 0.04148177402938777,
+      "holdout_v2_1": 0.01293108555452153,
+      "holdout_v2_2": 0.019783843529463146,
+      "holdout_v2_3": 0.024124203395511034,
+      "holdout_v2_4": 0.03455994375574871,
+      "holdout_v2_fresh_1": 0.019120329503797807,
+      "holdout_v2_fresh_2": 0.025207110227533983,
+      "train_biaxial_free": 0.022109112369104768,
+      "train_coupled_J095": 0.05689268825178088,
+      "train_coupled_J110": 0.05689268825178092,
+      "train_coupled_J125": 0.05689268825178073,
+      "train_hydro_compress": 0.01928909478149491,
+      "train_hydro_expand": 0.056892688251780725,
+      "train_isochoric_shear": 0.05689268825178168,
+      "train_isochoric_uniaxial": 0.032293973530418865,
+      "train_uniaxial_compress": 0.015231186297156175,
+      "train_uniaxial_free": 0.03300396587080768,
+      "validate_extra_1": 0.026521318592900706,
+      "validate_extra_2": 0.009183012116262027,
+      "validate_extra_3": 0.02030017476037268,
+      "validate_extra_4": 0.028885558685018072,
+      "validate_permuted_A": 0.021823992887702058,
+      "validate_triaxial_A": 0.021823992887623073,
+      "validate_triaxial_B": 0.021101705000609774,
+      "wide_holdout_compression": 0.0509121665259811,
+      "wide_holdout_mixed_A": 0.024872434770081837,
+      "wide_holdout_mixed_B": 0.026392740977764974,
+      "wide_holdout_uniaxial": 0.038527318474994944,
+      "wide_train_axial_constrained": 0.03263294065723024,
+      "wide_train_biaxial_free": 0.056892688251780336,
+      "wide_train_hydro_compress": 0.0568926882517808,
+      "wide_train_hydro_expand": 0.056892688251781606,
+      "wide_train_isochoric_uniaxial": 0.056892688251773176,
+      "wide_train_mixed": 0.02715849593905233,
+      "wide_train_uniaxial_free": 0.037388095974861396
+    },
+    "coefficient_count": 12,
+    "actual_COMSOL_finite_SC_source": true,
+    "fit_error_acceptance_threshold": [],
+    "strain_rejection_threshold": [],
+    "all_source_samples_retained_in_report": true,
+    "primary_calibration_branch_rule": "Positive qT and qL comparison moduli before first nonpositive crossing; no strain or fit-error threshold. Other source states retained in allpoint-fit diagnostic.",
+    "diagnostic_branch_samples": 44,
+    "calibration_paths": [
+      "actual_train_01",
+      "actual_train_02",
+      "holdout_v2_1",
+      "holdout_v2_2",
+      "holdout_v2_3",
+      "holdout_v2_4",
+      "train_biaxial_free",
+      "train_coupled_J095",
+      "train_coupled_J110",
+      "train_coupled_J125",
+      "train_hydro_compress",
+      "train_hydro_expand",
+      "train_isochoric_shear",
+      "train_isochoric_uniaxial",
+      "train_uniaxial_compress",
+      "train_uniaxial_free",
+      "validate_extra_1",
+      "validate_extra_2",
+      "validate_extra_3",
+      "validate_extra_4",
+      "validate_permuted_A",
+      "validate_triaxial_A",
+      "validate_triaxial_B",
+      "wide_train_axial_constrained",
+      "wide_train_biaxial_free",
+      "wide_train_hydro_compress",
+      "wide_train_hydro_expand",
+      "wide_train_isochoric_uniaxial",
+      "wide_train_mixed",
+      "wide_train_uniaxial_free"
+    ],
+    "independent_holdout_paths": [
+      "wide_holdout_compression",
+      "wide_holdout_mixed_A",
+      "wide_holdout_mixed_B",
+      "wide_holdout_uniaxial"
+    ],
+    "actual_work_holdout_paths": [
+      "actual_holdout_03"
+    ],
+    "inherited_holdout_paths": [
+      "holdout_v2_fresh_1",
+      "holdout_v2_fresh_2"
+    ],
+    "category_max_errors": {
+      "actual_work_calibration": 0.056892688251780794,
+      "actual_work_holdout": 0.029365382053555704,
+      "calibration": 0.05689268825178168,
+      "inherited_holdout": 0.025207110227533983,
+      "new_generic_holdout": 0.0509121665259811
+    },
+    "coverage": {
+      "macro_principal_stretch_range": [
+        0.880553491136425,
+        1.16693561893092
+      ],
+      "binder_principal_stretch_range": [
+        0.784266312138748,
+        1.30902180322708
+      ],
+      "max_abs_macro_log_stretch": 0.15438118377139992,
+      "total_reported_samples": 1530,
+      "primary_branch_samples": 1486
+    },
+    "allpoint_fit_diagnostic": {
+      "coefficients_b_Pa": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_path_peak_normalized_error": {
+        "actual_holdout_03": 0.08856374705407165,
+        "actual_train_01": 0.10306873177577579,
+        "actual_train_02": 0.09508098362778039,
+        "holdout_v2_1": 0.04872420045807937,
+        "holdout_v2_2": 0.046463908977044964,
+        "holdout_v2_3": 0.020548330639881495,
+        "holdout_v2_4": 0.0241535665501848,
+        "holdout_v2_fresh_1": 0.037897429810057844,
+        "holdout_v2_fresh_2": 0.007865443294213053,
+        "train_biaxial_free": 0.0635091468854071,
+        "train_coupled_J095": 0.17153294182129744,
+        "train_coupled_J110": 0.13671833878587838,
+        "train_coupled_J125": 0.14053999906616896,
+        "train_hydro_compress": 0.0008969157934085294,
+        "train_hydro_expand": 0.05514886493155223,
+        "train_isochoric_shear": 0.10565851408884151,
+        "train_isochoric_uniaxial": 0.09101867861183596,
+        "train_uniaxial_compress": 0.07100443876093658,
+        "train_uniaxial_free": 0.09961060907304983,
+        "validate_extra_1": 0.05513837750941162,
+        "validate_extra_2": 0.03893522438629335,
+        "validate_extra_3": 0.05860156117377521,
+        "validate_extra_4": 0.04563491581072638,
+        "validate_permuted_A": 0.07578491907177938,
+        "validate_triaxial_A": 0.07578491907170454,
+        "validate_triaxial_B": 0.06450877885480637,
+        "wide_holdout_compression": 0.05435255977196962,
+        "wide_holdout_mixed_A": 0.0752150857919859,
+        "wide_holdout_mixed_B": 0.0707458532731557,
+        "wide_holdout_uniaxial": 0.14122378300564872,
+        "wide_train_axial_constrained": 0.1212403861259742,
+        "wide_train_biaxial_free": 0.14353918820661937,
+        "wide_train_hydro_compress": 0.6272477562377463,
+        "wide_train_hydro_expand": 0.10320168476616158,
+        "wide_train_isochoric_uniaxial": 0.13114896584096017,
+        "wide_train_mixed": 0.08740489419611702,
+        "wide_train_uniaxial_free": 0.15018284239822471
+      },
+      "max_error": 0.6272477562377463,
+      "category_max_errors": {
+        "inherited_holdout": 0.037897429810057844,
+        "new_generic_holdout": 0.14122378300564872,
+        "actual_work_holdout": 0.08856374705407165,
+        "calibration": 0.6272477562377463,
+        "actual_work_calibration": 0.10306873177577579
+      },
+      "all_samples_including_nonpositive_comparison_branch": true
+    },
+    "numerical_optimizer_success": true,
+    "physical_validation": false
+  },
+  "fit_error_acceptance_threshold": null,
+  "strain_rejection_threshold": null,
+  "report_only_strain_domain": true,
+  "constitutive_model": "Finite-F invariant energy surrogate with 12 correction coefficients; actual full-path finite SC + Green-strain Maxwell branches",
+  "phase_residual_SC": {
+    "actual_COMSOL_GE_solve": true,
+    "id": "PIB_C005",
+    "K_Pa": 16722443527.294973,
+    "G_Pa": 8994219265.00516,
+    "free_macro_strain": [
+      0.0014921987963531043,
+      0.0014921987963531045,
+      0.0014919011724522228
+    ],
+    "free_phase_strain": [
+      [
+        0.00016258357542702965,
+        0.00016258357542702965,
+        0.0001625460748204969
+      ],
+      [
+        0.00037979193688012414,
+        0.0003797919368801242,
+        0.0003796461072835597
+      ],
+      [
+        0.0034072880183795185,
+        0.003407288018379519,
+        0.0034066306270967707
+      ],
+      [
+        0.0008804223168686038,
+        0.0008804223168686038,
+        0.0008802097810290542
+      ],
+      [
+        0.0014921987963531045,
+        0.0014921987963531047,
+        0.001491901172452223
+      ]
+    ],
+    "free_phase_stress_Pa": [
+      [
+        47833949.87802391,
+        47833949.87802391,
+        47828951.841339655
+      ],
+      [
+        40020076.65961855,
+        40020076.65961856,
+        40017160.067687266
+      ],
+      [
+        -68896919.26712406,
+        -68896919.26712406,
+        -68890006.6583288
+      ],
+      [
+        22009331.753409997,
+        22009331.753409997,
+        22007696.86233654
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "macro_source_stress_Pa": [
+      -74856437.90807745,
+      -74856437.90807745,
+      -74851084.11883138
+    ],
+    "macro_source_hydrostatic_Pa": -74854653.3116621,
+    "macro_source_deviatoric_Pa": [
+      -1784.5964153549066,
+      -1784.5964153588072,
+      3569.192830713714
+    ],
+    "source_state_phase_strain": [
+      [
+        -0.00022670611156599846,
+        -0.00022670611156599849,
+        -0.00022667100312340812
+      ],
+      [
+        -0.0005295719876971467,
+        -0.0005295719876971468,
+        -0.000529435460571526
+      ],
+      [
+        0.00045067989331631605,
+        0.00045067989331631583,
+        0.0004505987534291072
+      ],
+      [
+        -0.0012276571263877812,
+        -0.0012276571263877812,
+        -0.001227458148210863
+      ],
+      [
+        -0.002080725203045604,
+        -0.0020807252030456045,
+        -0.0020804465645753575
+      ]
+    ],
+    "source_state_phase_stress_Pa": [
+      [
+        -66700456.17510134,
+        -66700456.17510134,
+        -66695776.963210724
+      ],
+      [
+        -55804854.46989317,
+        -55804854.46989317,
+        -55802123.927380756
+      ],
+      [
+        -91070039.6469046,
+        -91070039.6469046,
+        -91063126.82722321
+      ],
+      [
+        -30690280.208673842,
+        -30690280.208673842,
+        -30688749.607312933
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "phase_average_strain_error": 2.168404344971009e-19,
+    "phase_average_stress_error_Pa": 1.6996636986732483e-08,
+    "independent_formula_error": 1.0842021724855044e-18,
+    "source_state_phase_average_strain_error": 5.285485590866834e-19,
+    "source_state_phase_average_stress_error_Pa": 1.4901161193847656e-08,
+    "binder_volume_fraction": 0.4,
+    "binder_residual_volume_ratio": 1.0385017533586698,
+    "binder_axial_eigenstrain": 0,
+    "volumetric_and_deviatoric_initialization": true,
+    "zero_axial_input_does_not_constrain_mechanical_thickness": true,
+    "small_mechanical_strain_SC_initialization_approximation": true,
+    "physical_validation": false,
+    "saved_readback_pass": true
+  },
+  "approximation": "Small-mechanical-strain SC residual initialization; finite macro objective stress extension; static residual eigenstress, no inferred residual hardening memory",
+  "native_wide_path_description": "Sequential reference work-path peak excursion and wide phase-coverage excursion; 41 samples over 80 seconds, same C-law tested in native 3D.",
+  "COMSOL_thermal_convention_verified": true,
+  "macro_solve_completed": false,
+  "reference_density_kg_m3": 1749.0,
+  "library": "models/material/libpib_c005_phase_radial_hzz0.dylib"
+}

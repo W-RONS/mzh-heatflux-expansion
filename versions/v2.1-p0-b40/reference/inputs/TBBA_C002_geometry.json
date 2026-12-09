@@ -1,0 +1,19 @@
+{
+  "material": "TBBA",
+  "experimental_cycle": 2,
+  "lambda_res": 1,
+  "coupon_residual_stretch": 1.0711991708591178,
+  "electrode_reference_thickness_m": 0.0003,
+  "radius_m": 0.005,
+  "reference_z_interfaces_m": [
+    0,
+    0.002,
+    0.0023,
+    0.0043,
+    0.0046,
+    0.0066
+  ],
+  "mapping": "Reference geometry unchanged; new-composition binder-phase in-plane residual only, Hzz=0",
+  "virtual_flux_multiplier": 1,
+  "physical_validation": false
+}
